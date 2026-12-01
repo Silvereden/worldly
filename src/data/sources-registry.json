@@ -1,0 +1,968 @@
+{
+  "_comment": "Registre initial des sources (SOURCES.md §5, flux testés le 30/11/2026). Fiabilité « unrated » pour toutes : l'évaluation documentée (SOURCES.md §9) reste à faire par la rédaction. « owner_group » sert à l'analyse d'indépendance (même propriétaire = même origine). « state_controlled_by » n'est renseigné que lorsque le contrôle ou le financement par un État est largement documenté ; à valider par la rédaction. Ajout du 30/11/2026 : médias marocains (2M, SNRT et MAP refusent les accès automatiques, code 403 : non ajoutés).",
+  "outlets": [
+    {
+      "name": "BBC News",
+      "homepage": "https://www.bbc.com/news",
+      "country": "GB",
+      "region": "western_europe",
+      "languages": [
+        "en"
+      ],
+      "type": "public_media",
+      "owner_group": "BBC",
+      "feeds": [
+        {
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "BBC Afrique",
+      "homepage": "https://www.bbc.com/afrique",
+      "country": "GB",
+      "region": "western_europe",
+      "languages": [
+        "fr"
+      ],
+      "type": "public_media",
+      "owner_group": "BBC",
+      "feeds": [
+        {
+          "url": "https://www.bbc.com/afrique/index.xml",
+          "lang": "fr",
+          "section": "africa"
+        }
+      ]
+    },
+    {
+      "name": "France 24",
+      "homepage": "https://www.france24.com/fr",
+      "country": "FR",
+      "region": "western_europe",
+      "languages": [
+        "fr"
+      ],
+      "type": "public_media",
+      "owner_group": "France Médias Monde",
+      "feeds": [
+        {
+          "url": "https://www.france24.com/fr/rss",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "name": "RFI",
+      "homepage": "https://www.rfi.fr/fr",
+      "country": "FR",
+      "region": "western_europe",
+      "languages": [
+        "fr"
+      ],
+      "type": "public_media",
+      "owner_group": "France Médias Monde",
+      "feeds": [
+        {
+          "url": "https://www.rfi.fr/fr/rss",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "name": "Deutsche Welle",
+      "homepage": "https://www.dw.com/en",
+      "country": "DE",
+      "region": "western_europe",
+      "languages": [
+        "en"
+      ],
+      "type": "public_media",
+      "owner_group": "Deutsche Welle",
+      "feeds": [
+        {
+          "url": "https://rss.dw.com/rdf/rss-en-all",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "The Guardian",
+      "homepage": "https://www.theguardian.com",
+      "country": "GB",
+      "region": "western_europe",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Guardian Media Group",
+      "feeds": [
+        {
+          "url": "https://www.theguardian.com/world/rss",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "Le Monde",
+      "homepage": "https://www.lemonde.fr",
+      "country": "FR",
+      "region": "western_europe",
+      "languages": [
+        "fr"
+      ],
+      "type": "private_media",
+      "owner_group": "Groupe Le Monde",
+      "feeds": [
+        {
+          "url": "https://www.lemonde.fr/international/rss_full.xml",
+          "lang": "fr",
+          "section": "international"
+        }
+      ]
+    },
+    {
+      "name": "El País",
+      "homepage": "https://elpais.com",
+      "country": "ES",
+      "region": "western_europe",
+      "languages": [
+        "es"
+      ],
+      "type": "private_media",
+      "owner_group": "PRISA",
+      "feeds": [
+        {
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+          "lang": "es"
+        },
+        {
+          "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+          "lang": "es",
+          "section": "america"
+        }
+      ]
+    },
+    {
+      "name": "Financial Times",
+      "homepage": "https://www.ft.com",
+      "country": "GB",
+      "region": "western_europe",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Nikkei Inc.",
+      "feeds": [
+        {
+          "url": "https://www.ft.com/world?format=rss",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "Jeune Afrique",
+      "homepage": "https://www.jeuneafrique.com",
+      "country": "FR",
+      "region": "western_europe",
+      "languages": [
+        "fr"
+      ],
+      "type": "private_media",
+      "owner_group": "Jeune Afrique Media Group",
+      "feeds": [
+        {
+          "url": "https://www.jeuneafrique.com/feed/",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "name": "The Africa Report",
+      "homepage": "https://www.theafricareport.com",
+      "country": "FR",
+      "region": "western_europe",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Jeune Afrique Media Group",
+      "feeds": [
+        {
+          "url": "https://www.theafricareport.com/feed/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Middle East Eye",
+      "homepage": "https://www.middleeasteye.net",
+      "country": "GB",
+      "region": "western_europe",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Middle East Eye",
+      "feeds": [
+        {
+          "url": "https://www.middleeasteye.net/rss",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Meduza",
+      "homepage": "https://meduza.io/en",
+      "country": "LV",
+      "region": "eastern_europe",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Meduza",
+      "notes": "Média russe indépendant en exil, établi à Riga.",
+      "feeds": [
+        {
+          "url": "https://meduza.io/rss/en/all",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Balkan Insight",
+      "homepage": "https://balkaninsight.com",
+      "country": null,
+      "region": "eastern_europe",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "BIRN",
+      "notes": "Réseau régional de journalisme d'investigation (BIRN).",
+      "feeds": [
+        {
+          "url": "https://balkaninsight.com/feed/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Notes from Poland",
+      "homepage": "https://notesfrompoland.com",
+      "country": "PL",
+      "region": "eastern_europe",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Notes from Poland",
+      "feeds": [
+        {
+          "url": "https://notesfrompoland.com/feed/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "NPR",
+      "homepage": "https://www.npr.org",
+      "country": "US",
+      "region": "north_america",
+      "languages": [
+        "en"
+      ],
+      "type": "public_media",
+      "owner_group": "NPR",
+      "feeds": [
+        {
+          "url": "https://feeds.npr.org/1004/rss.xml",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "CBC News",
+      "homepage": "https://www.cbc.ca/news",
+      "country": "CA",
+      "region": "north_america",
+      "languages": [
+        "en"
+      ],
+      "type": "public_media",
+      "owner_group": "CBC/Radio-Canada",
+      "feeds": [
+        {
+          "url": "https://www.cbc.ca/webfeed/rss/rss-world",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "The New York Times",
+      "homepage": "https://www.nytimes.com",
+      "country": "US",
+      "region": "north_america",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "The New York Times Company",
+      "feeds": [
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "The Washington Post",
+      "homepage": "https://www.washingtonpost.com",
+      "country": "US",
+      "region": "north_america",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Nash Holdings",
+      "feeds": [
+        {
+          "url": "https://feeds.washingtonpost.com/rss/world",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "Confidencial",
+      "homepage": "https://confidencial.digital",
+      "country": "NI",
+      "region": "central_america",
+      "languages": [
+        "es"
+      ],
+      "type": "private_media",
+      "owner_group": "Confidencial",
+      "notes": "Média nicaraguayen travaillant en exil.",
+      "feeds": [
+        {
+          "url": "https://confidencial.digital/feed/",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "name": "Agência Brasil",
+      "homepage": "https://agenciabrasil.ebc.com.br",
+      "country": "BR",
+      "region": "south_america",
+      "languages": [
+        "pt"
+      ],
+      "type": "public_media",
+      "owner_group": "EBC",
+      "state_controlled_by": "BR",
+      "notes": "Agence de l'Empresa Brasil de Comunicação, entreprise publique fédérale.",
+      "feeds": [
+        {
+          "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "name": "Folha de S.Paulo",
+      "homepage": "https://www.folha.uol.com.br",
+      "country": "BR",
+      "region": "south_america",
+      "languages": [
+        "pt"
+      ],
+      "type": "private_media",
+      "owner_group": "Grupo Folha",
+      "feeds": [
+        {
+          "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
+          "lang": "pt",
+          "section": "mundo"
+        }
+      ]
+    },
+    {
+      "name": "La Nación",
+      "homepage": "https://www.lanacion.com.ar",
+      "country": "AR",
+      "region": "south_america",
+      "languages": [
+        "es"
+      ],
+      "type": "private_media",
+      "owner_group": "La Nación",
+      "feeds": [
+        {
+          "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml",
+          "lang": "es"
+        }
+      ]
+    },
+    {
+      "name": "El Tiempo",
+      "homepage": "https://www.eltiempo.com",
+      "country": "CO",
+      "region": "south_america",
+      "languages": [
+        "es"
+      ],
+      "type": "private_media",
+      "owner_group": "Casa Editorial El Tiempo",
+      "feeds": [
+        {
+          "url": "https://www.eltiempo.com/rss/mundo.xml",
+          "lang": "es",
+          "section": "mundo"
+        }
+      ]
+    },
+    {
+      "name": "MercoPress",
+      "homepage": "https://en.mercopress.com",
+      "country": "UY",
+      "region": "south_america",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "MercoPress",
+      "feeds": [
+        {
+          "url": "https://en.mercopress.com/rss",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Africanews",
+      "homepage": "https://www.africanews.com",
+      "country": "CG",
+      "region": "sub_saharan_africa",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "type": "private_media",
+      "owner_group": "Euronews",
+      "feeds": [
+        {
+          "url": "https://www.africanews.com/feed/rss",
+          "lang": "en"
+        },
+        {
+          "url": "https://fr.africanews.com/feed/rss",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "name": "Daily Maverick",
+      "homepage": "https://www.dailymaverick.co.za",
+      "country": "ZA",
+      "region": "sub_saharan_africa",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Daily Maverick",
+      "feeds": [
+        {
+          "url": "https://www.dailymaverick.co.za/dmrss/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Nation Africa",
+      "homepage": "https://nation.africa",
+      "country": "KE",
+      "region": "sub_saharan_africa",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Nation Media Group",
+      "feeds": [
+        {
+          "url": "https://nation.africa/kenya/rss.xml",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Premium Times",
+      "homepage": "https://www.premiumtimesng.com",
+      "country": "NG",
+      "region": "sub_saharan_africa",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Premium Times",
+      "feeds": [
+        {
+          "url": "https://www.premiumtimesng.com/feed",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Al Jazeera",
+      "homepage": "https://www.aljazeera.com",
+      "country": "QA",
+      "region": "middle_east",
+      "languages": [
+        "en"
+      ],
+      "type": "state_media",
+      "owner_group": "Al Jazeera Media Network",
+      "state_controlled_by": "QA",
+      "notes": "Financé par l'État du Qatar. Classement à valider par la rédaction.",
+      "feeds": [
+        {
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Arab News",
+      "homepage": "https://www.arabnews.com",
+      "country": "SA",
+      "region": "middle_east",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "SRMG",
+      "feeds": [
+        {
+          "url": "https://www.arabnews.com/rss.xml",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Asharq Al-Awsat",
+      "homepage": "https://english.aawsat.com",
+      "country": "SA",
+      "region": "middle_east",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "SRMG",
+      "feeds": [
+        {
+          "url": "https://english.aawsat.com/feed",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "The National",
+      "homepage": "https://www.thenationalnews.com",
+      "country": "AE",
+      "region": "middle_east",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "International Media Investments",
+      "feeds": [
+        {
+          "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Nikkei Asia",
+      "homepage": "https://asia.nikkei.com",
+      "country": "JP",
+      "region": "east_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Nikkei Inc.",
+      "feeds": [
+        {
+          "url": "https://asia.nikkei.com/rss/feed/nar",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "The Japan Times",
+      "homepage": "https://www.japantimes.co.jp",
+      "country": "JP",
+      "region": "east_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "The Japan Times",
+      "feeds": [
+        {
+          "url": "https://www.japantimes.co.jp/feed/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "South China Morning Post",
+      "homepage": "https://www.scmp.com",
+      "country": "CN",
+      "region": "east_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Alibaba Group",
+      "notes": "Basé à Hong Kong.",
+      "feeds": [
+        {
+          "url": "https://www.scmp.com/rss/91/feed",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "Yonhap",
+      "homepage": "https://en.yna.co.kr",
+      "country": "KR",
+      "region": "east_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "news_agency",
+      "owner_group": "Yonhap",
+      "feeds": [
+        {
+          "url": "https://en.yna.co.kr/RSS/news.xml",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "The Hindu",
+      "homepage": "https://www.thehindu.com",
+      "country": "IN",
+      "region": "south_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "THG Publishing",
+      "feeds": [
+        {
+          "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+          "lang": "en",
+          "section": "international"
+        }
+      ]
+    },
+    {
+      "name": "Dawn",
+      "homepage": "https://www.dawn.com",
+      "country": "PK",
+      "region": "south_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Dawn Media Group",
+      "feeds": [
+        {
+          "url": "https://www.dawn.com/feeds/home",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "The Daily Star",
+      "homepage": "https://www.thedailystar.net",
+      "country": "BD",
+      "region": "south_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "The Daily Star",
+      "notes": "Flux RSS figé en 2022 (test du 30/11/2026) : désactivé.",
+      "feeds": [
+        {
+          "url": "https://www.thedailystar.net/frontpage/rss.xml",
+          "lang": "en",
+          "active": false
+        }
+      ]
+    },
+    {
+      "name": "The Straits Times",
+      "homepage": "https://www.straitstimes.com",
+      "country": "SG",
+      "region": "southeast_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "SPH Media Trust",
+      "feeds": [
+        {
+          "url": "https://www.straitstimes.com/news/world/rss.xml",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "CNA",
+      "homepage": "https://www.channelnewsasia.com",
+      "country": "SG",
+      "region": "southeast_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "public_media",
+      "owner_group": "Mediacorp",
+      "feeds": [
+        {
+          "url": "https://www.channelnewsasia.com/rssfeeds/8395884",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Rappler",
+      "homepage": "https://www.rappler.com",
+      "country": "PH",
+      "region": "southeast_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Rappler",
+      "feeds": [
+        {
+          "url": "https://www.rappler.com/feed/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "The Times of Central Asia",
+      "homepage": "https://timesca.com",
+      "country": null,
+      "region": "central_asia",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "The Times of Central Asia",
+      "feeds": [
+        {
+          "url": "https://timesca.com/feed/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "ABC News (Australie)",
+      "homepage": "https://www.abc.net.au/news",
+      "country": "AU",
+      "region": "oceania",
+      "languages": [
+        "en"
+      ],
+      "type": "public_media",
+      "owner_group": "ABC",
+      "feeds": [
+        {
+          "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "RNZ",
+      "homepage": "https://www.rnz.co.nz",
+      "country": "NZ",
+      "region": "oceania",
+      "languages": [
+        "en"
+      ],
+      "type": "public_media",
+      "owner_group": "RNZ",
+      "feeds": [
+        {
+          "url": "https://www.rnz.co.nz/rss/pacific.xml",
+          "lang": "en",
+          "section": "pacific"
+        }
+      ]
+    },
+    {
+      "name": "The Sydney Morning Herald",
+      "homepage": "https://www.smh.com.au",
+      "country": "AU",
+      "region": "oceania",
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Nine Entertainment",
+      "feeds": [
+        {
+          "url": "https://www.smh.com.au/rss/world.xml",
+          "lang": "en",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "name": "ONU Info",
+      "homepage": "https://news.un.org/fr",
+      "country": null,
+      "region": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "institution",
+      "owner_group": "Organisation des Nations unies",
+      "feeds": [
+        {
+          "url": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "name": "Organisation mondiale de la santé",
+      "homepage": "https://www.who.int",
+      "country": null,
+      "region": null,
+      "languages": [
+        "en"
+      ],
+      "type": "institution",
+      "owner_group": "OMS",
+      "feeds": [
+        {
+          "url": "https://www.who.int/rss-feeds/news-english.xml",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Global Voices",
+      "homepage": "https://globalvoices.org",
+      "country": null,
+      "region": null,
+      "languages": [
+        "en"
+      ],
+      "type": "private_media",
+      "owner_group": "Global Voices",
+      "notes": "Réseau international de journalistes citoyens.",
+      "feeds": [
+        {
+          "url": "https://globalvoices.org/feed/",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "name": "Hespress",
+      "homepage": "https://www.hespress.com",
+      "country": "MA",
+      "region": "north_africa",
+      "languages": [
+        "ar",
+        "fr"
+      ],
+      "type": "private_media",
+      "owner_group": "Hespress",
+      "feeds": [
+        {
+          "url": "https://www.hespress.com/feed",
+          "lang": "ar"
+        },
+        {
+          "url": "https://fr.hespress.com/feed",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "name": "TelQuel",
+      "homepage": "https://telquel.ma",
+      "country": "MA",
+      "region": "north_africa",
+      "languages": [
+        "fr"
+      ],
+      "type": "private_media",
+      "owner_group": "TelQuel",
+      "feeds": [
+        {
+          "url": "https://telquel.ma/feed",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "name": "Le Desk",
+      "homepage": "https://ledesk.ma",
+      "country": "MA",
+      "region": "north_africa",
+      "languages": [
+        "fr"
+      ],
+      "type": "private_media",
+      "owner_group": "Le Desk",
+      "notes": "Contenus en partie payants : seuls titre, court extrait et lien sont utilisés.",
+      "feeds": [
+        {
+          "url": "https://ledesk.ma/feed/",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "name": "Yabiladi",
+      "homepage": "https://www.yabiladi.com",
+      "country": "MA",
+      "region": "north_africa",
+      "languages": [
+        "fr"
+      ],
+      "type": "private_media",
+      "owner_group": "Yabiladi",
+      "notes": "Média tourné vers le Maroc et sa diaspora.",
+      "feeds": [
+        {
+          "url": "https://www.yabiladi.com/rss",
+          "lang": "fr"
+        }
+      ]
+    }
+  ]
+}

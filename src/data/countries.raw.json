@@ -1,0 +1,2351 @@
+[
+ {
+  "iso": "AF",
+  "qid": "Q889",
+  "name": "Afghanistan",
+  "capitals": [
+   "Kaboul"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 41454761
+ },
+ {
+  "iso": "ZA",
+  "qid": "Q258",
+  "name": "Afrique du Sud",
+  "capitals": [
+   "Bloemfontein",
+   "Le Cap",
+   "Pretoria"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 62027503
+ },
+ {
+  "iso": "AL",
+  "qid": "Q222",
+  "name": "Albanie",
+  "capitals": [
+   "Tirana"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 2811655
+ },
+ {
+  "iso": "DZ",
+  "qid": "Q262",
+  "name": "Algérie",
+  "capitals": [
+   "Alger"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 46164219
+ },
+ {
+  "iso": "DE",
+  "qid": "Q183",
+  "name": "Allemagne",
+  "capitals": [
+   "Berlin"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 83467117
+ },
+ {
+  "iso": "AD",
+  "qid": "Q228",
+  "name": "Andorre",
+  "capitals": [
+   "Andorre-la-Vieille"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 89752
+ },
+ {
+  "iso": "AO",
+  "qid": "Q916",
+  "name": "Angola",
+  "capitals": [
+   "Luanda"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 36749906
+ },
+ {
+  "iso": "AG",
+  "qid": "Q781",
+  "name": "Antigua-et-Barbuda",
+  "capitals": [
+   "Saint John's"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 101489
+ },
+ {
+  "iso": "SA",
+  "qid": "Q851",
+  "name": "Arabie saoudite",
+  "capitals": [
+   "Riyad"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 33000000
+ },
+ {
+  "iso": "AR",
+  "qid": "Q414",
+  "name": "Argentine",
+  "capitals": [
+   "Buenos Aires"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 47327407
+ },
+ {
+  "iso": "AM",
+  "qid": "Q399",
+  "name": "Arménie",
+  "capitals": [
+   "Erevan"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 2930450
+ },
+ {
+  "iso": "AU",
+  "qid": "Q408",
+  "name": "Australie",
+  "capitals": [
+   "Canberra"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 27614411
+ },
+ {
+  "iso": "AT",
+  "qid": "Q40",
+  "name": "Autriche",
+  "capitals": [
+   "Vienne"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 8979894
+ },
+ {
+  "iso": "AZ",
+  "qid": "Q227",
+  "name": "Azerbaïdjan",
+  "capitals": [
+   "Bakou"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 10180770
+ },
+ {
+  "iso": "BS",
+  "qid": "Q778",
+  "name": "Bahamas",
+  "capitals": [
+   "Nassau"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 399440
+ },
+ {
+  "iso": "BH",
+  "qid": "Q398",
+  "name": "Bahreïn",
+  "capitals": [
+   "Manama"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 1569666
+ },
+ {
+  "iso": "BD",
+  "qid": "Q902",
+  "name": "Bangladesh",
+  "capitals": [
+   "Dacca"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 171466990
+ },
+ {
+  "iso": "BB",
+  "qid": "Q244",
+  "name": "Barbade",
+  "capitals": [
+   "Bridgetown"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 303431
+ },
+ {
+  "iso": "BE",
+  "qid": "Q31",
+  "name": "Belgique",
+  "capitals": [
+   "Bruxelles"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 11825551
+ },
+ {
+  "iso": "BZ",
+  "qid": "Q242",
+  "name": "Belize",
+  "capitals": [
+   "Belmopan"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 411106
+ },
+ {
+  "iso": "BJ",
+  "qid": "Q962",
+  "name": "Bénin",
+  "capitals": [
+   "Porto-Novo"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 14111034
+ },
+ {
+  "iso": "BT",
+  "qid": "Q917",
+  "name": "Bhoutan",
+  "capitals": [
+   "Thimphou"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 787424
+ },
+ {
+  "iso": "BY",
+  "qid": "Q184",
+  "name": "Biélorussie",
+  "capitals": [
+   "Minsk"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 9056080
+ },
+ {
+  "iso": "MM",
+  "qid": "Q836",
+  "name": "Birmanie",
+  "capitals": [
+   "Naypyidaw"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 53370609
+ },
+ {
+  "iso": "BO",
+  "qid": "Q750",
+  "name": "Bolivie",
+  "capitals": [
+   "Sucre",
+   "La Paz"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 12244159
+ },
+ {
+  "iso": "BA",
+  "qid": "Q225",
+  "name": "Bosnie-Herzégovine",
+  "capitals": [
+   "Sarajevo"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 3816459
+ },
+ {
+  "iso": "BW",
+  "qid": "Q963",
+  "name": "Botswana",
+  "capitals": [
+   "Gaborone"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 2480244
+ },
+ {
+  "iso": "BR",
+  "qid": "Q155",
+  "name": "Brésil",
+  "capitals": [
+   "Brasilia"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 214211951
+ },
+ {
+  "iso": "BN",
+  "qid": "Q921",
+  "name": "Brunei",
+  "capitals": [
+   "Bandar Seri Begawan"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 458949
+ },
+ {
+  "iso": "BG",
+  "qid": "Q219",
+  "name": "Bulgarie",
+  "capitals": [
+   "Sofia"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 6423207
+ },
+ {
+  "iso": "BF",
+  "qid": "Q965",
+  "name": "Burkina Faso",
+  "capitals": [
+   "Ouagadougou"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 23025776
+ },
+ {
+  "iso": "BI",
+  "qid": "Q967",
+  "name": "Burundi",
+  "capitals": [
+   "Gitega"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 13689450
+ },
+ {
+  "iso": "KH",
+  "qid": "Q424",
+  "name": "Cambodge",
+  "capitals": [
+   "Phnom Penh"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 17423880
+ },
+ {
+  "iso": "CM",
+  "qid": "Q1009",
+  "name": "Cameroun",
+  "capitals": [
+   "Yaoundé"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 28372687
+ },
+ {
+  "iso": "CA",
+  "qid": "Q16",
+  "name": "Canada",
+  "capitals": [
+   "Ottawa"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 36991981
+ },
+ {
+  "iso": "CV",
+  "qid": "Q1011",
+  "name": "Cap-Vert",
+  "capitals": [
+   "Praia"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 555988
+ },
+ {
+  "iso": "CL",
+  "qid": "Q298",
+  "name": "Chili",
+  "capitals": [
+   "Santiago"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 19458000
+ },
+ {
+  "iso": "CY",
+  "qid": "Q229",
+  "name": "Chypre",
+  "capitals": [
+   "Nicosie"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 1344976
+ },
+ {
+  "iso": "CO",
+  "qid": "Q739",
+  "name": "Colombie",
+  "capitals": [
+   "Bogota"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 52321152
+ },
+ {
+  "iso": "KM",
+  "qid": "Q970",
+  "name": "Comores",
+  "capitals": [
+   "Moroni"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 902348
+ },
+ {
+  "iso": "KP",
+  "qid": "Q423",
+  "name": "Corée du Nord",
+  "capitals": [
+   "Pyongyang"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 26418204
+ },
+ {
+  "iso": "KR",
+  "qid": "Q884",
+  "name": "Corée du Sud",
+  "capitals": [
+   "Séoul"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 51466201
+ },
+ {
+  "iso": "CR",
+  "qid": "Q800",
+  "name": "Costa Rica",
+  "capitals": [
+   "San José"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 5265575
+ },
+ {
+  "iso": "CI",
+  "qid": "Q1008",
+  "name": "Côte d'Ivoire",
+  "capitals": [
+   "Yamoussoukro"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 31165654
+ },
+ {
+  "iso": "HR",
+  "qid": "Q224",
+  "name": "Croatie",
+  "capitals": [
+   "Zagreb"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 3871833
+ },
+ {
+  "iso": "CU",
+  "qid": "Q241",
+  "name": "Cuba",
+  "capitals": [
+   "La Havane"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 10985974
+ },
+ {
+  "iso": "DJ",
+  "qid": "Q977",
+  "name": "Djibouti",
+  "capitals": [
+   "Djibouti"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 1152944
+ },
+ {
+  "iso": "DM",
+  "qid": "Q784",
+  "name": "Dominique",
+  "capitals": [
+   "Roseau"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 74656
+ },
+ {
+  "iso": "EG",
+  "qid": "Q79",
+  "name": "Égypte",
+  "capitals": [
+   "Le Caire"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 114535772
+ },
+ {
+  "iso": "AE",
+  "qid": "Q878",
+  "name": "Émirats arabes unis",
+  "capitals": [
+   "Abou Dabi"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 9890400
+ },
+ {
+  "iso": "EC",
+  "qid": "Q736",
+  "name": "Équateur",
+  "capitals": [
+   "Quito"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 16938986
+ },
+ {
+  "iso": "ER",
+  "qid": "Q986",
+  "name": "Érythrée",
+  "capitals": [
+   "Asmara"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 3497000
+ },
+ {
+  "iso": "ES",
+  "qid": "Q29",
+  "name": "Espagne",
+  "capitals": [
+   "Madrid"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 48592909
+ },
+ {
+  "iso": "EE",
+  "qid": "Q191",
+  "name": "Estonie",
+  "capitals": [
+   "Tallinn"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 1369995
+ },
+ {
+  "iso": "SZ",
+  "qid": "Q1050",
+  "name": "Eswatini",
+  "capitals": [
+   "Lobamba",
+   "Mbabane"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 1230506
+ },
+ {
+  "iso": "PS",
+  "qid": "Q219060",
+  "name": "État de Palestine",
+  "capitals": [
+   "Jérusalem-Est",
+   "Ramallah"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 5227193
+ },
+ {
+  "iso": "FM",
+  "qid": "Q702",
+  "name": "États fédérés de Micronésie",
+  "capitals": [
+   "Palikir"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 75817
+ },
+ {
+  "iso": "US",
+  "qid": "Q30",
+  "name": "États-Unis",
+  "capitals": [
+   "Washington"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 340110988
+ },
+ {
+  "iso": "ET",
+  "qid": "Q115",
+  "name": "Éthiopie",
+  "capitals": [
+   "Addis-Abeba"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 128691692
+ },
+ {
+  "iso": "FJ",
+  "qid": "Q712",
+  "name": "Fidji",
+  "capitals": [
+   "Suva"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 926276
+ },
+ {
+  "iso": "FI",
+  "qid": "Q33",
+  "name": "Finlande",
+  "capitals": [
+   "Helsinki"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 5652881
+ },
+ {
+  "iso": "FR",
+  "qid": "Q142",
+  "name": "France",
+  "capitals": [
+   "Paris"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 68605616
+ },
+ {
+  "iso": "GA",
+  "qid": "Q1000",
+  "name": "Gabon",
+  "capitals": [
+   "Libreville"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 2025137
+ },
+ {
+  "iso": "GM",
+  "qid": "Q1005",
+  "name": "Gambie",
+  "capitals": [
+   "Banjul"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 2639916
+ },
+ {
+  "iso": "GE",
+  "qid": "Q230",
+  "name": "Géorgie",
+  "capitals": [
+   "Tbilissi"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 3929581
+ },
+ {
+  "iso": "GH",
+  "qid": "Q117",
+  "name": "Ghana",
+  "capitals": [
+   "Accra"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 32833031
+ },
+ {
+  "iso": "GR",
+  "qid": "Q41",
+  "name": "Grèce",
+  "capitals": [
+   "Athènes"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 10482487
+ },
+ {
+  "iso": "GD",
+  "qid": "Q769",
+  "name": "Grenade",
+  "capitals": [
+   "Saint-Georges"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 114299
+ },
+ {
+  "iso": "GT",
+  "qid": "Q774",
+  "name": "Guatemala",
+  "capitals": [
+   "Guatemala"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 17263239
+ },
+ {
+  "iso": "GN",
+  "qid": "Q1006",
+  "name": "Guinée",
+  "capitals": [
+   "Conakry"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 17521167
+ },
+ {
+  "iso": "GQ",
+  "qid": "Q983",
+  "name": "Guinée équatoriale",
+  "capitals": [
+   "Ciudad de la Paz"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 1847549
+ },
+ {
+  "iso": "GW",
+  "qid": "Q1007",
+  "name": "Guinée-Bissau",
+  "capitals": [
+   "Bissau"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 1861283
+ },
+ {
+  "iso": "GY",
+  "qid": "Q734",
+  "name": "Guyana",
+  "capitals": [
+   "Georgetown"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 878674
+ },
+ {
+  "iso": "HT",
+  "qid": "Q790",
+  "name": "Haïti",
+  "capitals": [
+   "Port-au-Prince"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 10981229
+ },
+ {
+  "iso": "HN",
+  "qid": "Q783",
+  "name": "Honduras",
+  "capitals": [
+   "Tegucigalpa"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 8303771
+ },
+ {
+  "iso": "HU",
+  "qid": "Q28",
+  "name": "Hongrie",
+  "capitals": [
+   "Budapest"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 9603634
+ },
+ {
+  "iso": "MH",
+  "qid": "Q709",
+  "name": "Îles Marshall",
+  "capitals": [
+   "Majuro"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 53127
+ },
+ {
+  "iso": "SB",
+  "qid": "Q685",
+  "name": "Îles Salomon",
+  "capitals": [
+   "Honiara"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 611343
+ },
+ {
+  "iso": "IN",
+  "qid": "Q668",
+  "name": "Inde",
+  "capitals": [
+   "New Delhi"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 1326093247
+ },
+ {
+  "iso": "ID",
+  "qid": "Q252",
+  "name": "Indonésie",
+  "capitals": [
+   "Jakarta"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 275439000
+ },
+ {
+  "iso": "IQ",
+  "qid": "Q796",
+  "name": "Irak",
+  "capitals": [
+   "Bagdad"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 38274618
+ },
+ {
+  "iso": "IR",
+  "qid": "Q794",
+  "name": "Iran",
+  "capitals": [
+   "Téhéran"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 92417700
+ },
+ {
+  "iso": "IE",
+  "qid": "Q27",
+  "name": "Irlande",
+  "capitals": [
+   "Dublin"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 5149139
+ },
+ {
+  "iso": "IS",
+  "qid": "Q189",
+  "name": "Islande",
+  "capitals": [
+   "Reykjavik"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 364260
+ },
+ {
+  "iso": "IL",
+  "qid": "Q801",
+  "name": "Israël",
+  "capitals": [
+   "Jérusalem"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 9840000
+ },
+ {
+  "iso": "IT",
+  "qid": "Q38",
+  "name": "Italie",
+  "capitals": [
+   "Rome"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 58850717
+ },
+ {
+  "iso": "JM",
+  "qid": "Q766",
+  "name": "Jamaïque",
+  "capitals": [
+   "Kingston"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 2697983
+ },
+ {
+  "iso": "JP",
+  "qid": "Q17",
+  "name": "Japon",
+  "capitals": [
+   "Tokyo"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 123802000
+ },
+ {
+  "iso": "JO",
+  "qid": "Q810",
+  "name": "Jordanie",
+  "capitals": [
+   "Amman"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 10428241
+ },
+ {
+  "iso": "KZ",
+  "qid": "Q232",
+  "name": "Kazakhstan",
+  "capitals": [
+   "Astana"
+  ],
+  "continents": [
+   "Europe",
+   "Asie"
+  ],
+  "population": 20139914
+ },
+ {
+  "iso": "KE",
+  "qid": "Q114",
+  "name": "Kenya",
+  "capitals": [
+   "Nairobi"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 48468138
+ },
+ {
+  "iso": "KG",
+  "qid": "Q813",
+  "name": "Kirghizistan",
+  "capitals": [
+   "Bichkek"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 7281800
+ },
+ {
+  "iso": "KI",
+  "qid": "Q710",
+  "name": "Kiribati",
+  "capitals": [
+   "Tarawa-Sud"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 134518
+ },
+ {
+  "iso": "KW",
+  "qid": "Q817",
+  "name": "Koweït",
+  "capitals": [
+   "Koweït"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 4464000
+ },
+ {
+  "iso": "LA",
+  "qid": "Q819",
+  "name": "Laos",
+  "capitals": [
+   "Vientiane"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 6858160
+ },
+ {
+  "iso": "LS",
+  "qid": "Q1013",
+  "name": "Lesotho",
+  "capitals": [
+   "Maseru"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 2007201
+ },
+ {
+  "iso": "LV",
+  "qid": "Q211",
+  "name": "Lettonie",
+  "capitals": [
+   "Riga"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 1845096
+ },
+ {
+  "iso": "LB",
+  "qid": "Q822",
+  "name": "Liban",
+  "capitals": [
+   "Beyrouth"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 6100075
+ },
+ {
+  "iso": "LR",
+  "qid": "Q1014",
+  "name": "Liberia",
+  "capitals": [
+   "Monrovia"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 5214030
+ },
+ {
+  "iso": "LY",
+  "qid": "Q1016",
+  "name": "Libye",
+  "capitals": [
+   "Tripoli"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 7381023
+ },
+ {
+  "iso": "LI",
+  "qid": "Q347",
+  "name": "Liechtenstein",
+  "capitals": [
+   "Vaduz"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 37922
+ },
+ {
+  "iso": "LT",
+  "qid": "Q37",
+  "name": "Lituanie",
+  "capitals": [
+   "Vilnius"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 2860002
+ },
+ {
+  "iso": "LU",
+  "qid": "Q32",
+  "name": "Luxembourg",
+  "capitals": [
+   "Luxembourg"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 690959
+ },
+ {
+  "iso": "MK",
+  "qid": "Q221",
+  "name": "Macédoine du Nord",
+  "capitals": [
+   "Skopje"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 1836713
+ },
+ {
+  "iso": "MG",
+  "qid": "Q1019",
+  "name": "Madagascar",
+  "capitals": [
+   "Antananarivo"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 31964956
+ },
+ {
+  "iso": "MY",
+  "qid": "Q833",
+  "name": "Malaisie",
+  "capitals": [
+   "Kuala Lumpur"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 34231700
+ },
+ {
+  "iso": "MW",
+  "qid": "Q1020",
+  "name": "Malawi",
+  "capitals": [
+   "Lilongwe"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 17563749
+ },
+ {
+  "iso": "MV",
+  "qid": "Q826",
+  "name": "Maldives",
+  "capitals": [
+   "Malé"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 436330
+ },
+ {
+  "iso": "ML",
+  "qid": "Q912",
+  "name": "Mali",
+  "capitals": [
+   "Bamako"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 22395489
+ },
+ {
+  "iso": "MT",
+  "qid": "Q233",
+  "name": "Malte",
+  "capitals": [
+   "La Valette"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 553214
+ },
+ {
+  "iso": "MA",
+  "qid": "Q1028",
+  "name": "Maroc",
+  "capitals": [
+   "Rabat"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 36828330
+ },
+ {
+  "iso": "MU",
+  "qid": "Q1027",
+  "name": "Maurice",
+  "capitals": [
+   "Port-Louis"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 1264613
+ },
+ {
+  "iso": "MR",
+  "qid": "Q1025",
+  "name": "Mauritanie",
+  "capitals": [
+   "Nouakchott"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 4736139
+ },
+ {
+  "iso": "MX",
+  "qid": "Q96",
+  "name": "Mexique",
+  "capitals": [
+   "Mexico"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 132274416
+ },
+ {
+  "iso": "MD",
+  "qid": "Q217",
+  "name": "Moldavie",
+  "capitals": [
+   "Chișinău"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 2409207
+ },
+ {
+  "iso": "MC",
+  "qid": "Q235",
+  "name": "Monaco",
+  "capitals": [
+   "Monaco"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 38857
+ },
+ {
+  "iso": "MN",
+  "qid": "Q711",
+  "name": "Mongolie",
+  "capitals": [
+   "Oulan-Bator"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 3409939
+ },
+ {
+  "iso": "ME",
+  "qid": "Q236",
+  "name": "Monténégro",
+  "capitals": [
+   "Podgorica"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 617213
+ },
+ {
+  "iso": "MZ",
+  "qid": "Q1029",
+  "name": "Mozambique",
+  "capitals": [
+   "Maputo"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 29668834
+ },
+ {
+  "iso": "NA",
+  "qid": "Q1030",
+  "name": "Namibie",
+  "capitals": [
+   "Windhoek"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 2533794
+ },
+ {
+  "iso": "NR",
+  "qid": "Q697",
+  "name": "Nauru",
+  "capitals": [
+   "Yaren"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 13650
+ },
+ {
+  "iso": "NP",
+  "qid": "Q837",
+  "name": "Népal",
+  "capitals": [
+   "Katmandou"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 29164578
+ },
+ {
+  "iso": "NI",
+  "qid": "Q811",
+  "name": "Nicaragua",
+  "capitals": [
+   "Managua"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 5142098
+ },
+ {
+  "iso": "NE",
+  "qid": "Q1032",
+  "name": "Niger",
+  "capitals": [
+   "Niamey"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 21477348
+ },
+ {
+  "iso": "NG",
+  "qid": "Q1033",
+  "name": "Nigeria",
+  "capitals": [
+   "Abuja"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 211400708
+ },
+ {
+  "iso": "NO",
+  "qid": "Q20",
+  "name": "Norvège",
+  "capitals": [],
+  "continents": [
+   "Europe"
+  ],
+  "population": 5627400
+ },
+ {
+  "iso": "NZ",
+  "qid": "Q664",
+  "name": "Nouvelle-Zélande",
+  "capitals": [
+   "Wellington"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 5307800
+ },
+ {
+  "iso": "OM",
+  "qid": "Q842",
+  "name": "Oman",
+  "capitals": [
+   "Mascate"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 4829480
+ },
+ {
+  "iso": "UG",
+  "qid": "Q1036",
+  "name": "Ouganda",
+  "capitals": [
+   "Kampala"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 47123531
+ },
+ {
+  "iso": "UZ",
+  "qid": "Q265",
+  "name": "Ouzbékistan",
+  "capitals": [
+   "Tachkent"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 34915100
+ },
+ {
+  "iso": "PK",
+  "qid": "Q843",
+  "name": "Pakistan",
+  "capitals": [
+   "Islamabad"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 223773700
+ },
+ {
+  "iso": "PW",
+  "qid": "Q695",
+  "name": "Palaos",
+  "capitals": [
+   "Ngerulmud"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 21729
+ },
+ {
+  "iso": "PA",
+  "qid": "Q804",
+  "name": "Panama",
+  "capitals": [
+   "Panama"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 4570133
+ },
+ {
+  "iso": "PG",
+  "qid": "Q691",
+  "name": "Papouasie-Nouvelle-Guinée",
+  "capitals": [
+   "Port Moresby"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 8935000
+ },
+ {
+  "iso": "PY",
+  "qid": "Q733",
+  "name": "Paraguay",
+  "capitals": [
+   "Asuncion"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 6811297
+ },
+ {
+  "iso": "PE",
+  "qid": "Q419",
+  "name": "Pérou",
+  "capitals": [
+   "Lima"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 34157732
+ },
+ {
+  "iso": "PH",
+  "qid": "Q928",
+  "name": "Philippines",
+  "capitals": [
+   "Manille"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 112729484
+ },
+ {
+  "iso": "PL",
+  "qid": "Q36",
+  "name": "Pologne",
+  "capitals": [
+   "Varsovie"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 37563071
+ },
+ {
+  "iso": "PT",
+  "qid": "Q45",
+  "name": "Portugal",
+  "capitals": [
+   "Lisbonne"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 10347892
+ },
+ {
+  "iso": "QA",
+  "qid": "Q846",
+  "name": "Qatar",
+  "capitals": [
+   "Doha"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 2639211
+ },
+ {
+  "iso": "CF",
+  "qid": "Q929",
+  "name": "République centrafricaine",
+  "capitals": [
+   "Bangui"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 5152421
+ },
+ {
+  "iso": "CD",
+  "qid": "Q974",
+  "name": "République démocratique du Congo",
+  "capitals": [
+   "Kinshasa"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 105789731
+ },
+ {
+  "iso": "DO",
+  "qid": "Q786",
+  "name": "République dominicaine",
+  "capitals": [
+   "Saint-Domingue"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 10760028
+ },
+ {
+  "iso": "CG",
+  "qid": "Q971",
+  "name": "République du Congo",
+  "capitals": [
+   "Brazzaville"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 6142180
+ },
+ {
+  "iso": "CN",
+  "qid": "Q148",
+  "name": "République populaire de Chine",
+  "capitals": [
+   "Pékin"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 1404890000
+ },
+ {
+  "iso": "RO",
+  "qid": "Q218",
+  "name": "Roumanie",
+  "capitals": [
+   "Bucarest"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 19053815
+ },
+ {
+  "iso": "NL",
+  "qid": "Q29999",
+  "name": "Royaume des Pays-Bas",
+  "capitals": [
+   "Amsterdam"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 17100715
+ },
+ {
+  "iso": "GB",
+  "qid": "Q145",
+  "name": "Royaume-Uni",
+  "capitals": [
+   "Londres"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 67326569
+ },
+ {
+  "iso": "RU",
+  "qid": "Q159",
+  "name": "Russie",
+  "capitals": [
+   "Moscou"
+  ],
+  "continents": [
+   "Europe",
+   "Asie",
+   "Eurasie"
+  ],
+  "population": 146119928
+ },
+ {
+  "iso": "RW",
+  "qid": "Q1037",
+  "name": "Rwanda",
+  "capitals": [
+   "Kigali"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 14569341
+ },
+ {
+  "iso": "KN",
+  "qid": "Q763",
+  "name": "Saint-Christophe-et-Niévès",
+  "capitals": [
+   "Basseterre"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 46922
+ },
+ {
+  "iso": "SM",
+  "qid": "Q238",
+  "name": "Saint-Marin",
+  "capitals": [
+   "Saint-Marin"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 34167
+ },
+ {
+  "iso": "VC",
+  "qid": "Q757",
+  "name": "Saint-Vincent-et-les-Grenadines",
+  "capitals": [
+   "Kingstown"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 109296
+ },
+ {
+  "iso": "LC",
+  "qid": "Q760",
+  "name": "Sainte-Lucie",
+  "capitals": [
+   "Castries"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 167591
+ },
+ {
+  "iso": "SV",
+  "qid": "Q792",
+  "name": "Salvador",
+  "capitals": [
+   "San Salvador"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 6029976
+ },
+ {
+  "iso": "WS",
+  "qid": "Q683",
+  "name": "Samoa",
+  "capitals": [
+   "Apia"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 200010
+ },
+ {
+  "iso": "ST",
+  "qid": "Q1039",
+  "name": "Sao Tomé-et-Principe",
+  "capitals": [
+   "São Tomé"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 204327
+ },
+ {
+  "iso": "SN",
+  "qid": "Q1041",
+  "name": "Sénégal",
+  "capitals": [
+   "Dakar"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 16876720
+ },
+ {
+  "iso": "RS",
+  "qid": "Q403",
+  "name": "Serbie",
+  "capitals": [
+   "Belgrade"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 6605168
+ },
+ {
+  "iso": "SC",
+  "qid": "Q1042",
+  "name": "Seychelles",
+  "capitals": [
+   "Victoria"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 119773
+ },
+ {
+  "iso": "SL",
+  "qid": "Q1044",
+  "name": "Sierra Leone",
+  "capitals": [
+   "Freetown"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 7557212
+ },
+ {
+  "iso": "SG",
+  "qid": "Q334",
+  "name": "Singapour",
+  "capitals": [
+   "Singapour"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 5866139
+ },
+ {
+  "iso": "SK",
+  "qid": "Q214",
+  "name": "Slovaquie",
+  "capitals": [
+   "Bratislava"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 5409407
+ },
+ {
+  "iso": "SI",
+  "qid": "Q215",
+  "name": "Slovénie",
+  "capitals": [
+   "Ljubljana"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 2066880
+ },
+ {
+  "iso": "SO",
+  "qid": "Q1045",
+  "name": "Somalie",
+  "capitals": [
+   "Mogadiscio"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 11031386
+ },
+ {
+  "iso": "SD",
+  "qid": "Q1049",
+  "name": "Soudan",
+  "capitals": [
+   "Khartoum"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 40533330
+ },
+ {
+  "iso": "SS",
+  "qid": "Q958",
+  "name": "Soudan du Sud",
+  "capitals": [
+   "Djouba"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 12575714
+ },
+ {
+  "iso": "LK",
+  "qid": "Q854",
+  "name": "Sri Lanka",
+  "capitals": [
+   "Sri Jayawardenapura",
+   "Colombo"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 21444000
+ },
+ {
+  "iso": "SE",
+  "qid": "Q34",
+  "name": "Suède",
+  "capitals": [
+   "Stockholm"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 10609460
+ },
+ {
+  "iso": "CH",
+  "qid": "Q39",
+  "name": "Suisse",
+  "capitals": [
+   "Berne"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 9104063
+ },
+ {
+  "iso": "SR",
+  "qid": "Q730",
+  "name": "Suriname",
+  "capitals": [
+   "Paramaribo"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 563402
+ },
+ {
+  "iso": "SY",
+  "qid": "Q858",
+  "name": "Syrie",
+  "capitals": [
+   "Damas"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 23865423
+ },
+ {
+  "iso": "TJ",
+  "qid": "Q863",
+  "name": "Tadjikistan",
+  "capitals": [
+   "Douchanbé"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 9504000
+ },
+ {
+  "iso": "TW",
+  "qid": "Q865",
+  "name": "Taïwan",
+  "capitals": [
+   "Taipei"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 23262544
+ },
+ {
+  "iso": "TZ",
+  "qid": "Q924",
+  "name": "Tanzanie",
+  "capitals": [
+   "Dodoma"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 57310019
+ },
+ {
+  "iso": "TD",
+  "qid": "Q657",
+  "name": "Tchad",
+  "capitals": [
+   "N'Djaména"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 19319064
+ },
+ {
+  "iso": "CZ",
+  "qid": "Q213",
+  "name": "Tchéquie",
+  "capitals": [
+   "Prague"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 10909500
+ },
+ {
+  "iso": "TH",
+  "qid": "Q869",
+  "name": "Thaïlande",
+  "capitals": [
+   "Bangkok"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 66188503
+ },
+ {
+  "iso": "TL",
+  "qid": "Q574",
+  "name": "Timor oriental",
+  "capitals": [
+   "Dili"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 1400638
+ },
+ {
+  "iso": "TG",
+  "qid": "Q945",
+  "name": "Togo",
+  "capitals": [
+   "Lomé"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 7797694
+ },
+ {
+  "iso": "TO",
+  "qid": "Q678",
+  "name": "Tonga",
+  "capitals": [
+   "Nukuʻalofa"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 108020
+ },
+ {
+  "iso": "TT",
+  "qid": "Q754",
+  "name": "Trinité-et-Tobago",
+  "capitals": [
+   "Port-d'Espagne"
+  ],
+  "continents": [
+   "Amérique du Nord"
+  ],
+  "population": 1369125
+ },
+ {
+  "iso": "TN",
+  "qid": "Q948",
+  "name": "Tunisie",
+  "capitals": [
+   "Tunis"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 11565204
+ },
+ {
+  "iso": "TM",
+  "qid": "Q874",
+  "name": "Turkménistan",
+  "capitals": [
+   "Achgabat"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 6117933
+ },
+ {
+  "iso": "TR",
+  "qid": "Q43",
+  "name": "Turquie",
+  "capitals": [
+   "Ankara"
+  ],
+  "continents": [
+   "Europe",
+   "Asie"
+  ],
+  "population": 85372377
+ },
+ {
+  "iso": "TV",
+  "qid": "Q672",
+  "name": "Tuvalu",
+  "capitals": [
+   "Funafuti"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 10643
+ },
+ {
+  "iso": "UA",
+  "qid": "Q212",
+  "name": "Ukraine",
+  "capitals": [
+   "Kiev"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 41167335
+ },
+ {
+  "iso": "UY",
+  "qid": "Q77",
+  "name": "Uruguay",
+  "capitals": [
+   "Montevideo"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 3444263
+ },
+ {
+  "iso": "VU",
+  "qid": "Q686",
+  "name": "Vanuatu",
+  "capitals": [
+   "Port-Vila"
+  ],
+  "continents": [
+   "Océanie"
+  ],
+  "population": 300019
+ },
+ {
+  "iso": "VA",
+  "qid": "Q237",
+  "name": "Vatican",
+  "capitals": [
+   "Vatican"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "population": 949
+ },
+ {
+  "iso": "VE",
+  "qid": "Q717",
+  "name": "Venezuela",
+  "capitals": [
+   "Caracas"
+  ],
+  "continents": [
+   "Amérique du Sud"
+  ],
+  "population": 31250306
+ },
+ {
+  "iso": "VN",
+  "qid": "Q881",
+  "name": "Vietnam",
+  "capitals": [
+   "Hanoï"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 96208984
+ },
+ {
+  "iso": "YE",
+  "qid": "Q805",
+  "name": "Yémen",
+  "capitals": [
+   "Aden",
+   "Sanaa"
+  ],
+  "continents": [
+   "Asie"
+  ],
+  "population": 28250420
+ },
+ {
+  "iso": "ZM",
+  "qid": "Q953",
+  "name": "Zambie",
+  "capitals": [
+   "Lusaka"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 19610769
+ },
+ {
+  "iso": "ZW",
+  "qid": "Q954",
+  "name": "Zimbabwe",
+  "capitals": [
+   "Harare"
+  ],
+  "continents": [
+   "Afrique"
+  ],
+  "population": 15178979
+ }
+]

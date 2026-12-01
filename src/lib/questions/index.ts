@@ -1,0 +1,44 @@
+import { BANK, wikiUrl } from "@/data/bank";
+import { pick, withChoices } from "../random";
+import type { Category, Question } from "../types";
+import { capitalQuestion, flagQuestion } from "./countries";
+import { mathQuestion } from "./math";
+
+function bankQuestion(category: "sciences" | "culture", level: number, avoid: Set<string>): Question {
+  const all = BANK.filter((b) => b.category === category);
+  // Même niveau si possible, sinon le niveau le plus proche.
+  const byDistance = [0, 1, 2, 3, 4].flatMap((d) => [level - d, level + d]);
+  let pool: typeof all = [];
+  for (const l of byDistance) {
+    pool = all.filter((b) => b.level === l && !avoid.has("q:" + b.id));
+    if (pool.length) break;
+  }
+  if (!pool.length) pool = all.filter((b) => b.level === level);
+  const b = pick(pool);
+  const { choices, answerIndex } = withChoices(b.answer, b.wrong);
+  return {
+    ref: "q:" + b.id,
+    category,
+    level: b.level,
+    prompt: b.prompt,
+    choices,
+    answerIndex,
+    explanation: b.explanation,
+    source: { label: "Wikipédia", url: wikiUrl(b.source) },
+  };
+}
+
+export function makeQuestion(category: Category, level: number, avoid: Set<string>): Question {
+  const l = Math.min(5, Math.max(1, level));
+  switch (category) {
+    case "capitals":
+      return capitalQuestion(l, avoid);
+    case "flags":
+      return flagQuestion(l, avoid);
+    case "math":
+      return mathQuestion(l);
+    case "sciences":
+    case "culture":
+      return bankQuestion(category, l, avoid);
+  }
+}

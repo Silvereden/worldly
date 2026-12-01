@@ -6,14 +6,27 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "data:countries": "node scripts/fetch-countries.mjs && node scripts/build-countries.mjs",
+    "icons": "node scripts/build-icons.mjs",
+    "db:validate": "node scripts/validate-schema.mjs",
+    "db:check": "node scripts/check-supabase.mjs",
+    "db:seed": "node scripts/seed.mjs",
+    "job": "node scripts/run-job.mjs",
+    "report": "node scripts/ingest-report.mjs",
+    "retag": "node scripts/retag-countries.mts",
+    "snapshot": "node scripts/snapshot.mjs"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "fast-xml-parser": "^5.12.1",
+    "flag-icons": "^7.6.0",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
