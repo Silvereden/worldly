@@ -1,4 +1,4 @@
-export const CATEGORIES = ["capitals", "flags", "math", "sciences", "culture"] as const;
+export const CATEGORIES = ["capitals", "flags", "math", "sciences", "culture", "leaders", "animals"] as const;
 export type Category = (typeof CATEGORIES)[number];
 
 export const CATEGORY_INFO: Record<Category, { label: string; emoji: string; color: string }> = {
@@ -7,6 +7,8 @@ export const CATEGORY_INFO: Record<Category, { label: string; emoji: string; col
   math: { label: "Maths", emoji: "➕", color: "var(--c-math)" },
   sciences: { label: "Sciences", emoji: "🔬", color: "var(--c-sciences)" },
   culture: { label: "Culture générale", emoji: "📚", color: "var(--c-culture)" },
+  leaders: { label: "Dirigeants", emoji: "🏛️", color: "var(--c-leaders)" },
+  animals: { label: "Animaux", emoji: "🦁", color: "var(--c-animals)" },
 };
 
 export const LEVELS = [
@@ -70,6 +72,7 @@ export type Question = {
   prompt: string;
   subject?: string; // mot affiché en grand (nom du pays, calcul…)
   flagIso?: string;
+  image?: string; // photo à afficher (Wikimedia Commons), si la question en a une
   choices: string[];
   answerIndex: number;
   explanation: string;

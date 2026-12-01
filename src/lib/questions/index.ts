@@ -3,6 +3,8 @@ import { pick, withChoices } from "../random";
 import type { Category, Question } from "../types";
 import { capitalQuestion, flagQuestion } from "./countries";
 import { mathQuestion } from "./math";
+import { leaderQuestion } from "./leaders";
+import { animalQuestion } from "./animals";
 
 function bankQuestion(category: "sciences" | "culture", level: number, avoid: Set<string>): Question {
   const all = BANK.filter((b) => b.category === category);
@@ -40,5 +42,9 @@ export function makeQuestion(category: Category, level: number, avoid: Set<strin
     case "sciences":
     case "culture":
       return bankQuestion(category, l, avoid);
+    case "leaders":
+      return leaderQuestion(l, avoid);
+    case "animals":
+      return animalQuestion(l, avoid);
   }
 }

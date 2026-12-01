@@ -16,7 +16,7 @@ npm run build && npm start   # version de production (service worker et hors lig
 |---|---|---|
 | **Aujourd'hui** | Le savais-tu (anecdote du jour + archive), Ce jour-là, un pays à découvrir (une région différente chaque jour) | Wikipédia (CC BY-SA), API Wikimedia |
 | **Explorer** | 194 pays (recherche, filtre par région), fiches pays (repères, dirigeants, économie, présentation), dirigeants du monde, fiches dirigeants | Wikidata (CC0), Banque mondiale (CC BY 4.0), Wikipédia, Wikimedia Commons |
-| **Jouer** | Le jeu en famille, inchangé (niveaux par domaine, points, récompenses, hors ligne) | Stockage sur l'appareil |
+| **Jouer** | Le jeu en famille : 7 catégories (capitales, drapeaux, maths, sciences, culture, **dirigeants**, **animaux**), niveaux par domaine, points, récompenses | Wikidata, GBIF (via `npm run game:packs`) · stockage sur l'appareil |
 | **Moi** | Favoris, thème, liste des sources | Stockage sur l'appareil |
 
 Chaque information affiche sa source (et son année pour les chiffres). Quand les données des dirigeants sont ambiguës dans Wikidata, l'app affiche « À vérifier » au lieu de choisir.
@@ -40,6 +40,8 @@ Chaque information affiche sa source (et son année pour les chiffres). Quand le
 | `npm run db:seed` | Enregistre les 194 pays et le registre des sources dans Supabase |
 | `npm run job ingest` | Lance une collecte des flux RSS (serveur démarré sur le port 3001) |
 | `npm run report` | Bilan de la collecte par région, pays, langue, agence |
+| `npm run snapshot` | Enregistre une copie de secours des données Wikidata (pays, dirigeants) |
+| `npm run game:packs` | Régénère les questions Dirigeants et Animaux du jeu (après `npm run snapshot`) |
 | `npm run db:validate` | Vérifie le schéma SQL (`supabase/migrations`) sur une base Postgres embarquée |
 | `node scripts/probe-rss.mjs` | Teste les flux RSS des médias (phase 2) |
 | `node scripts/probe-institutions.mjs` | Teste les API institutionnelles (phase 2) |

@@ -21,6 +21,8 @@
   --c-math: #7a55c7;
   --c-sciences: #2f8f5b;
   --c-culture: #c58a12;
+  --c-leaders: #3d5a80;
+  --c-animals: #8a5a2b;
   color-scheme: light;
 }
 
@@ -43,6 +45,8 @@
   --c-math: #a585ec;
   --c-sciences: #57c48a;
   --c-culture: #e6b04a;
+  --c-leaders: #8fb3d9;
+  --c-animals: #d9a066;
   color-scheme: dark;
 }
 

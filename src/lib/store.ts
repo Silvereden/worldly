@@ -25,7 +25,12 @@ const listeners = new Set<() => void>();
 function load(): AppState {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) return { ...EMPTY, ...JSON.parse(raw) };
+    if (raw) {
+      const saved = { ...EMPTY, ...JSON.parse(raw) } as AppState;
+      // Nouvelles catégories ajoutées après la création des profils : on complète sans toucher aux niveaux existants.
+      saved.members = saved.members.map((m) => ({ ...m, skills: { ...initialSkills(m.ageBand), ...m.skills } }));
+      return saved;
+    }
   } catch {
     // Données illisibles : on repart de zéro plutôt que de planter.
   }

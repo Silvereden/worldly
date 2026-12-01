@@ -30,7 +30,8 @@ export type GameSummary = { record: GameRecord; players: PlayerSummary[]; mode: 
 type Turn = { memberId: string; category: Category };
 type Outcome = { correct: boolean; points: number; levelUp: { category: Category; level: number } | null; chosen: number };
 
-export const PLACEMENT_PER_CATEGORY = 5;
+// 7 domaines × 4 questions = 28 questions pour la partie de découverte.
+export const PLACEMENT_PER_CATEGORY = 4;
 
 function buildTurns(config: GameConfig): Turn[] {
   if (config.mode === "placement") {
@@ -259,6 +260,10 @@ export function Game({ state, config, onFinish, onQuit }: { state: AppState; con
 
           <Card className="mt-4 text-center">
             <p className="text-lg text-muted">{frenchSpacing(question.prompt)}</p>
+            {question.image && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={question.image} alt="Photo à identifier" className="mx-auto mt-4 h-48 w-full max-w-sm rounded-2xl border border-line bg-surface-2 object-cover" />
+            )}
             {question.flagIso && (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={`/flags/${question.flagIso}.svg`} alt="Drapeau à identifier" className="mx-auto mt-4 h-32 w-auto rounded-lg border border-line shadow-sm" />

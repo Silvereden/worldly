@@ -15,7 +15,8 @@
     "job": "node scripts/run-job.mjs",
     "report": "node scripts/ingest-report.mjs",
     "retag": "node scripts/retag-countries.mts",
-    "snapshot": "node scripts/snapshot.mjs"
+    "snapshot": "node scripts/snapshot.mjs",
+    "game:packs": "node scripts/build-game-packs.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.2",
