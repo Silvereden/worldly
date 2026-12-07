@@ -3,10 +3,13 @@ import { Fraunces, Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { TabBar } from "@/components/TabBar";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { dir, isLocale, LOCALES } from "@/i18n/config";
+import { I18nProvider } from "@/i18n/I18nProvider";
+import { messagesFor } from "@/i18n/t";
 import "../globals.css";
 
-const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
+const inter = Inter({ variable: "--font-inter", subsets: ["latin", "cyrillic"] });
 const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"] });
 
 export const metadata: Metadata = {
@@ -42,10 +45,15 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="min-h-full">
-        {children}
-        <Suspense fallback={<TabBar lang={lang} static />}>
-          <TabBar lang={lang} />
-        </Suspense>
+        <I18nProvider lang={lang} messages={messagesFor(lang)}>
+          <Suspense fallback={null}>
+            <LanguageSwitcher />
+          </Suspense>
+          {children}
+          <Suspense fallback={<TabBar lang={lang} static />}>
+            <TabBar lang={lang} />
+          </Suspense>
+        </I18nProvider>
       </body>
     </html>
   );

@@ -49,10 +49,10 @@ export const BANK: BankQuestion[] = [
   q("s305", "sciences", 3, "Comment appelle-t-on le centre d'un atome ?", "Le noyau", ["L'électron", "La molécule", "La cellule"], "Le noyau contient les protons et les neutrons ; les électrons tournent autour.", "Noyau atomique"),
   q("s306", "sciences", 3, "Quel organe filtre le sang pour produire l'urine ?", "Les reins", ["Le foie", "Les poumons", "L'estomac"], "Les deux reins filtrent le sang et éliminent les déchets dans l'urine.", "Rein"),
   // ── Sciences · niveau 4 ──
-  q("s401", "sciences", 4, "Combien de chromosomes contient une cellule humaine (hors cellules reproductrices) ?", "46", ["23", "48", "64"], "46 chromosomes, soit 23 paires.", "Caryotype humain"),
+  q("s401", "sciences", 4, "Combien de chromosomes contient une cellule humaine (hors cellules reproductrices) ?", "46", ["23", "48", "64"], "46 chromosomes, soit 23 paires.", "Caryotype"),
   q("s402", "sciences", 4, "Quelle est la vitesse de la lumière dans le vide, environ ?", "300 000 km/s", ["3 000 km/s", "30 000 km/s", "3 000 000 km/s"], "Exactement 299 792,458 km/s.", "Vitesse de la lumière"),
-  q("s403", "sciences", 4, "Quel élément chimique a pour symbole Fe ?", "Le fer", ["Le fluor", "Le francium", "Le fermium"], "Fe vient du latin ferrum.", "Fer"),
-  q("s404", "sciences", 4, "Qui a formulé la théorie de la relativité ?", "Albert Einstein", ["Isaac Newton", "Marie Curie", "Galilée"], "Relativité restreinte en 1905, relativité générale en 1915.", "Albert Einstein"),
+  q("s403", "sciences", 3, "Quel élément chimique a pour symbole Fe ?", "Le fer", ["Le fluor", "Le francium", "Le fermium"], "Fe vient du latin ferrum.", "Fer"),
+  q("s404", "sciences", 3, "Qui a formulé la théorie de la relativité ?", "Albert Einstein", ["Isaac Newton", "Marie Curie", "Galilée"], "Relativité restreinte en 1905, relativité générale en 1915.", "Albert Einstein"),
   q("s405", "sciences", 4, "Quelle est l'unité de mesure d'une force ?", "Le newton", ["Le joule", "Le watt", "Le pascal"], "Le joule mesure l'énergie, le watt la puissance, le pascal la pression.", "Newton (unité)"),
   q("s406", "sciences", 4, "Quel gaz est le plus abondant dans l'air que nous respirons ?", "L'azote", ["L'oxygène", "Le gaz carbonique", "L'argon"], "L'air contient environ 78 % d'azote et 21 % d'oxygène.", "Atmosphère terrestre"),
   // ── Sciences · niveau 5 ──
@@ -86,10 +86,10 @@ export const BANK: BankQuestion[] = [
   q("c306", "culture", 3, "En quelle année s'est terminée la Seconde Guerre mondiale ?", "1945", ["1918", "1939", "1950"], "Elle a duré de 1939 à 1945.", "Seconde Guerre mondiale"),
   // ── Culture · niveau 4 ──
   q("c401", "culture", 4, "Qui a peint Guernica ?", "Pablo Picasso", ["Salvador Dalí", "Joan Miró", "Francisco de Goya"], "Peint en 1937 après le bombardement de la ville basque de Guernica.", "Guernica (tableau)"),
-  q("c402", "culture", 4, "En quelle année le mur de Berlin est-il tombé ?", "1989", ["1961", "1979", "1991"], "Il avait été construit en 1961.", "Mur de Berlin"),
+  q("c402", "culture", 3, "En quelle année le mur de Berlin est-il tombé ?", "1989", ["1961", "1979", "1991"], "Il avait été construit en 1961.", "Mur de Berlin"),
   q("c403", "culture", 4, "Quel philosophe grec a été le précepteur d'Alexandre le Grand ?", "Aristote", ["Platon", "Socrate", "Épicure"], "Aristote était lui-même l'élève de Platon.", "Aristote"),
   q("c404", "culture", 4, "Qui a écrit Le Rouge et le Noir ?", "Stendhal", ["Gustave Flaubert", "Honoré de Balzac", "Guy de Maupassant"], "Le roman est publié en 1830.", "Le Rouge et le Noir"),
-  q("c405", "culture", 4, "Quelle ville était la capitale de l'Empire byzantin ?", "Constantinople", ["Rome", "Athènes", "Alexandrie"], "Elle s'appelle aujourd'hui Istanbul.", "Constantinople"),
+  q("c405", "culture", 3, "Quelle ville était la capitale de l'Empire byzantin ?", "Constantinople", ["Rome", "Athènes", "Alexandrie"], "Elle s'appelle aujourd'hui Istanbul.", "Constantinople"),
   q("c406", "culture", 4, "Quel traité a créé la Communauté économique européenne en 1957 ?", "Le traité de Rome", ["Le traité de Maastricht", "Le traité de Versailles", "Le traité de Lisbonne"], "Maastricht (1992) a créé l'Union européenne.", "Traité de Rome"),
   // ── Culture · niveau 5 ──
   q("c501", "culture", 5, "Quel écrivain a reçu le prix Nobel de littérature en 1957 ?", "Albert Camus", ["Jean-Paul Sartre", "André Gide", "François Mauriac"], "Il avait alors 44 ans.", "Albert Camus"),
@@ -98,6 +98,24 @@ export const BANK: BankQuestion[] = [
   q("c504", "culture", 5, "Quel mathématicien grec est l'auteur des Éléments ?", "Euclide", ["Pythagore", "Archimède", "Thalès"], "Ce traité de géométrie a été enseigné pendant plus de 2 000 ans.", "Éléments d'Euclide"),
   q("c505", "culture", 5, "Sous quelle dynastie la Cité interdite de Pékin a-t-elle été construite ?", "Les Ming", ["Les Han", "Les Tang", "Les Qing"], "Elle a été construite entre 1406 et 1420.", "Cité interdite"),
   q("c506", "culture", 5, "Qui a écrit De l'esprit des lois (1748) ?", "Montesquieu", ["Voltaire", "Jean-Jacques Rousseau", "Denis Diderot"], "Il y défend la séparation des pouvoirs.", "De l'esprit des lois"),
+  // ── Questions plus exigeantes (ajoutées pour relever le niveau 4-5) ──
+  q("s407", "sciences", 4, "Combien de temps met la lumière du Soleil pour atteindre la Terre ?", "Environ 8 minutes", ["Environ 8 secondes", "Environ 8 heures", "Environ 1 seconde"], "La Terre est à environ 150 millions de km du Soleil : à 300 000 km/s, il faut environ 8 minutes 20 secondes.", "Unité astronomique"),
+  q("s408", "sciences", 4, "Combien d'os compte le squelette d'un adulte ?", "206", ["156", "256", "306"], "Un nouveau-né en a davantage (environ 300) : certains se soudent pendant la croissance.", "Squelette humain"),
+  q("s409", "sciences", 4, "Quelle est la température du zéro absolu ?", "−273,15 °C", ["−100 °C", "−459,67 °C", "0 °C"], "0 kelvin = −273,15 °C : c'est la température la plus basse possible. (−459,67 est sa valeur en degrés Fahrenheit.)", "Zéro absolu"),
+  q("s410", "sciences", 4, "Qui a publié en 1869 la première classification périodique des éléments ?", "Dmitri Mendeleïev", ["Antoine Lavoisier", "John Dalton", "Niels Bohr"], "Mendeleïev a même laissé des cases vides pour des éléments encore inconnus, découverts ensuite.", "Dmitri Mendeleïev"),
+  q("s507", "sciences", 5, "Dans l'ARN, quelle base remplace la thymine de l'ADN ?", "L'uracile", ["La cytosine", "L'adénine", "La guanine"], "L'ADN utilise A, T, G, C ; l'ARN utilise A, U, G, C.", "Uracile"),
+  q("s508", "sciences", 5, "Quelle est la charge électrique d'un électron ?", "−1,6 × 10⁻¹⁹ C", ["+1,6 × 10⁻¹⁹ C", "−9,1 × 10⁻³¹ C", "−6,02 × 10²³ C"], "C'est la charge élémentaire, négative. 9,1 × 10⁻³¹ kg est la masse de l'électron.", "Charge élémentaire"),
+  q("s509", "sciences", 5, "Quelle planète met plus de temps à tourner sur elle-même qu'à faire le tour du Soleil ?", "Vénus", ["Mercure", "Mars", "Neptune"], "Vénus tourne sur elle-même en environ 243 jours terrestres, et autour du Soleil en environ 225 jours.", "Vénus (planète)"),
+  q("s510", "sciences", 5, "Quel est l'élément chimique le plus abondant dans l'Univers ?", "L'hydrogène", ["L'hélium", "L'oxygène", "Le carbone"], "Environ trois quarts de la masse de la matière ordinaire est de l'hydrogène, l'essentiel du reste étant de l'hélium.", "Hydrogène"),
+  q("c407", "culture", 4, "Quelle civilisation a construit le Machu Picchu ?", "Les Incas", ["Les Aztèques", "Les Mayas", "Les Olmèques"], "Cette cité a été bâtie au XVᵉ siècle dans les Andes, au Pérou.", "Machu Picchu"),
+  q("c408", "culture", 4, "Qui a composé Les Quatre Saisons ?", "Antonio Vivaldi", ["Jean-Sébastien Bach", "Wolfgang Amadeus Mozart", "Georg Friedrich Haendel"], "Quatre concertos pour violon publiés en 1725.", "Les Quatre Saisons"),
+  q("c409", "culture", 4, "Quel souverain de l'empire du Mali est resté célèbre pour son pèlerinage à La Mecque en 1324 ?", "Mansa Moussa", ["Soundiata Keïta", "Sonni Ali Ber", "Askia Mohammed"], "Il aurait distribué tant d'or au Caire que le cours du métal y aurait baissé pendant des années.", "Mansa Moussa"),
+  q("c410", "culture", 4, "Qui a écrit Cent ans de solitude ?", "Gabriel García Márquez", ["Jorge Luis Borges", "Pablo Neruda", "Mario Vargas Llosa"], "Roman publié en 1967 ; l'auteur colombien a reçu le prix Nobel de littérature en 1982.", "Cent ans de solitude"),
+  q("c507", "culture", 5, "Quel traité de 1494 partage les terres nouvellement découvertes entre l'Espagne et le Portugal ?", "Le traité de Tordesillas", ["Le traité d'Utrecht", "Le traité de Westphalie", "Le traité de Saragosse"], "Une ligne nord-sud fixée dans l'Atlantique : c'est pourquoi le Brésil est lusophone.", "Traité de Tordesillas"),
+  q("c508", "culture", 5, "Quel savant persan est l'auteur du Canon de la médecine ?", "Avicenne (Ibn Sina)", ["Averroès (Ibn Rochd)", "Al-Khwarizmi", "Razi"], "Ce traité a servi d'ouvrage de référence dans les universités d'Europe jusqu'au XVIIᵉ siècle.", "Avicenne"),
+  q("c509", "culture", 5, "Dans quelle ville se trouve l'université Al Quaraouiyine, fondée en 859 ?", "Fès", ["Le Caire", "Kairouan", "Bagdad"], "Fondée par Fatima al-Fihriya, elle est souvent citée comme la plus ancienne université encore en activité.", "Université Al Quaraouiyine"),
+  q("c510", "culture", 5, "Qui a réalisé le film Les Sept Samouraïs (1954) ?", "Akira Kurosawa", ["Yasujirō Ozu", "Kenji Mizoguchi", "Hayao Miyazaki"], "Ce film japonais a inspiré de nombreux westerns, dont Les Sept Mercenaires.", "Les Sept Samouraïs"),
+  q("c511", "culture", 5, "Quel architecte a conçu la pyramide du Louvre ?", "Ieoh Ming Pei", ["Jean Nouvel", "Le Corbusier", "Renzo Piano"], "Inaugurée en 1989, elle sert d'entrée principale au musée.", "Pyramide du Louvre"),
 ];
 
 export const wikiUrl = (title: string) => "https://fr.wikipedia.org/wiki/" + encodeURIComponent(title.replace(/ /g, "_"));

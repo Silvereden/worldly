@@ -1,0 +1,4 @@
+# Fins de ligne LF partout (évite les conversions Windows qui cassent les outils)
+* text=auto eol=lf
+*.png binary
+*.ico binary

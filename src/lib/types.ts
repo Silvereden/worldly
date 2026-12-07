@@ -1,7 +1,21 @@
 export const CATEGORIES = ["capitals", "flags", "math", "sciences", "culture", "leaders", "animals", "politics"] as const;
-export type Category = (typeof CATEGORIES)[number];
+// Révisions du bac (spécialités et épreuves communes) : jouables à part, hors partie de découverte.
+export const BAC_CATEGORIES = ["bac-math", "bac-pc", "bac-svt", "bac-nsi", "bac-ses", "bac-hggsp", "bac-philo", "bac-francais"] as const;
+export const ALL_CATEGORIES = [...CATEGORIES, ...BAC_CATEGORIES] as const;
+export type GeneralCategory = (typeof CATEGORIES)[number];
+export type BacCategory = (typeof BAC_CATEGORIES)[number];
+export type Category = GeneralCategory | BacCategory;
+export const isBac = (c: Category): c is BacCategory => c.startsWith("bac-");
 
 export const CATEGORY_INFO: Record<Category, { label: string; emoji: string; color: string }> = {
+  "bac-math": { label: "Maths (bac)", emoji: "📐", color: "var(--c-math)" },
+  "bac-pc": { label: "Physique-chimie", emoji: "⚗️", color: "var(--c-sciences)" },
+  "bac-svt": { label: "SVT", emoji: "🧬", color: "var(--c-animals)" },
+  "bac-nsi": { label: "NSI", emoji: "💻", color: "var(--c-capitals)" },
+  "bac-ses": { label: "SES", emoji: "📈", color: "var(--c-culture)" },
+  "bac-hggsp": { label: "HGGSP", emoji: "🗺️", color: "var(--c-leaders)" },
+  "bac-philo": { label: "Philosophie", emoji: "🦉", color: "var(--c-politics)" },
+  "bac-francais": { label: "Français", emoji: "✒️", color: "var(--c-flags)" },
   capitals: { label: "Capitales", emoji: "🌍", color: "var(--c-capitals)" },
   flags: { label: "Drapeaux", emoji: "🚩", color: "var(--c-flags)" },
   math: { label: "Maths", emoji: "➕", color: "var(--c-math)" },
@@ -74,6 +88,7 @@ export type Question = {
   subject?: string; // mot affiché en grand (nom du pays, calcul…)
   flagIso?: string;
   image?: string; // photo à afficher (Wikimedia Commons), si la question en a une
+  notion?: string; // partie du programme (questions du bac)
   choices: string[];
   answerIndex: number;
   explanation: string;

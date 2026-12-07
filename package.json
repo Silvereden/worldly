@@ -18,7 +18,10 @@
     "snapshot": "node scripts/snapshot.mjs",
     "game:packs": "node scripts/build-game-packs.mjs",
     "data:knowledge": "node scripts/build-country-knowledge.mjs",
-    "data:institutions": "node scripts/build-institutions.mjs"
+    "data:institutions": "node scripts/build-institutions.mjs",
+    "data:names": "node scripts/fetch-country-names.mjs",
+    "i18n:check": "node scripts/i18n-check.mjs",
+    "questions:check": "node scripts/check-question-banks.mts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.2",

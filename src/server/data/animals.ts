@@ -24,9 +24,9 @@ type Entity = {
 const claimValue = (e: Entity, p: string) => e.claims?.[p]?.[0]?.mainsnak.datavalue?.value;
 const claimId = (e: Entity, p: string) => (claimValue(e, p) as { id?: string } | undefined)?.id;
 
-async function entities(ids: string[], props = "labels|descriptions|claims|sitelinks"): Promise<Record<string, Entity>> {
+async function entities(ids: string[], props = "labels|descriptions|claims|sitelinks", lang = "fr"): Promise<Record<string, Entity>> {
   if (!ids.length) return {};
-  const d = await getJson<{ entities: Record<string, Entity> }>(`${WD}&action=wbgetentities&ids=${ids.join("|")}&props=${props}&languages=fr|en&sitefilter=frwiki`);
+  const d = await getJson<{ entities: Record<string, Entity> }>(`${WD}&action=wbgetentities&ids=${ids.join("|")}&props=${props}&languages=${lang}|mul|en|fr&sitefilter=${lang}wiki`);
   return d.entities;
 }
 
@@ -43,7 +43,7 @@ async function gbifKingdom(key: string): Promise<string | undefined> {
 export type AnimalHit = { qid: string; name: string; scientific: string; image?: string };
 
 /** Recherche d'espèces animales (rang « espèce », règne Animalia selon GBIF). */
-export async function searchAnimals(query: string): Promise<AnimalHit[]> {
+export async function searchAnimals(query: string, lang = "fr"): Promise<AnimalHit[]> {
   "use cache";
   cacheLife("days");
   const q = query.trim().slice(0, 80);
@@ -51,7 +51,7 @@ export async function searchAnimals(query: string): Promise<AnimalHit[]> {
   const s = await getJson<{ query: { search: { title: string }[] } }>(
     `${WD}&action=query&list=search&srlimit=20&srsearch=${encodeURIComponent(`${q} haswbstatement:P31=Q16521 haswbstatement:P105=${SPECIES}`)}`,
   );
-  const ents = await entities(s.query.search.map((x) => x.title));
+  const ents = await entities(s.query.search.map((x) => x.title), undefined, lang);
   const hits = await Promise.all(
     Object.values(ents).map(async (e): Promise<AnimalHit | null> => {
       const gbif = claimValue(e, "P846") as string | undefined;
@@ -60,7 +60,7 @@ export async function searchAnimals(query: string): Promise<AnimalHit[]> {
       const image = claimValue(e, "P18") as string | undefined;
       return {
         qid: e.id,
-        name: e.labels?.fr?.value ?? e.labels?.en?.value ?? scientific,
+        name: e.labels?.[lang]?.value ?? e.labels?.mul?.value ?? e.labels?.en?.value ?? scientific,
         scientific,
         image: image ? commonsFile(image) : undefined,
       };
@@ -94,7 +94,7 @@ export type Animal = {
   wikiTitle?: string;
 };
 
-export async function getAnimal(qid: string): Promise<Animal | null> {
+export async function getAnimal(qid: string, lang = "fr"): Promise<Animal | null> {
   "use cache";
   cacheLife("days");
   const ents = await entities([qid]);
@@ -106,20 +106,20 @@ export async function getAnimal(qid: string): Promise<Animal | null> {
   if (!sp || sp.kingdom !== "Animalia") return null;
 
   const statusId = claimId(e, "P141");
-  const status = statusId ? (await entities([statusId], "labels"))[statusId] : undefined;
+  const status = statusId ? (await entities([statusId], "labels", lang))[statusId] : undefined;
   const image = claimValue(e, "P18") as string | undefined;
   const ranks: [string, string][] = [["Embranchement", "phylum"], ["Classe", "class"], ["Ordre", "order"], ["Famille", "family"], ["Genre", "genus"]];
 
   return {
     qid,
-    name: e.labels?.fr?.value ?? e.labels?.en?.value ?? (claimValue(e, "P225") as string),
+    name: e.labels?.[lang]?.value ?? e.labels?.mul?.value ?? e.labels?.en?.value ?? (claimValue(e, "P225") as string),
     scientific: (claimValue(e, "P225") as string | undefined) ?? sp.canonicalName ?? "",
-    description: e.descriptions?.fr?.value,
+    description: e.descriptions?.[lang]?.value,
     image: image ? commonsFile(image) : undefined,
-    iucn: status ? (status.labels?.fr?.value ?? status.labels?.en?.value) : undefined,
+    iucn: status ? (status.labels?.[lang]?.value ?? status.labels?.en?.value) : undefined,
     classification: ranks.filter(([, k]) => sp[k]).map(([rank, k]) => ({ rank, name: sp[k]!, fr: CLASS_FR[sp[k]!] })),
     gbifKey,
-    wikiTitle: e.sitelinks?.frwiki?.title,
+    wikiTitle: e.sitelinks?.[`${lang}wiki`]?.title,
   };
 }
 
@@ -136,18 +136,18 @@ export async function getObservedCountries(gbifKey: string): Promise<{ iso: stri
 export type ArticleSection = { title: string; text: string; anchor: string };
 
 /** Texte de l'article Wikipédia découpé en sections (licence CC BY-SA, attribution affichée). */
-export async function getArticleSections(title: string): Promise<ArticleSection[]> {
+export async function getArticleSections(title: string, lang = "fr"): Promise<ArticleSection[]> {
   "use cache";
   cacheLife("days");
   const d = await getJson<{ query?: { pages?: { extract?: string }[] } }>(
-    `https://fr.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&format=json&formatversion=2&titles=${encodeURIComponent(title)}`,
+    `https://${lang}.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&format=json&formatversion=2&titles=${encodeURIComponent(title)}`,
   );
   const text = d.query?.pages?.[0]?.extract ?? "";
   const parts = text.split(/^== ([^=].*?) ==$/m);
   const out: ArticleSection[] = [];
   for (let i = 1; i < parts.length; i += 2) {
     const t = parts[i].trim();
-    if (/^(notes|références|voir aussi|bibliographie|liens externes|articles connexes|annexes)/i.test(t)) continue;
+    if (/^(notes|références|voir aussi|bibliographie|liens externes|articles connexes|annexes|references|see also|further reading|external links|notas|referencias|véase también|enlaces externos|bibliografía|المراجع|انظر أيضا|وصلات خارجية|参考|参见|外部链接|参考文献|примечания|литература|ссылки|см. также)/i.test(t)) continue;
     const body = parts[i + 1]
       .replace(/^=+ (.*?) =+$/gm, "\n$1 —")
       .replace(/\n{2,}/g, "\n")

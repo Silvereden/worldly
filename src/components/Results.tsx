@@ -1,5 +1,5 @@
 "use client";
-import { CATEGORIES, CATEGORY_INFO, levelName, type AppState } from "@/lib/types";
+import { ALL_CATEGORIES, CATEGORIES, CATEGORY_INFO, levelName, type AppState } from "@/lib/types";
 import type { GameSummary } from "./Game";
 import { Avatar, Button, Card, Screen } from "./ui";
 
@@ -28,7 +28,7 @@ export function Results({ state, summary, onDone, onReplay }: { state: AppState;
                 <p className="font-display text-2xl font-semibold">+{p.points} ⭐</p>
               </div>
               <ul className="mt-4 space-y-1 text-sm">
-                {CATEGORIES.map((c) => {
+                {(placement ? CATEGORIES : ALL_CATEGORIES).map((c) => {
                   const before = p.startLevels[c];
                   const now = m.skills[c].level;
                   if (!placement && before === now) return null;

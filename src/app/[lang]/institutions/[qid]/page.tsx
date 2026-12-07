@@ -3,15 +3,22 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Box, ExtLink, Page, Section, Skeleton, SourceNote } from "@/components/Page";
-import { countryByIso, flagUrl } from "@/lib/countries";
-import { formatDateFr } from "@/lib/date";
+import { asLocale, INTL_LOCALE, type Locale } from "@/i18n/config";
+import { getT, type T } from "@/i18n/t";
+import { countryName, flagUrl } from "@/lib/countries";
+import { formatDate } from "@/lib/date";
 import { INSTITUTIONS_DATA, institutionByQid } from "@/lib/institutions";
 import { getArticleSections, type ArticleSection } from "@/server/data/animals";
-import { WIKI_LICENSE } from "@/server/data/wikimedia";
+import { entityInfo } from "@/server/data/wikidata";
+import { WIKI_LICENSE, getWikiSummary } from "@/server/data/wikimedia";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/institutions/[qid]">): Promise<Metadata> {
-  const { qid } = await params;
-  return { title: institutionByQid(qid)?.name ?? "Institution" };
+  const { qid, lang: raw } = await params;
+  const lang = asLocale(raw);
+  const inst = institutionByQid(qid);
+  if (!inst) return { title: "Institution" };
+  const name = lang === "fr" ? inst.name : ((await entityInfo([inst.qid], lang).catch(() => ({}) as Awaited<ReturnType<typeof entityInfo>>))[inst.qid]?.label ?? inst.name);
+  return { title: name };
 }
 
 export default function InstitutionPage({ params }: PageProps<"/[lang]/institutions/[qid]">) {
@@ -22,72 +29,91 @@ export default function InstitutionPage({ params }: PageProps<"/[lang]/instituti
   );
 }
 
-// Classement des parties de l'article Wikipédia
+// Classement des parties de l'article Wikipédia, d'après leur titre dans les six langues
 const KINDS = [
-  { key: "history", title: "Histoire", re: /histoire|historique|création|origine|fondation|genèse|chronologie|évolution|élargissement/i },
-  { key: "goals", title: "Objectifs et missions", re: /objectif|mission|rôle|but|mandat|compétence|principe|valeur|charte|action|activité|programme/i },
-  { key: "how", title: "Fonctionnement et réunions", re: /fonctionnement|organisation|institution|structure|organe|session|réunion|sommet|composition|gouvernance|décision|vote|présidence|secrétariat|budget|financement|siège/i },
+  {
+    key: "history",
+    title: "Histoire",
+    re: /histoire|historique|création|origine|fondation|genèse|chronologie|évolution|élargissement|history|background|founding|enlargement|historia|fundación|ampliación|تاريخ|تأسيس|نشأة|توسع|历史|歷史|沿革|成立|扩大|истори|создани|основани|расширени/i,
+  },
+  {
+    key: "goals",
+    title: "Objectifs et missions",
+    re: /objectif|mission|rôle|but|mandat|compétence|principe|valeur|charte|action|activité|programme|purpose|aims|goals|objectives|role|functions|activities|principles|charter|objetivo|misión|función|funciones|actividades|principios|carta|أهداف|هدف|مهام|دور|ميثاق|أنشطة|宗旨|目标|目標|职能|職能|任务|活动|原则|宪章|цел|задач|функци|деятельност|принцип|устав/i,
+  },
+  {
+    key: "how",
+    title: "Fonctionnement et réunions",
+    re: /fonctionnement|organisation|institution|structure|organe|session|réunion|sommet|composition|gouvernance|décision|vote|présidence|secrétariat|budget|financement|siège|organization|organisation|governance|structure|summit|meeting|membership|decision|voting|secretariat|funding|headquarters|organización|estructura|cumbre|reunión|votación|secretaría|financiación|sede|هيكل|تنظيم|قمة|اجتماع|عضوية|تصويت|أمانة|تمويل|مقر|组织|組織|结构|結構|机构|機構|峰会|会议|會議|成员|表决|秘书处|预算|总部|структур|организац|саммит|заседани|членств|голосовани|секретариат|бюджет|штаб/i,
+  },
 ] as const;
 
 async function Body({ params }: { params: PageProps<"/[lang]/institutions/[qid]">["params"] }) {
-  const { lang, qid } = await params;
+  const { qid } = await params;
+  const lang = asLocale((await params).lang);
+  const t = getT(lang);
   const inst = institutionByQid(qid);
   if (!inst) notFound();
   const leader = inst.leaders?.[0];
-  const members = (inst.members ?? []).map((iso) => countryByIso(iso)).filter((c): c is NonNullable<typeof c> => !!c).sort((a, b) => a.name.localeCompare(b.name, "fr"));
+  const members = (inst.members ?? []).map((iso) => ({ iso, name: countryName(iso, lang) })).sort((a, b) => a.name.localeCompare(b.name, INTL_LOCALE[lang]));
+  // Données précalculées en français : ailleurs, nom, article et dirigeant viennent de Wikidata dans la langue choisie.
+  const info = lang === "fr" ? {} : await entityInfo([inst.qid, ...(leader ? [leader.qid] : [])], lang).catch(() => ({}) as Awaited<ReturnType<typeof entityInfo>>);
+  const name = info[inst.qid]?.label ?? inst.name;
+  const wikiTitle = lang === "fr" ? inst.name : info[inst.qid]?.wiki;
+  const summary = lang === "fr" ? inst.summary : wikiTitle ? ((await getWikiSummary(wikiTitle, lang))?.extract ?? null) : null;
 
   return (
     <Page
-      back={{ href: `/${lang}/institutions`, label: "Institutions" }}
-      kicker={inst.group}
+      back={{ href: `/${lang}/institutions`, label: t("Institutions") }}
+      kicker={t(inst.group)}
       title={
         <span className="flex items-center gap-4">
           {inst.logo && (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={`${inst.logo}?width=160`} alt="" className="size-14 shrink-0 rounded bg-white object-contain p-1" />
           )}
-          {inst.name}
+          {name}
         </span>
       }
     >
-      {inst.summary && <p className="-mt-2 mb-6 text-lg leading-relaxed">{inst.summary}</p>}
+      {summary && <p className="-mt-2 mb-6 text-lg leading-relaxed" dir="auto">{summary}</p>}
 
-      <Section title="Repères">
+      <Section title={t("Repères")}>
         <div className="grid gap-3 sm:grid-cols-2">
           <Box>
-            <p className="text-xs text-muted">Siège</p>
-            <p className="mt-1 font-semibold">{inst.seats.join(" · ") || "Non renseigné"}</p>
+            <p className="text-xs text-muted">{t("Siège")}</p>
+            <p className="mt-1 font-semibold">{inst.seats.join(" · ") || t("Non renseigné")}</p>
           </Box>
           <Box>
-            <p className="text-xs text-muted">Création</p>
-            <p className="mt-1 font-semibold">{inst.founded ?? "Non renseignée"}</p>
+            <p className="text-xs text-muted">{t("Création")}</p>
+            <p className="mt-1 font-semibold">{inst.founded ?? t("Non renseignée")}</p>
           </Box>
           <Box>
-            <p className="text-xs text-muted">{leader?.office ? <span className="first-letter:uppercase">{leader.office}</span> : "Dirigeant actuel"}</p>
+            <p className="text-xs text-muted">{leader?.office && lang === "fr" ? <span className="first-letter:uppercase">{leader.office}</span> : t("Dirigeant actuel")}</p>
             {leader ? (
               <div className="mt-1 flex items-center gap-3">
                 {leader.image && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={`${leader.image}?width=96`} alt="" className="size-11 rounded-full object-cover" />
                 )}
-                <p className="font-semibold">{leader.name}</p>
+                <p className="font-semibold">{info[leader.qid]?.label ?? leader.name}</p>
               </div>
             ) : (
-              <p className="mt-1 text-muted">Non renseigné dans Wikidata</p>
+              <p className="mt-1 text-muted">{t("Non renseigné dans Wikidata")}</p>
             )}
           </Box>
           <Box>
-            <p className="text-xs text-muted">{(inst.languages?.length ?? 0) > 1 ? "Langues officielles" : "Langue officielle"}</p>
-            <p className="mt-1 font-semibold">{inst.languages?.length ? inst.languages.join(", ") : "Non renseignées"}</p>
+            <p className="text-xs text-muted">{t((inst.languages?.length ?? 0) > 1 ? "Langues officielles" : "Langue officielle")}</p>
+            <p className="mt-1 font-semibold">{inst.languages?.length ? inst.languages.join(", ") : t("Non renseignées")}</p>
           </Box>
         </div>
       </Section>
 
       <Suspense fallback={<Skeleton lines={3} />}>
-        <ArticleParts title={inst.name} />
+        {wikiTitle && <ArticleParts title={wikiTitle} lang={lang} t={t} />}
       </Suspense>
 
-      <Section title={`Pays membres${members.length ? ` (${members.length})` : ""}`}>
+      <Section title={members.length ? t("Pays membres ({n})", { n: members.length }) : t("Pays membres")}>
         {members.length ? (
           <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3">
             {members.map((c) => (
@@ -101,18 +127,25 @@ async function Body({ params }: { params: PageProps<"/[lang]/institutions/[qid]"
             ))}
           </ul>
         ) : (
-          <Box className="text-sm text-muted">La liste des membres n&apos;est pas renseignée dans Wikidata pour cette institution (c&apos;est souvent le cas pour les organes d&apos;une organisation, comme une cour ou une commission).</Box>
+          <Box className="text-sm text-muted">{t("La liste des membres n'est pas renseignée dans Wikidata pour cette institution (c'est souvent le cas pour les organes d'une organisation, comme une cour ou une commission).")}</Box>
         )}
       </Section>
 
       <SourceNote>
-        Repères et membres : <ExtLink href={`https://www.wikidata.org/wiki/${inst.qid}`}>Wikidata</ExtLink>, données du {formatDateFr(INSTITUTIONS_DATA.fetchedAt)}. Textes : article « <ExtLink href={`https://fr.wikipedia.org/wiki/${encodeURIComponent(inst.name.replace(/ /g, "_"))}`}>{inst.name}</ExtLink> » de Wikipédia · <ExtLink href={WIKI_LICENSE.url}>{WIKI_LICENSE.name}</ExtLink>.
+        {t("Repères et membres :")} <ExtLink href={`https://www.wikidata.org/wiki/${inst.qid}`}>Wikidata</ExtLink>
+        {t(", données du {date}.", { date: formatDate(INSTITUTIONS_DATA.fetchedAt, lang) })}{" "}
+        {wikiTitle && (
+          <>
+            {t("Textes : article")} « <ExtLink href={`https://${lang}.wikipedia.org/wiki/${encodeURIComponent(wikiTitle.replace(/ /g, "_"))}`}>{wikiTitle}</ExtLink> » {t("de Wikipédia")} ·{" "}
+            <ExtLink href={WIKI_LICENSE.url}>{WIKI_LICENSE.name}</ExtLink>.
+          </>
+        )}
       </SourceNote>
     </Page>
   );
 }
 
-function Part({ s, url, open }: { s: ArticleSection; url: string; open: boolean }) {
+function Part({ s, url, open, t }: { s: ArticleSection; url: string; open: boolean; t: T }) {
   const text = s.text.length > 3000 ? s.text.slice(0, s.text.lastIndexOf(" ", 3000)) + "…" : s.text;
   return (
     <details className="group rounded-3xl border border-line bg-surface" open={open}>
@@ -122,20 +155,20 @@ function Part({ s, url, open }: { s: ArticleSection; url: string; open: boolean 
       </summary>
       <div className="border-t border-line px-5 py-4">
         {text.split("\n").map((p, k) => (
-          <p key={k} className="mb-2 leading-relaxed last:mb-0">{p}</p>
+          <p key={k} className="mb-2 leading-relaxed last:mb-0" dir="auto">{p}</p>
         ))}
         <a href={`${url}#${encodeURIComponent(s.anchor)}`} target="_blank" rel="noreferrer" className="mt-2 inline-block text-sm text-accent underline">
-          Lire toute la partie sur Wikipédia
+          {t("Lire toute la partie sur Wikipédia")}
         </a>
       </div>
     </details>
   );
 }
 
-async function ArticleParts({ title }: { title: string }) {
-  const sections = await getArticleSections(title).catch(() => [] as ArticleSection[]);
+async function ArticleParts({ title, lang, t }: { title: string; lang: Locale; t: T }) {
+  const sections = await getArticleSections(title, lang).catch(() => [] as ArticleSection[]);
   if (!sections.length) return null;
-  const url = "https://fr.wikipedia.org/wiki/" + encodeURIComponent(title.replace(/ /g, "_"));
+  const url = `https://${lang}.wikipedia.org/wiki/` + encodeURIComponent(title.replace(/ /g, "_"));
   const used = new Set<string>();
   const grouped = KINDS.map((k) => {
     const list = sections.filter((s) => !used.has(s.anchor) && k.re.test(s.title));
@@ -146,19 +179,19 @@ async function ArticleParts({ title }: { title: string }) {
   return (
     <>
       {grouped.filter((g) => g.list.length).map((g) => (
-        <Section key={g.key} title={g.title}>
+        <Section key={g.key} title={t(g.title)}>
           <div className="space-y-2">
             {g.list.map((s, i) => (
-              <Part key={s.anchor} s={s} url={url} open={g.key === "history" && i === 0} />
+              <Part key={s.anchor} s={s} url={url} t={t} open={g.key === "history" && i === 0} />
             ))}
           </div>
         </Section>
       ))}
       {others.length > 0 && (
-        <Section title="Pour aller plus loin">
+        <Section title={t("Pour aller plus loin")}>
           <div className="space-y-2">
             {others.map((s) => (
-              <Part key={s.anchor} s={s} url={url} open={false} />
+              <Part key={s.anchor} s={s} url={url} t={t} open={false} />
             ))}
           </div>
         </Section>

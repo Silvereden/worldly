@@ -32,3 +32,18 @@ export function formatBigFr(n: number) {
   if (abs >= 1e6) return `${formatNumberFr(n / 1e6, 1)} million${abs >= 2e6 ? "s" : ""}`;
   return formatNumberFr(n);
 }
+
+// ─── Versions multilingues ───
+import { INTL_LOCALE, type Locale } from "@/i18n/config";
+const intl = (lang: string) => INTL_LOCALE[lang as Locale] ?? "fr-FR";
+
+export function editionLabel(now: Date, lang: string) {
+  const s = new Intl.DateTimeFormat(intl(lang), { timeZone: EDITION_TZ, weekday: "long", day: "numeric", month: "long" }).format(now);
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+export const formatDate = (iso: string, lang: string) =>
+  new Intl.DateTimeFormat(intl(lang), { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(iso));
+export const formatNumber = (n: number, lang: string, maximumFractionDigits = 0) => new Intl.NumberFormat(intl(lang), { maximumFractionDigits }).format(n);
+/** Grands nombres : formulation française maison, ailleurs la notation compacte de chaque langue (ex. « 57.5M », « 5750万 »). */
+export const formatBig = (n: number, lang: string) =>
+  lang === "fr" ? formatBigFr(n) : new Intl.NumberFormat(intl(lang), { notation: "compact", maximumFractionDigits: 2 }).format(n);

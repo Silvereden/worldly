@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Unavailable as UnavailableClient, LoadingLabel } from "./PageClient";
 import type { ReactNode } from "react";
 
 /** Mise en page commune des écrans éditoriaux (serveur). */
@@ -51,7 +52,8 @@ export function ExtLink({ href, children }: { href: string; children: ReactNode 
 
 export function Skeleton({ lines = 3 }: { lines?: number }) {
   return (
-    <div className="animate-pulse space-y-3" aria-busy aria-label="Chargement">
+    <div className="animate-pulse space-y-3" aria-busy>
+      <LoadingLabel />
       {Array.from({ length: lines }, (_, i) => (
         <div key={i} className="h-20 rounded-3xl bg-surface-2" />
       ))}
@@ -60,5 +62,5 @@ export function Skeleton({ lines = 3 }: { lines?: number }) {
 }
 
 export function Unavailable({ what }: { what: string }) {
-  return <Box className="text-sm text-muted">{what} : indisponible pour le moment. Les autres sections fonctionnent normalement.</Box>;
+  return <UnavailableClient what={what} />;
 }

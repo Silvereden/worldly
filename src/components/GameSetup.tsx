@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { CATEGORIES, type AppState, type Category } from "@/lib/types";
+import { BAC_CATEGORIES, CATEGORIES, type AppState, type Category } from "@/lib/types";
 import type { GameConfig } from "./Game";
 import { Avatar, Button, Card, CategoryChip, Screen } from "./ui";
 
@@ -41,6 +41,24 @@ export function GameSetup({ state, onStart, onCancel }: { state: AppState; onSta
             {CATEGORIES.map((c) => (
               <CategoryChip key={c} category={c} selected={categories.includes(c)} onClick={() => setCategories((prev) => toggle(prev, c))} />
             ))}
+          </div>
+        </Card>
+
+        <Card>
+          <h2 className="font-semibold">Révisions du bac</h2>
+          <p className="mt-1 text-sm text-muted">Spécialités de terminale, philosophie et français : des questions de niveau lycée, à cocher en plus ou à la place des catégories ci-dessus.</p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {BAC_CATEGORIES.map((c) => (
+              <CategoryChip key={c} category={c} selected={categories.includes(c)} onClick={() => setCategories((prev) => toggle(prev, c))} />
+            ))}
+          </div>
+          <div className="mt-3 flex gap-2 text-sm">
+            <button type="button" className="rounded-full border border-line px-3 py-1.5 font-medium" onClick={() => setCategories([...BAC_CATEGORIES])}>
+              Que le bac
+            </button>
+            <button type="button" className="rounded-full border border-line px-3 py-1.5 font-medium" onClick={() => setCategories([...CATEGORIES])}>
+              Culture générale
+            </button>
           </div>
         </Card>
 

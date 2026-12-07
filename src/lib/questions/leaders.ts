@@ -32,6 +32,14 @@ export function leaderQuestion(level: number, avoid: Set<string>): Question {
   const explanation = `${l.name} est ${ROLE[l.role]} (pays : ${countryName(l.iso)})${since}, d'après Wikidata (données du ${DATA_DATE}).`;
   const source = { label: "Wikidata", url: `https://www.wikidata.org/wiki/${l.qid}` };
 
+  // Niveaux 4-5, une fois sur trois : depuis quelle année est-il en fonction ? (leurres : années proches)
+  const year = l.start ? Number(l.start.slice(0, 4)) : null;
+  if (level >= 4 && year && Math.random() < 0.33) {
+    const near = shuffle([-4, -3, -2, -1, 1, 2, 3].map((d) => year + d).filter((y) => y <= new Date().getFullYear()));
+    const { choices, answerIndex } = withChoices(String(year), near.map(String));
+    return { ref: "leader:" + l.qid + l.role, category: "leaders", level, prompt: `Depuis quelle année ${l.name} est-il ou elle ${ROLE[l.role]} ?`, subject: countryName(l.iso), flagIso: l.iso.toLowerCase(), choices, answerIndex, explanation, source };
+  }
+
   // Avec photo, une fois sur deux : « De quel pays est ce dirigeant ? »
   if (l.image && Math.random() < 0.5) {
     const { choices, answerIndex } = withChoices(countryName(l.iso), [...new Set(others.map((x) => countryName(x.iso)))]);

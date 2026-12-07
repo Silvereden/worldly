@@ -3,31 +3,34 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { LeaderCard } from "@/components/LeaderCard";
 import { ExtLink, Page, Section, Skeleton, SourceNote, Unavailable } from "@/components/Page";
+import { asLocale } from "@/i18n/config";
 import { fr } from "@/i18n/fr";
-import { COUNTRIES, REGION_ORDER, flagUrl } from "@/lib/countries";
+import { getT, type T } from "@/i18n/t";
+import { COUNTRIES, REGION_ORDER, countryName, flagUrl } from "@/lib/countries";
 import { getLeaders } from "@/server/data/wikidata";
 
 export const metadata: Metadata = { title: "Dirigeants du monde" };
 
 export default async function LeadersPage({ params }: PageProps<"/[lang]/dirigeants">) {
-  const { lang } = await params;
+  const lang = asLocale((await params).lang);
+  const t = getT(lang);
   return (
-    <Page title="Dirigeants du monde" subtitle="Chefs d'État et de gouvernement des 194 pays, région par région." back={{ href: `/${lang}/explorer`, label: "Explorer" }}>
-      <nav aria-label="Régions" className="mb-6 flex flex-wrap gap-2">
+    <Page title={t("Dirigeants du monde")} subtitle={t("Chefs d'État et de gouvernement des 194 pays, région par région.")} back={{ href: `/${lang}/explorer`, label: t("Explorer") }}>
+      <nav aria-label={t("Régions")} className="mb-6 flex flex-wrap gap-2">
         {REGION_ORDER.map((r) => (
           <a key={r} href={`#${r}`} className="min-h-9 rounded-full border border-line bg-surface px-3 py-1.5 text-sm font-medium hover:border-accent">
-            {fr.regions[r]}
+            {t(fr.regions[r])}
           </a>
         ))}
       </nav>
       <Suspense fallback={<Skeleton lines={6} />}>
-        <LeadersList lang={lang} />
+        <LeadersList lang={lang} t={t} />
       </Suspense>
     </Page>
   );
 }
 
-async function LeadersList({ lang }: { lang: string }) {
+async function LeadersList({ lang, t }: { lang: string; t: T }) {
   let slots;
   try {
     slots = await getLeaders();
@@ -39,10 +42,11 @@ async function LeadersList({ lang }: { lang: string }) {
   return (
     <>
       <SourceNote>
-        {ok} fonctions identifiées sans ambiguïté, {toVerify} à vérifier, {slots.length - ok - toVerify} non renseignées. Source : <ExtLink href="https://www.wikidata.org">Wikidata</ExtLink>, mis à jour chaque jour.
+        {t("{ok} fonctions identifiées sans ambiguïté, {check} à vérifier, {missing} non renseignées.", { ok, check: toVerify, missing: slots.length - ok - toVerify })} {t("Source :")}{" "}
+        <ExtLink href="https://www.wikidata.org">Wikidata</ExtLink>{t(", mis à jour chaque jour.")}
       </SourceNote>
       {REGION_ORDER.map((r) => (
-        <Section key={r} title={fr.regions[r]}>
+        <Section key={r} title={t(fr.regions[r])}>
           <div id={r} className="scroll-mt-4 space-y-5">
             {COUNTRIES.filter((c) => c.region === r).map((c) => {
               const s = slots.filter((x) => x.country === c.iso);
@@ -52,7 +56,7 @@ async function LeadersList({ lang }: { lang: string }) {
                   <Link href={`/${lang}/pays/${c.iso.toLowerCase()}`} className="mb-2 inline-flex items-center gap-2 font-semibold hover:text-accent">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={flagUrl(c.iso)} alt="" loading="lazy" className="h-4 w-6 rounded-sm border border-line object-cover" />
-                    {c.name}
+                    {countryName(c.iso, lang)}
                   </Link>
                   <div className="grid gap-2 sm:grid-cols-2">
                     {(same ? [s[0]] : s).map((slot) => (

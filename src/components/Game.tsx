@@ -6,7 +6,7 @@ import { answerPoints, POINTS } from "@/lib/scoring";
 import { updateSkill } from "@/lib/skills";
 import { speak, stopSpeaking, canSpeak } from "@/lib/speech";
 import { update } from "@/lib/store";
-import { CATEGORIES, CATEGORY_INFO, levelName, type AppState, type Category, type GameRecord, type Member, type Question } from "@/lib/types";
+import { ALL_CATEGORIES, CATEGORIES, CATEGORY_INFO, levelName, type AppState, type Category, type GameRecord, type Member, type Question } from "@/lib/types";
 import { Avatar, Button, Card } from "./ui";
 
 export type GameConfig = {
@@ -76,7 +76,7 @@ export function Game({ state, config, onFinish, onQuit }: { state: AppState; con
     Object.fromEntries(
       config.playerIds.map((id) => {
         const m = state.members.find((x) => x.id === id)!;
-        return [id, { memberId: id, points: 0, correct: 0, total: 0, levelUps: [], startLevels: Object.fromEntries(CATEGORIES.map((c) => [c, m.skills[c].level])) as Record<Category, number> }];
+        return [id, { memberId: id, points: 0, correct: 0, total: 0, levelUps: [], startLevels: Object.fromEntries(ALL_CATEGORIES.map((c) => [c, m.skills[c].level])) as Record<Category, number> }];
       }),
     ),
   );
@@ -247,7 +247,7 @@ export function Game({ state, config, onFinish, onQuit }: { state: AppState; con
             <div className="min-w-0 flex-1">
               <p className="truncate font-semibold">{member.nickname}</p>
               <p className="text-xs" style={{ color: info.color }}>
-                {info.emoji} {info.label} · {levelName(question.level)}
+                {info.emoji} {info.label} · {question.notion ?? levelName(question.level)}
                 {bonus && " · ⚡ bonus"}
               </p>
             </div>

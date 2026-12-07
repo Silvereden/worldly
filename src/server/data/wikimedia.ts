@@ -10,13 +10,13 @@ export type OnThisDayEvent = { year: number; text: string; link?: { title: strin
 type FeedPage = { titles?: { normalized?: string }; content_urls?: { desktop?: { page?: string } } };
 
 /** « Ce jour-là » : sélection de Wikipédia pour un jour donné (API Wikimedia Feed). */
-export async function getOnThisDay(month: number, day: number): Promise<OnThisDayEvent[]> {
+export async function getOnThisDay(month: number, day: number, lang = "fr"): Promise<OnThisDayEvent[]> {
   "use cache";
   cacheLife("days");
   const mm = String(month).padStart(2, "0");
   const dd = String(day).padStart(2, "0");
   const data = await getJson<{ selected?: { text: string; year: number; pages?: FeedPage[] }[] }>(
-    `https://api.wikimedia.org/feed/v1/wikipedia/fr/onthisday/selected/${mm}/${dd}`,
+    `https://api.wikimedia.org/feed/v1/wikipedia/${lang}/onthisday/selected/${mm}/${dd}`,
   );
   return (data.selected ?? [])
     .map((e) => {
@@ -40,21 +40,28 @@ export const ANECDOTES_URL = "https://fr.wikipedia.org/wiki/" + encodeURICompone
  * « Le saviez-vous ? » de Wikipédia : anecdotes vérifiées par la communauté et renouvelées régulièrement.
  * Le lien en gras de chaque anecdote pointe vers l'article qui la source.
  */
-export async function getAnecdotes(): Promise<Anecdote[]> {
+/** Rubrique équivalente par langue (seules ces deux rubriques ont été vérifiées ; ailleurs la section est masquée). */
+export const ANECDOTE_PAGES: Record<string, string> = { fr: ANECDOTES_PAGE, en: "Template:Did you know" };
+export const anecdotesUrl = (lang: string) =>
+  `https://${lang}.wikipedia.org/wiki/` + encodeURIComponent((ANECDOTE_PAGES[lang] ?? ANECDOTES_PAGE).replace(/ /g, "_"));
+
+export async function getAnecdotes(lang = "fr"): Promise<Anecdote[]> {
   "use cache";
   cacheLife("hours");
+  const page = ANECDOTE_PAGES[lang];
+  if (!page) return [];
   const data = await getJson<{ parse?: { text?: string } }>(
-    "https://fr.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=text&page=" + encodeURIComponent(ANECDOTES_PAGE),
+    `https://${lang}.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=text&page=` + encodeURIComponent(page),
   );
   const html = data.parse?.text ?? "";
   const items = [...html.matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)].map((m) => m[1]);
   return items
     .map((li) => {
       const bold = li.match(/<b>\s*<a[^>]*href="\/wiki\/([^"#]+)"[^>]*>([\s\S]*?)<\/a>\s*<\/b>/);
-      const text = htmlToText(li).replace(/\s*\((photo|illustration|image|ci-contre)\)/gi, "");
+      const text = htmlToText(li).replace(/\s*\((photo|illustration|image|ci-contre|pictured)\)/gi, "");
       return {
         text,
-        link: bold ? { title: htmlToText(bold[2]), url: "https://fr.wikipedia.org/wiki/" + bold[1] } : undefined,
+        link: bold ? { title: htmlToText(bold[2]), url: `https://${lang}.wikipedia.org/wiki/` + bold[1] } : undefined,
       };
     })
     .filter((a) => a.text.length > 40 && a.text.length < 500);
@@ -63,14 +70,14 @@ export async function getAnecdotes(): Promise<Anecdote[]> {
 export type WikiSummary = { title: string; extract: string; url: string; thumbnail?: string };
 
 /** Résumé d'un article de Wikipédia en français. */
-export async function getWikiSummary(title: string): Promise<WikiSummary | null> {
+export async function getWikiSummary(title: string, lang = "fr"): Promise<WikiSummary | null> {
   "use cache";
   cacheLife("days");
   try {
     const d = await getJson<{ title: string; extract: string; content_urls?: { desktop?: { page?: string } }; thumbnail?: { source: string } }>(
-      "https://fr.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(title.replace(/ /g, "_")),
+      `https://${lang}.wikipedia.org/api/rest_v1/page/summary/` + encodeURIComponent(title.replace(/ /g, "_")),
     );
-    return { title: d.title, extract: d.extract, url: d.content_urls?.desktop?.page ?? "https://fr.wikipedia.org/wiki/" + encodeURIComponent(title), thumbnail: d.thumbnail?.source };
+    return { title: d.title, extract: d.extract, url: d.content_urls?.desktop?.page ?? `https://${lang}.wikipedia.org/wiki/` + encodeURIComponent(title), thumbnail: d.thumbnail?.source };
   } catch {
     return null;
   }
@@ -104,12 +111,12 @@ export async function getImageCredit(fileUrl: string): Promise<ImageCredit | nul
 export type WikiSection = { title: string; anchor: string; level: number };
 
 /** Plan d'un article de Wikipédia (titres de sections), pour orienter vers les bonnes parties de l'article. */
-export async function getWikiSections(title: string): Promise<WikiSection[]> {
+export async function getWikiSections(title: string, lang = "fr"): Promise<WikiSection[]> {
   "use cache";
   cacheLife("days");
   try {
     const d = await getJson<{ parse?: { sections?: { line: string; anchor: string; toclevel: number }[] } }>(
-      "https://fr.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=sections&redirects=1&page=" + encodeURIComponent(title),
+      `https://${lang}.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=sections&redirects=1&page=` + encodeURIComponent(title),
     );
     return (d.parse?.sections ?? []).map((s) => ({ title: htmlToText(s.line), anchor: s.anchor, level: s.toclevel }));
   } catch {

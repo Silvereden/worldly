@@ -1,4 +1,4 @@
-import { CATEGORIES, type Category, type Skill } from "./types";
+import { ALL_CATEGORIES, type Category, type Skill } from "./types";
 
 // Chaque niveau couvre 100 points de note : niveau 1 = 0-99, … niveau 5 = 400-499.
 export const MAX_RATING = 499;
@@ -14,7 +14,7 @@ export function ratingForLevel(level: number) {
 export function initialSkills(ageBand: number): Record<Category, Skill> {
   const rating = ratingForLevel(ageBand);
   return Object.fromEntries(
-    CATEGORIES.map((c) => [
+    ALL_CATEGORIES.map((c) => [
       c,
       { rating, level: levelFromRating(rating), parentSet: false, placed: false, answers: 0, best: levelFromRating(rating), earnedBest: 0 },
     ]),

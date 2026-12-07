@@ -167,11 +167,11 @@ export function commonsThumb(fileUrl: string, width: number) {
 export type Person = { qid: string; name: string; description?: string; wikiTitle?: string; image?: string };
 
 /** Libellé, description et article Wikipédia en français d'une personne. */
-export async function getPerson(personQid: string): Promise<Person | null> {
+export async function getPerson(personQid: string, lang = "fr"): Promise<Person | null> {
   "use cache";
   cacheLife("days");
   const res = await fetch(
-    `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=${encodeURIComponent(personQid)}&props=labels|descriptions|sitelinks|claims&languages=fr|en&sitefilter=frwiki`,
+    `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=${encodeURIComponent(personQid)}&props=labels|descriptions|sitelinks|claims&languages=${lang}|mul|en&sitefilter=${lang}wiki`,
     { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(20000) },
   );
   if (!res.ok) return null;
@@ -180,9 +180,9 @@ export async function getPerson(personQid: string): Promise<Person | null> {
   const file: string | undefined = e.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
   return {
     qid: personQid,
-    name: e.labels?.fr?.value ?? e.labels?.en?.value ?? personQid,
-    description: e.descriptions?.fr?.value,
-    wikiTitle: e.sitelinks?.frwiki?.title,
+    name: e.labels?.[lang]?.value ?? e.labels?.mul?.value ?? e.labels?.en?.value ?? personQid,
+    description: e.descriptions?.[lang]?.value,
+    wikiTitle: e.sitelinks?.[`${lang}wiki`]?.title,
     image: file ? "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(file.replace(/ /g, "_")) : undefined,
   };
 }
@@ -194,7 +194,7 @@ export type PastLeader = { qid: string; name: string; role: Role; start?: string
  * Seules les vraies personnes (P31 = être humain) sont gardées : Wikidata contient aussi des personnages de fiction
  * qui « occupent » ces fonctions (ex. le président de la série « Baron Noir », constaté le 30/11/2026).
  */
-export async function getPastLeaders(countryQid: string): Promise<PastLeader[]> {
+export async function getPastLeaders(countryQid: string, lang = "fr"): Promise<PastLeader[]> {
   "use cache";
   cacheLife("days");
   // Sans service de libellés (trop lent quand Wikidata est chargé) : les noms viennent ensuite de l'API wbgetentities.
@@ -209,13 +209,13 @@ export async function getPastLeaders(countryQid: string): Promise<PastLeader[]> 
   const names = new Map<string, string>();
   for (let i = 0; i < ids.length; i += 50) {
     const res = await fetch(
-      `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=fr|mul|en&ids=${ids.slice(i, i + 50).join("|")}`,
+      `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=${lang}|mul|en&ids=${ids.slice(i, i + 50).join("|")}`,
       { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(20000) },
     );
     if (!res.ok) throw new Error(`Wikidata a répondu ${res.status}`);
     const ents = (await res.json()).entities as Record<string, { labels?: Record<string, { value: string }> }>;
     for (const [id, e] of Object.entries(ents)) {
-      const label = e.labels?.fr?.value ?? e.labels?.mul?.value ?? e.labels?.en?.value;
+      const label = e.labels?.[lang]?.value ?? e.labels?.mul?.value ?? e.labels?.en?.value;
       if (label) names.set(id, label);
     }
   }
@@ -238,13 +238,13 @@ export type FlagPeriod = { image: string; start?: string; end?: string };
 export type CountryHistory = { flags: FlagPeriod[]; historyArticle?: string };
 
 /** Drapeaux successifs (P41 avec dates) et article « Histoire de … » de Wikipédia (P2184). */
-export async function getCountryHistory(countryQid: string): Promise<CountryHistory> {
+export async function getCountryHistory(countryQid: string, lang = "fr"): Promise<CountryHistory> {
   "use cache";
   cacheLife("days");
   const [flags, hist] = await Promise.all([
     sparql(`SELECT ?img ?start ?end WHERE { wd:${countryQid} p:P41 ?s . ?s ps:P41 ?img .
       FILTER NOT EXISTS { ?s wikibase:rank wikibase:DeprecatedRank } OPTIONAL { ?s pq:P580 ?start } OPTIONAL { ?s pq:P582 ?end } }`),
-    sparql(`SELECT ?article WHERE { wd:${countryQid} wdt:P2184 ?h . ?article schema:about ?h ; schema:isPartOf <https://fr.wikipedia.org/> } LIMIT 1`),
+    sparql(`SELECT ?article WHERE { wd:${countryQid} wdt:P2184 ?h . ?article schema:about ?h ; schema:isPartOf <https://${lang}.wikipedia.org/> } LIMIT 1`),
   ]);
   const unique = new Map<string, FlagPeriod>();
   for (const f of flags) {
@@ -293,4 +293,46 @@ export async function getLeadersWithDate(): Promise<WithDate<LeaderSlot[]>> {
 
 export async function getLeaders(): Promise<LeaderSlot[]> {
   return (await getLeadersWithDate()).data;
+}
+
+export type EntityInfo = { label?: string; description?: string; wiki?: string };
+
+/** Libellé, description et article Wikipédia d'éléments Wikidata, dans une langue (traduction des données précalculées). */
+export async function entityInfo(ids: string[], lang: string): Promise<Record<string, EntityInfo>> {
+  "use cache";
+  cacheLife("days");
+  const out: Record<string, EntityInfo> = {};
+  const unique = [...new Set(ids.filter((id) => /^Q\d+$/.test(id)))];
+  for (let i = 0; i < unique.length; i += 50) {
+    const res = await fetch(
+      `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels|descriptions|sitelinks&languages=${lang}|mul&sitefilter=${lang}wiki&ids=${unique.slice(i, i + 50).join("|")}`,
+      { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(20000) },
+    );
+    if (!res.ok) throw new Error(`Wikidata a répondu ${res.status}`);
+    const ents = (await res.json()).entities as Record<string, { labels?: Record<string, { value: string }>; descriptions?: Record<string, { value: string }>; sitelinks?: Record<string, { title: string }> }>;
+    for (const [id, e] of Object.entries(ents)) {
+      out[id] = { label: e.labels?.[lang]?.value ?? e.labels?.mul?.value, description: e.descriptions?.[lang]?.value, wiki: e.sitelinks?.[`${lang}wiki`]?.title };
+    }
+  }
+  return out;
+}
+
+/** Langues officielles, monnaies et forme de l'État d'un pays, avec leurs libellés dans la langue demandée. */
+export async function getCountryFactsIn(countryQid: string, lang: string): Promise<{ languages: string[]; currencies: string[]; government: string[]; headOfState?: string; headOfGovernment?: string; wiki?: string }> {
+  "use cache";
+  cacheLife("days");
+  const res = await fetch(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|sitelinks&sitefilter=${lang}wiki&ids=${countryQid}`, { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(20000) });
+  if (!res.ok) throw new Error(`Wikidata a répondu ${res.status}`);
+  const e = (await res.json()).entities[countryQid] as { claims?: Record<string, { rank: string; qualifiers?: Record<string, unknown>; mainsnak: { datavalue?: { value?: { id?: string } } } }[]>; sitelinks?: Record<string, { title: string }> };
+  const current = (p: string) => (e.claims?.[p] ?? []).filter((c) => c.rank !== "deprecated" && !c.qualifiers?.P582).map((c) => c.mainsnak.datavalue?.value?.id).filter((x): x is string => !!x);
+  const ids = { languages: current("P37"), currencies: current("P38"), government: current("P122"), offices: [...current("P1906").slice(0, 1), ...current("P1313").slice(0, 1)] };
+  const info = await entityInfo([...ids.languages, ...ids.currencies, ...ids.government, ...ids.offices], lang);
+  const lbl = (list: string[]) => [...new Set(list.map((id) => info[id]?.label).filter((x): x is string => !!x))];
+  return {
+    languages: lbl(ids.languages),
+    currencies: lbl(ids.currencies),
+    government: lbl(ids.government),
+    headOfState: lbl(current("P1906"))[0],
+    headOfGovernment: lbl(current("P1313"))[0],
+    wiki: e.sitelinks?.[`${lang}wiki`]?.title };
 }

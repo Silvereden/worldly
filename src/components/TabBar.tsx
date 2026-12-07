@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { fr } from "@/i18n/fr";
+import { useI18n } from "@/i18n/I18nProvider";
 
 const TABS = [
   { key: "today", path: "", icon: "☀️", also: ["/savais-tu", "/ce-jour-la", "/live"] },
@@ -37,23 +38,24 @@ function ActiveTabBar({ lang }: { lang: string }) {
 }
 
 function TabBarView({ lang, rest }: { lang: string; rest: string | null }) {
+  const { t } = useI18n();
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface/90 pb-[env(safe-area-inset-bottom)] backdrop-blur" aria-label="Navigation principale">
+    <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface/90 pb-[env(safe-area-inset-bottom)] backdrop-blur" aria-label={t("Navigation principale")}>
       <div className="mx-auto grid max-w-xl grid-cols-4">
-        {TABS.map((t) => {
+        {TABS.map((tab) => {
           const active =
-            rest !== null && (t.path === "" ? rest === "" || t.also.some((p) => rest.startsWith(p)) : rest.startsWith(t.path) || t.also.some((p) => rest.startsWith(p)));
+            rest !== null && (tab.path === "" ? rest === "" || tab.also.some((p) => rest.startsWith(p)) : rest.startsWith(tab.path) || tab.also.some((p) => rest.startsWith(p)));
           return (
             <Link
-              key={t.key}
-              href={`/${lang}${t.path}`}
+              key={tab.key}
+              href={`/${lang}${tab.path}`}
               aria-current={active ? "page" : undefined}
               className={`flex min-h-16 flex-col items-center justify-center gap-0.5 text-xs font-medium ${active ? "text-accent" : "text-muted"}`}
             >
               <span className={`text-xl ${active ? "" : "grayscale"}`} aria-hidden>
-                {t.icon}
+                {tab.icon}
               </span>
-              {fr.nav[t.key]}
+              {t(fr.nav[tab.key])}
             </Link>
           );
         })}
