@@ -5,8 +5,8 @@ import { useEffect } from "react";
 import { fr } from "@/i18n/fr";
 
 const TABS = [
-  { key: "today", path: "", icon: "☀️", also: ["/savais-tu", "/ce-jour-la"] },
-  { key: "explore", path: "/explorer", icon: "🧭", also: ["/pays", "/dirigeants", "/animaux"] },
+  { key: "today", path: "", icon: "☀️", also: ["/savais-tu", "/ce-jour-la", "/live"] },
+  { key: "explore", path: "/explorer", icon: "🧭", also: ["/pays", "/dirigeants", "/animaux", "/institutions"] },
   { key: "play", path: "/jouer", icon: "🎲", also: [] },
   { key: "me", path: "/moi", icon: "👤", also: [] },
 ] as const;

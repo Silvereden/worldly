@@ -6,7 +6,7 @@ import type { Category } from "@/lib/types";
 
 export type BankQuestion = {
   id: string;
-  category: Extract<Category, "sciences" | "culture">;
+  category: Extract<Category, "sciences" | "culture" | "politics">;
   level: number;
   prompt: string;
   answer: string;

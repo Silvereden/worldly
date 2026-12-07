@@ -1,4 +1,4 @@
-export const CATEGORIES = ["capitals", "flags", "math", "sciences", "culture", "leaders", "animals"] as const;
+export const CATEGORIES = ["capitals", "flags", "math", "sciences", "culture", "leaders", "animals", "politics"] as const;
 export type Category = (typeof CATEGORIES)[number];
 
 export const CATEGORY_INFO: Record<Category, { label: string; emoji: string; color: string }> = {
@@ -9,6 +9,7 @@ export const CATEGORY_INFO: Record<Category, { label: string; emoji: string; col
   culture: { label: "Culture générale", emoji: "📚", color: "var(--c-culture)" },
   leaders: { label: "Dirigeants", emoji: "🏛️", color: "var(--c-leaders)" },
   animals: { label: "Animaux", emoji: "🦁", color: "var(--c-animals)" },
+  politics: { label: "Politique", emoji: "⚖️", color: "var(--c-politics)" },
 };
 
 export const LEVELS = [

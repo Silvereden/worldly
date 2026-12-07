@@ -30,6 +30,10 @@ export default async function ExplorePage({ params }: PageProps<"/[lang]/explore
           <span className="text-sm text-muted">Espèces, classification, statut de conservation, où les observer</span>
           <span className="mt-4 block font-display text-xl font-semibold">Animaux du monde</span>
         </Link>
+        <Link href={`/${lang}/institutions`} className="col-span-2 rounded-3xl border border-line bg-surface p-5 transition hover:border-accent">
+          <span className="text-sm text-muted">ONU, UE, OTAN, Union africaine… : rôle et siège</span>
+          <span className="mt-4 block font-display text-xl font-semibold">Institutions internationales</span>
+        </Link>
       </div>
       <Section title="Pays du monde">
         <div id="pays">

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Suspense, type ReactNode } from "react";
 import { FavoriteButton } from "@/components/FavoriteButton";
 import { CountryHistorySection, PastLeaders } from "@/components/CountryHistory";
+import { HistoryKnowledge, HowPowerWorks } from "@/components/CountryKnowledge";
 import { LeaderCard } from "@/components/LeaderCard";
 import { Box, ExtLink, Page, Section, Skeleton, SourceNote, Unavailable } from "@/components/Page";
 import { fr } from "@/i18n/fr";
@@ -124,6 +125,10 @@ async function CountryContent({ lang, iso }: { lang: string; iso: string }) {
         </SourceNote>
       </Section>
 
+      <Section title="Comment fonctionne le pouvoir">
+        <HowPowerWorks iso={iso} />
+      </Section>
+
       <Section title="Dirigeants successifs">
         <Suspense fallback={<Skeleton lines={1} />}>
           <PastLeaders lang={lang} countryQid={country.qid} />
@@ -157,6 +162,9 @@ async function CountryContent({ lang, iso }: { lang: string; iso: string }) {
         <h2 className="mb-4 font-display text-2xl font-semibold">Histoire</h2>
         <Suspense fallback={<Skeleton lines={2} />}>
           <CountryHistorySection countryQid={country.qid} countryName={country.name} />
+        </Suspense>
+        <Suspense fallback={<Skeleton lines={2} />}>
+          <HistoryKnowledge iso={iso} lang={lang} />
         </Suspense>
       </div>
     </>

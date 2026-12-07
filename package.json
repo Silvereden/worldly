@@ -16,7 +16,9 @@
     "report": "node scripts/ingest-report.mjs",
     "retag": "node scripts/retag-countries.mts",
     "snapshot": "node scripts/snapshot.mjs",
-    "game:packs": "node scripts/build-game-packs.mjs"
+    "game:packs": "node scripts/build-game-packs.mjs",
+    "data:knowledge": "node scripts/build-country-knowledge.mjs",
+    "data:institutions": "node scripts/build-institutions.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.2",

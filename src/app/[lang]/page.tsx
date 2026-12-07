@@ -32,6 +32,15 @@ async function TodayContent({ lang }: { lang: string }) {
     <>
       <p className="-mt-4 mb-6 text-lg text-muted">{today.label}</p>
 
+      <Link href={`/${lang}/live`} className="mb-8 flex items-center gap-3 rounded-3xl border border-line bg-surface p-4 transition hover:border-accent">
+        <span className="size-2.5 shrink-0 animate-pulse rounded-full bg-bad" aria-hidden />
+        <span className="flex-1">
+          <span className="block font-semibold">En direct</span>
+          <span className="block text-sm text-muted">Les derniers titres des médias du monde entier, non vérifiés</span>
+        </span>
+        <span className="text-xl text-muted" aria-hidden>›</span>
+      </Link>
+
       <Section title="Le savais-tu ?" action={<Link href={`/${lang}/savais-tu`} className="text-sm font-medium text-accent">Toutes les anecdotes</Link>}>
         {anecdotes.status === "fulfilled" && anecdotes.value.length ? (
           (() => {

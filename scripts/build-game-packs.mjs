@@ -2,7 +2,7 @@
 // - Dirigeants : à partir de la copie Wikidata (src/data/snapshots/leaders.json, voir npm run snapshot).
 // - Animaux : liste choisie par noms scientifiques (sans ambiguïté), complétée par Wikidata et GBIF.
 // Usage : node scripts/build-game-packs.mjs
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { root } from "./lib/env.mjs";
 
@@ -44,6 +44,17 @@ for (const s of snap.data.filter((x) => x.status === "ok")) {
 }
 await writeFile(join(root, "src", "data", "game-leaders.json"), JSON.stringify({ fetchedAt: snap.fetchedAt, leaders }));
 console.log(`✓ ${leaders.length} dirigeants (données Wikidata du ${snap.fetchedAt.slice(0, 10)})`);
+
+// ─── Parlements (catégorie Politique), depuis src/data/countries/*.json ───
+const parliaments = [];
+for (const f of await readdir(join(root, "src", "data", "countries")).catch(() => [])) {
+  const k = JSON.parse(await readFile(join(root, "src", "data", "countries", f), "utf8"));
+  const l = k.politics?.legislatures?.[0];
+  if (l?.name) parliaments.push({ iso: k.iso, name: l.name.charAt(0).toUpperCase() + l.name.slice(1), chambers: l.chambers.map((c) => c.name), wiki: l.wiki });
+}
+await writeFile(join(root, "src", "data", "game-politics.json"), JSON.stringify({ parliaments }));
+console.log(`✓ ${parliaments.length} parlements`);
+if (process.argv.includes("--politics-only")) process.exit(0);
 
 // ─── Animaux ───
 // Niveau = notoriété auprès d'un jeune public (1 très connu → 5 rare).

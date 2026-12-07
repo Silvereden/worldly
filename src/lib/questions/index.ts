@@ -1,4 +1,6 @@
 import { BANK, wikiUrl } from "@/data/bank";
+import { POLITICS_BANK } from "@/data/politics-bank";
+import { parliamentQuestion } from "./politics";
 import { pick, withChoices } from "../random";
 import type { Category, Question } from "../types";
 import { capitalQuestion, flagQuestion } from "./countries";
@@ -6,8 +8,8 @@ import { mathQuestion } from "./math";
 import { leaderQuestion } from "./leaders";
 import { animalQuestion } from "./animals";
 
-function bankQuestion(category: "sciences" | "culture", level: number, avoid: Set<string>): Question {
-  const all = BANK.filter((b) => b.category === category);
+function bankQuestion(category: "sciences" | "culture" | "politics", level: number, avoid: Set<string>): Question {
+  const all = [...BANK, ...POLITICS_BANK].filter((b) => b.category === category);
   // Même niveau si possible, sinon le niveau le plus proche.
   const byDistance = [0, 1, 2, 3, 4].flatMap((d) => [level - d, level + d]);
   let pool: typeof all = [];
@@ -46,5 +48,8 @@ export function makeQuestion(category: Category, level: number, avoid: Set<strin
       return leaderQuestion(l, avoid);
     case "animals":
       return animalQuestion(l, avoid);
+    case "politics":
+      // Questions rédigées (institutions, notions) et, une fois sur trois, « parlement de ce pays » (Wikidata)
+      return (Math.random() < 0.33 && parliamentQuestion(l, avoid)) || bankQuestion("politics", l, avoid);
   }
 }

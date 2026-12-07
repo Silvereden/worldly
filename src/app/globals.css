@@ -23,6 +23,7 @@
   --c-culture: #c58a12;
   --c-leaders: #3d5a80;
   --c-animals: #8a5a2b;
+  --c-politics: #6a4c93;
   color-scheme: light;
 }
 
@@ -47,6 +48,7 @@
   --c-culture: #e6b04a;
   --c-leaders: #8fb3d9;
   --c-animals: #d9a066;
+  --c-politics: #b39ddb;
   color-scheme: dark;
 }
 
