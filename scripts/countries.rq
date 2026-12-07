@@ -1,0 +1,9 @@
+SELECT ?c ?iso ?nameFr ?capFr ?contFr ?pop WHERE {
+  { ?c wdt:P463 wd:Q1065 } UNION { VALUES ?c { wd:Q237 wd:Q219060 } }
+  FILTER NOT EXISTS { ?c wdt:P576 ?dissolved }
+  ?c wdt:P297 ?iso .
+  OPTIONAL { ?c wdt:P36 ?cap . ?cap rdfs:label ?capFr FILTER(LANG(?capFr)="fr") }
+  OPTIONAL { ?c wdt:P30 ?cont . ?cont rdfs:label ?contFr FILTER(LANG(?contFr)="fr") }
+  OPTIONAL { ?c wdt:P1082 ?pop }
+  ?c rdfs:label ?nameFr FILTER(LANG(?nameFr)="fr")
+}

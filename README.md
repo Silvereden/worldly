@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Worldly — The World, Within Your Reach
 
-## Getting Started
+Plateforme internationale de culture générale. Vision complète : [docs/CONCEPTION.md](docs/CONCEPTION.md).
 
-First, run the development server:
+## Lancer en local
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev                  # http://localhost:3000 (redirige vers /fr)
+npm run build && npm start   # version de production (service worker et hors ligne actifs)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Ce qui fonctionne (phase 5, en cours)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Onglet | Contenu | Données |
+|---|---|---|
+| **Aujourd'hui** | Le savais-tu (anecdote du jour + archive), Ce jour-là, un pays à découvrir (une région différente chaque jour) | Wikipédia (CC BY-SA), API Wikimedia |
+| **Explorer** | 194 pays (recherche, filtre par région), fiches pays (repères, dirigeants, économie, présentation), dirigeants du monde, fiches dirigeants | Wikidata (CC0), Banque mondiale (CC BY 4.0), Wikipédia, Wikimedia Commons |
+| **Jouer** | Le jeu en famille : 7 catégories (capitales, drapeaux, maths, sciences, culture, **dirigeants**, **animaux**), niveaux par domaine, points, récompenses | Wikidata, GBIF (via `npm run game:packs`) · stockage sur l'appareil |
+| **Moi** | Favoris, thème, liste des sources | Stockage sur l'appareil |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Chaque information affiche sa source (et son année pour les chiffres). Quand les données des dirigeants sont ambiguës dans Wikidata, l'app affiche « À vérifier » au lieu de choisir.
 
-## Learn More
+**En coulisses (pas encore visible dans l'app) :** la collecte des articles de 50 sources de 12 régions est en place dans Supabase. Les actualités n'apparaîtront qu'après vérification humaine (espace de vérification à venir).
 
-To learn more about Next.js, take a look at the following resources:
+**Pas encore disponible :** actualités vérifiées, carte du monde, niveaux d'explication, comptes, Professeur IA.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Configuration (Supabase)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Copier `.env.example` en `.env.local` et le remplir (ne jamais le commiter).
+2. Appliquer dans l'éditeur SQL de Supabase, dans l'ordre, les fichiers de `supabase/migrations/`.
+3. `npm run db:check` puis `npm run db:seed`.
 
-## Deploy on Vercel
+## Commandes utiles
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| Commande | Rôle |
+|---|---|
+| `npm run data:countries` | Met à jour la liste des pays depuis Wikidata (régions, capitales, drapeaux) |
+| `npm run db:check` | Vérifie la connexion à Supabase et le schéma (sans afficher les clés) |
+| `npm run db:seed` | Enregistre les 194 pays et le registre des sources dans Supabase |
+| `npm run job ingest` | Lance une collecte des flux RSS (serveur démarré sur le port 3001) |
+| `npm run report` | Bilan de la collecte par région, pays, langue, agence |
+| `npm run snapshot` | Enregistre une copie de secours des données Wikidata (pays, dirigeants) |
+| `npm run game:packs` | Régénère les questions Dirigeants et Animaux du jeu (après `npm run snapshot`) |
+| `npm run db:validate` | Vérifie le schéma SQL (`supabase/migrations`) sur une base Postgres embarquée |
+| `node scripts/probe-rss.mjs` | Teste les flux RSS des médias (phase 2) |
+| `node scripts/probe-institutions.mjs` | Teste les API institutionnelles (phase 2) |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Documentation
+
+[Audit](docs/AUDIT-PHASE-1.md) · [Sources](docs/SOURCES.md) · [UX](docs/UX.md) · [Maquettes](docs/maquettes/index.html) · [Architecture](docs/ARCHITECTURE.md)

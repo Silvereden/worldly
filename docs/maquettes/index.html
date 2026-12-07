@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worldly — Maquettes (phase 3)</title>
+<style>
+  :root {
+    --bg: #f8f6f1; --surface: #fff; --surface-2: #f0ece4; --ink: #1d1b19; --muted: #6b655d; --line: #e4dfd6;
+    --accent: #d9622b; --ok: #2f7d55; --ok-bg: #e4f2ea; --partial: #a86d00; --partial-bg: #fbf0d9; --unconf: #b8501f; --unconf-bg: #fbe6da;
+    --d-geo: #3b6fa8; --d-eco: #7a55c7; --d-clim: #2f8f5b; --d-sci: #1f8a8a; --d-cult: #b0791a;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif; --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9e5dd; color: var(--ink); font-family: var(--sans); }
+  .page-head { max-width: 1400px; margin: 0 auto; padding: 32px 24px 8px; }
+  .page-head h1 { font-family: var(--serif); font-size: 34px; margin: 0; }
+  .page-head p { color: var(--muted); max-width: 760px; line-height: 1.5; }
+  .warn { display: inline-block; background: #fff3c4; color: #6b4e00; border-radius: 10px; padding: 6px 10px; font-size: 13px; font-weight: 600; }
+  .grid { max-width: 1400px; margin: 0 auto; padding: 16px 24px 64px; display: flex; flex-wrap: wrap; gap: 36px; align-items: flex-start; }
+  figure { margin: 0; }
+  figcaption { font-weight: 700; margin: 0 0 4px; }
+  figcaption small { display: block; font-weight: 400; color: var(--muted); margin-top: 2px; max-width: 375px; line-height: 1.4; }
+  .phone { width: 375px; height: 780px; background: var(--bg); border-radius: 40px; border: 10px solid #1d1b19; overflow: hidden; position: relative; display: flex; flex-direction: column; box-shadow: 0 20px 40px rgba(0,0,0,.15); margin-top: 10px; }
+  .screen { flex: 1; overflow: hidden; padding: 18px 18px 0; }
+  .tag { position: absolute; top: 8px; right: 12px; z-index: 3; background: #fff3c4; color: #6b4e00; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 6px; letter-spacing: .03em; }
+  .tabs { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); background: rgba(255,255,255,.92); padding: 8px 0 18px; }
+  .tabs div { text-align: center; font-size: 11px; color: var(--muted); font-weight: 600; }
+  .tabs div i { display: block; font-style: normal; font-size: 18px; margin-bottom: 2px; filter: grayscale(1); }
+  .tabs .on { color: var(--accent); } .tabs .on i { filter: none; }
+  h2.date { font-family: var(--serif); font-size: 28px; margin: 4px 0 0; }
+  .sub { color: var(--muted); font-size: 13px; margin: 2px 0 14px; }
+  .section-t { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 16px 0 8px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 14px; margin-bottom: 10px; }
+  .meta { display: flex; gap: 6px; align-items: center; font-size: 11px; color: var(--muted); font-weight: 600; flex-wrap: wrap; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .card h3 { font-family: var(--serif); font-size: 19px; line-height: 1.2; margin: 6px 0 4px; }
+  .card p { margin: 0; font-size: 13px; line-height: 1.45; color: #3c3833; }
+  .trust { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; font-size: 11px; color: var(--muted); }
+  .badge { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; }
+  .b-ok { background: var(--ok-bg); color: var(--ok); } .b-part { background: var(--partial-bg); color: var(--partial); } .b-unc { background: var(--unconf-bg); color: var(--unconf); }
+  .regions { display: flex; gap: 6px; overflow: hidden; }
+  .region { flex: 0 0 auto; border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 6px 9px; font-size: 11px; font-weight: 600; }
+  .region b { display: block; font-family: var(--serif); font-size: 16px; }
+  .region.zero { color: var(--muted); background: transparent; }
+  .fact { background: #1d1b19; color: #f5efe4; border-radius: 18px; padding: 14px; }
+  .fact .k { font-size: 11px; font-weight: 700; color: #f0b27a; text-transform: uppercase; letter-spacing: .06em; }
+  .fact p { font-family: var(--serif); font-size: 16px; line-height: 1.35; margin: 6px 0; }
+  .fact small { color: #b9b0a2; font-size: 11px; }
+  .row { display: flex; gap: 10px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+  .row .y { font-family: var(--serif); font-size: 18px; font-weight: 700; min-width: 48px; }
+  .back { display: flex; justify-content: space-between; font-size: 18px; margin-bottom: 8px; color: var(--muted); }
+  .art h1 { font-family: var(--serif); font-size: 24px; line-height: 1.15; margin: 8px 0; }
+  .trustbox { border: 1px solid var(--ok); background: var(--ok-bg); border-radius: 14px; padding: 10px 12px; font-size: 12px; color: #1e4d35; line-height: 1.45; }
+  .level { display: flex; gap: 4px; margin: 12px 0; overflow: hidden; }
+  .level span { font-size: 11px; font-weight: 600; border: 1px solid var(--line); border-radius: 999px; padding: 5px 9px; white-space: nowrap; background: var(--surface); }
+  .level .on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .art h4 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 14px 0 4px; }
+  .art p { font-size: 14px; line-height: 1.6; margin: 0; }
+  .fold { border-top: 1px solid var(--line); padding: 10px 0; font-weight: 600; font-size: 14px; display: flex; justify-content: space-between; }
+  .chip { display: inline-block; font-size: 11px; font-weight: 600; border-radius: 999px; padding: 3px 8px; background: var(--surface-2); margin: 2px 2px 0 0; }
+  .src { font-size: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 6px; }
+  .src em { font-style: normal; color: var(--muted); }
+  .map { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin: 8px 0 12px; }
+  .cell { aspect-ratio: 1.15; border-radius: 8px; font-size: 9px; font-weight: 700; display: flex; align-items: flex-end; padding: 4px; line-height: 1.1; color: #fff; }
+  .panel { background: var(--surface); border-radius: 18px 18px 0 0; border: 1px solid var(--line); padding: 14px; margin: 0 -18px; box-shadow: 0 -8px 20px rgba(0,0,0,.06); }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tile { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 14px; min-height: 96px; }
+  .tile b { font-family: var(--serif); font-size: 17px; display: block; margin-top: 18px; }
+  .tile small { color: var(--muted); font-size: 11px; }
+  .search { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 11px 12px; color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+  .flag { width: 54px; height: 40px; border-radius: 6px; background: linear-gradient(#000 0 28%, #fff 28% 32%, #b00 32% 68%, #fff 68% 72%, #006b3f 72%); border: 1px solid var(--line); }
+  .kv { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+  .kv div { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px; font-size: 13px; font-weight: 600; }
+  .kv small { display: block; font-weight: 400; color: var(--muted); font-size: 10px; margin-bottom: 2px; }
+  .kv em { display: block; font-style: normal; font-weight: 400; color: var(--muted); font-size: 10px; margin-top: 3px; }
+  .subtabs { display: flex; gap: 14px; font-size: 13px; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--line); margin-top: 14px; overflow: hidden; white-space: nowrap; }
+  .subtabs span { padding-bottom: 8px; } .subtabs .on { color: var(--ink); border-bottom: 2px solid var(--accent); }
+  .opt { border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 10px 12px; margin-bottom: 7px; }
+  .opt b { font-size: 14px; } .opt span { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .opt.on { border-color: var(--accent); background: #fdf1ea; }
+  .btn { background: var(--accent); color: #fff; text-align: center; border-radius: 14px; padding: 13px; font-weight: 700; margin-top: 8px; }
+  .bar { height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; } .bar i { display: block; height: 100%; background: var(--accent); }
+  .desk { width: 1120px; height: 640px; background: var(--bg); border-radius: 14px; border: 1px solid #cfc8bc; overflow: hidden; display: grid; grid-template-columns: 210px 360px 1fr; box-shadow: 0 20px 40px rgba(0,0,0,.12); margin-top: 10px; position: relative; }
+  .side { background: #1d1b19; color: #e9e3d8; padding: 18px; font-size: 13px; }
+  .side b { font-family: var(--serif); font-size: 20px; display: block; margin-bottom: 18px; color: #fff; }
+  .side div { padding: 8px 0; color: #b9b0a2; } .side .on { color: #fff; font-weight: 700; }
+  .queue { border-right: 1px solid var(--line); padding: 16px; overflow: hidden; }
+  .q { border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px; margin-bottom: 8px; font-size: 13px; }
+  .q.on { border-color: var(--accent); }
+  .q small { color: var(--muted); display: block; margin-top: 4px; }
+  .work { padding: 18px; overflow: hidden; font-size: 13px; }
+  .work h2 { font-family: var(--serif); margin: 0 0 4px; font-size: 22px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+  td, th { text-align: left; padding: 6px 6px; border-bottom: 1px solid var(--line); font-size: 12px; }
+  th { color: var(--muted); font-weight: 600; }
+  .grp { background: var(--surface-2); font-weight: 700; }
+  .conf { background: var(--unconf-bg); color: var(--unconf); font-weight: 700; }
+  .actions { display: flex; gap: 8px; margin-top: 12px; }
+  .actions span { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font-weight: 600; background: var(--surface); }
+  .actions .p { background: var(--ok); color: #fff; border-color: var(--ok); }
+</style>
+</head>
+<body>
+<div class="page-head">
+  <h1>Worldly — Maquettes des écrans clés</h1>
+  <p>Phase 3. Ces maquettes illustrent la conception décrite dans <code>docs/UX.md</code>. Ce sont des images de conception, <strong>pas l'application</strong>. Les numéros d'étape (P1, P3…) renvoient aux parcours de UX.md.</p>
+  <span class="warn">⚠ Les actualités, chiffres et noms affichés sont des exemples fictifs marqués « Exemple ». Ce ne sont pas de vraies informations.</span>
+</div>
+
+<div class="grid">
+
+  <!-- 1. AUJOURD'HUI -->
+  <figure>
+    <figcaption>1 · Aujourd'hui (accueil)<small>L'essentiel en grandes cartes avec badge de confiance, équilibre des régions, Le savais-tu, Ce jour-là. Le fil se termine.</small></figcaption>
+    <div class="phone"><span class="tag">MAQUETTE</span>
+      <div class="screen">
+        <h2 class="date">Lundi 30 novembre</h2>
+        <p class="sub">L'essentiel du jour · mis à jour à 9 h 40</p>
+        <div class="card">
+          <div class="meta"><span class="dot" style="background:var(--d-clim)"></span>Climat · Asie centrale · Exemple</div>
+          <h3>Cinq pays signent un accord sur le partage de l'eau</h3>
+          <p>Exemple de résumé en deux lignes : ce qui s'est passé, et pourquoi c'est important.</p>
+          <div class="trust"><span class="badge b-ok">✓ Vérifié</span><span>4 sources · 3 régions</span></div>
+        </div>
+        <div class="card">
+          <div class="meta"><span class="dot" style="background:var(--d-eco)"></span>Économie · Amérique du Sud · Exemple</div>
+          <h3>Une banque centrale relève son taux directeur</h3>
+          <div class="trust"><span class="badge b-part">◐ Partiellement vérifié</span><span>2 sources · 2 régions</span></div>
+        </div>
+        <div class="section-t">Régions aujourd'hui</div>
+        <div class="regions">
+          <div class="region"><b>2</b>Afr. subsah.</div><div class="region"><b>1</b>Asie centr.</div><div class="region"><b>3</b>Europe occ.</div><div class="region zero"><b>0</b>Océanie</div><div class="region"><b>1</b>Am. du Sud</div>
+        </div>
+        <div class="section-t">Le savais-tu ?</div>
+        <div class="fact"><div class="k">Histoire · Exemple</div><p>Une anecdote courte et étonnante, avec sa source.</p><small>Source : Wikipédia (CC BY-SA)</small></div>
+      </div>
+      <div class="tabs"><div class="on"><i>☀️</i>Aujourd'hui</div><div><i>🧭</i>Explorer</div><div><i>🎲</i>Jouer</div><div><i>👤</i>Moi</div></div>
+    </div>
+  </figure>
+
+  <!-- 2. FICHE ACTUALITÉ -->
+  <figure>
+    <figcaption>2 · Fiche actualité<small>Bloc de confiance en haut, niveau d'explication (phase 6), sections repliables, sources détaillées, Approfondir.</small></figcaption>
+    <div class="phone"><span class="tag">MAQUETTE</span>
+      <div class="screen art">
+        <div class="back"><span>←</span><span>♡ ↗</span></div>
+        <div class="meta"><span class="dot" style="background:var(--d-clim)"></span>Climat · Asie centrale · <span class="chip">🇰🇿 Kazakhstan</span><span class="chip">🇺🇿 Ouzbékistan</span><span class="chip">+3</span></div>
+        <h1>Cinq pays signent un accord sur le partage de l'eau</h1>
+        <div class="trustbox"><b>✓ Vérifié</b> · 4 sources, dont 3 indépendantes, de 3 régions · vérifié le 30/11 à 9 h 40<br><u>Comment avons-nous vérifié ?</u></div>
+        <div class="level"><span>Primaire</span><span>Collège</span><span class="on">Lycée</span><span>Bac+1-3</span><span>Bac+4-5</span><span>Expert</span></div>
+        <h4>L'essentiel</h4>
+        <p>Exemple de résumé accessible en trois ou quatre phrases. Date, lieu, acteurs et enjeu principal sont donnés d'emblée.</p>
+        <div class="fold" style="margin-top:12px"><span>Qui est concerné ?</span><span>›</span></div>
+        <div class="fold"><span>Le contexte</span><span>›</span></div>
+        <div class="fold"><span>Et maintenant ? <span class="chip">analyse</span></span><span>›</span></div>
+        <h4>Sources</h4>
+        <div class="src"><span>Média A <em>· Kazakhstan · russe → traduit</em></span><em>privé</em></div>
+        <div class="src"><span>Média B <em>· Royaume-Uni · anglais</em></span><em>public</em></div>
+        <div class="src"><span>Communiqué officiel <em>· ONU</em></span><em>primaire</em></div>
+      </div>
+      <div class="tabs"><div class="on"><i>☀️</i>Aujourd'hui</div><div><i>🧭</i>Explorer</div><div><i>🎲</i>Jouer</div><div><i>👤</i>Moi</div></div>
+    </div>
+  </figure>
+
+  <!-- 3. LE MONDE AUJOURD'HUI -->
+  <figure>
+    <figcaption>3 · Le monde aujourd'hui<small>Schéma : la vraie carte utilisera une projection respectant les surfaces (Equal Earth). Toucher un pays ouvre un panneau. Une liste par région sert d'alternative accessible.</small></figcaption>
+    <div class="phone"><span class="tag">MAQUETTE</span>
+      <div class="screen">
+        <h2 class="date">Le monde aujourd'hui</h2>
+        <p class="sub">Sujets vérifiés des 7 derniers jours</p>
+        <div class="level" style="margin:0 0 6px"><span class="on">Tous</span><span>Politique</span><span>Économie</span><span>Climat</span><span>Sciences</span></div>
+        <div class="map">
+          <div class="cell" style="background:#8fb3d9">Am. Nord 4</div><div class="cell" style="background:#c9d9ea;color:#2a4a6d">Europe occ. 3</div><div class="cell" style="background:#c9d9ea;color:#2a4a6d">Europe or. 2</div><div class="cell" style="background:#c9d9ea;color:#2a4a6d">Asie centr. 1</div><div class="cell" style="background:#8fb3d9">Asie Est 4</div><div class="cell" style="background:#e9eef4;color:#6b7c90">Océanie 0</div>
+          <div class="cell" style="background:#c9d9ea;color:#2a4a6d">Am. centr. 1</div><div class="cell" style="background:#c9d9ea;color:#2a4a6d">Afr. Nord 2</div><div class="cell" style="background:#3b6fa8">Moyen-Orient 6</div><div class="cell" style="background:#8fb3d9">Asie Sud 3</div><div class="cell" style="background:#c9d9ea;color:#2a4a6d">Asie SE 2</div><div class="cell" style="background:#e9eef4;color:#6b7c90"></div>
+          <div class="cell" style="background:#8fb3d9">Am. Sud 3</div><div class="cell" style="background:#8fb3d9">Afr. subsah. 4</div>
+        </div>
+        <div class="panel">
+          <div class="meta">Asie centrale · 5 pays</div>
+          <h3 style="font-family:var(--serif);margin:6px 0">🇰🇬 Kirghizistan</h3>
+          <div class="src"><span>Exemple : accord régional sur l'eau</span><span class="badge b-ok">✓</span></div>
+          <div class="src"><span>Capitale <em>Bichkek</em></span><em>Wikidata</em></div>
+          <div class="btn">Voir la fiche pays</div>
+        </div>
+      </div>
+      <div class="tabs"><div class="on"><i>☀️</i>Aujourd'hui</div><div><i>🧭</i>Explorer</div><div><i>🎲</i>Jouer</div><div><i>👤</i>Moi</div></div>
+    </div>
+  </figure>
+
+  <!-- 4. EXPLORER -->
+  <figure>
+    <figcaption>4 · Explorer<small>Une tuile n'apparaît que si sa section fonctionne. Au MVP : Pays et Dirigeants seulement.</small></figcaption>
+    <div class="phone"><span class="tag">MAQUETTE</span>
+      <div class="screen">
+        <h2 class="date">Explorer</h2>
+        <p class="sub">L'encyclopédie du monde</p>
+        <div class="search">🔍 Un pays, un dirigeant, un sujet…</div>
+        <div class="tiles">
+          <div class="tile"><small>194 pays</small><b>Pays du monde</b></div>
+          <div class="tile"><small>Chefs d'État et de gouvernement</small><b>Dirigeants</b></div>
+        </div>
+        <div class="section-t">Découvrir une région</div>
+        <div class="card"><div class="meta">Asie centrale</div><h3>Kazakhstan, Kirghizistan, Ouzbékistan, Tadjikistan, Turkménistan</h3><p>Une région souvent oubliée : par où commencer ?</p></div>
+        <div class="section-t">Plus tard (non affiché tant que non disponible)</div>
+        <div class="tiles" style="opacity:.35"><div class="tile"><b>Histoire</b></div><div class="tile"><b>Sciences</b></div></div>
+      </div>
+      <div class="tabs"><div><i>☀️</i>Aujourd'hui</div><div class="on"><i>🧭</i>Explorer</div><div><i>🎲</i>Jouer</div><div><i>👤</i>Moi</div></div>
+    </div>
+  </figure>
+
+  <!-- 5. FICHE PAYS -->
+  <figure>
+    <figcaption>5 · Fiche pays<small>Chaque chiffre affiche sa source et son année. Données réelles (capitale, langues, monnaie) ; chiffres laissés en attente des API institutionnelles.</small></figcaption>
+    <div class="phone"><span class="tag">MAQUETTE</span>
+      <div class="screen">
+        <div class="back"><span>←</span><span>♡ ↗</span></div>
+        <div style="display:flex;gap:12px;align-items:center"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBpZD0iZmxhZy1pY29ucy1rZSIgdmlld0JveD0iMCAwIDY0MCA0ODAiPgogIDxkZWZzPgogICAgPHBhdGggaWQ9ImtlLWEiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgZD0ibS0yOC42IDQ3LjUgMS44IDEgNDYuNy04MWMyLjctLjYgNC4yLTMuMiA1LjctNS44IDEtMS44IDUtOC43IDYuNy0xNy43YTU4IDU4IDAgMCAwLTExLjkgMTQuN2MtMS41IDIuNi0zIDUuMi0yLjMgNy45eiIvPgogIDwvZGVmcz4KICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNMCAwaDY0MHY0ODBIMHoiLz4KICA8cGF0aCBmaWxsPSIjMDAwMDAxIiBkPSJNMCAwaDY0MHYxNDRIMHoiLz4KICA8cGF0aCBmaWxsPSIjMDYwIiBkPSJNMCAzMzZoNjQwdjE0NEgweiIvPgogIDxnIGlkPSJrZS1iIiB0cmFuc2Zvcm09Im1hdHJpeCgzIDAgMCAzIDMyMCAyNDApIj4KICAgIDx1c2UgeGxpbms6aHJlZj0iI2tlLWEiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0cm9rZT0iIzAwMCIvPgogICAgPHVzZSB4bGluazpocmVmPSIja2UtYSIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgogIDwvZz4KICA8dXNlIHhsaW5rOmhyZWY9IiNrZS1iIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB0cmFuc2Zvcm09Im1hdHJpeCgtMSAwIDAgMSA2NDAgMCkiLz4KICA8cGF0aCBmaWxsPSIjYjAwIiBkPSJNNjQwLjUgMTY4SDM3N2MtOS0yNC0zOS03Mi01Ny03MnMtNDggNDgtNTcgNzJILS4ydjE0NEgyNjNjOSAyNCAzOSA3MiA1NyA3MnM0OC00OCA1Ny03MmgyNjMuNXoiLz4KICA8cGF0aCBpZD0ia2UtYyIgZD0iTTM3NyAzMTJjOS0yNCAxNS00OCAxNS03MnMtNi00OC0xNS03MmMtOSAyNC0xNSA0OC0xNSA3MnM2IDQ4IDE1IDcyIi8+CiAgPHVzZSB4bGluazpocmVmPSIja2UtYyIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJtYXRyaXgoLTEgMCAwIDEgNjQwIDApIi8+CiAgPGcgZmlsbD0iI2ZmZiIgdHJhbnNmb3JtPSJtYXRyaXgoMyAwIDAgMyAzMjAgMjQwKSI+CiAgICA8ZWxsaXBzZSByeD0iNCIgcnk9IjYiLz4KICAgIDxwYXRoIGlkPSJrZS1kIiBkPSJNMSA1LjhzNCA4IDQgMjEtNCAyMS00IDIxeiIvPgogICAgPHVzZSB4bGluazpocmVmPSIja2UtZCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJzY2FsZSgtMSkiLz4KICAgIDx1c2UgeGxpbms6aHJlZj0iI2tlLWQiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHRyYW5zZm9ybT0ic2NhbGUoLTEgMSkiLz4KICAgIDx1c2UgeGxpbms6aHJlZj0iI2tlLWQiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHRyYW5zZm9ybT0ic2NhbGUoMSAtMSkiLz4KICA8L2c+Cjwvc3ZnPgo=" alt="Drapeau du Kenya" style="width:54px;height:40px;border-radius:6px;border:1px solid var(--line);object-fit:cover"><div><h2 class="date" style="font-size:26px;margin:0">Kenya</h2><div class="sub" style="margin:0">Afrique subsaharienne · Afrique de l'Est</div></div></div>
+        <div class="kv">
+          <div><small>Capitale</small>Nairobi<em>Wikidata</em></div>
+          <div><small>Population</small>— millions<em>Banque mondiale, année</em></div>
+          <div><small>Langues officielles</small>Swahili, anglais<em>Wikidata</em></div>
+          <div><small>Monnaie</small>Shilling kényan<em>Wikidata</em></div>
+          <div><small>Régime</small>République présidentielle<em>Wikidata</em></div>
+          <div><small>PIB</small>— Md$<em>Banque mondiale, année</em></div>
+        </div>
+        <div class="subtabs"><span class="on">Actualité</span><span>Économie</span><span>Histoire</span><span>Culture</span><span>Géographie</span></div>
+        <div class="src" style="margin-top:6px"><span>Exemple de sujet récent lié au pays</span><span class="badge b-ok">✓</span></div>
+        <div class="src"><span>Dirigeants actuels</span><em>›</em></div>
+      </div>
+      <div class="tabs"><div><i>☀️</i>Aujourd'hui</div><div class="on"><i>🧭</i>Explorer</div><div><i>🎲</i>Jouer</div><div><i>👤</i>Moi</div></div>
+    </div>
+  </figure>
+
+  <!-- 6. ONBOARDING NIVEAU -->
+  <figure>
+    <figcaption>6 · Premier lancement : niveau d'explication (P1)<small>Un exemple pour chaque niveau. On peut passer cette étape. Aucun compte demandé.</small></figcaption>
+    <div class="phone"><span class="tag">MAQUETTE</span>
+      <div class="screen">
+        <p class="sub" style="margin-top:6px">Étape 2 sur 3</p>
+        <h2 class="date" style="font-size:24px">Comment préférez-vous qu'on vous explique les choses ?</h2>
+        <p class="sub">Vous pourrez changer à tout moment, sur chaque article.</p>
+        <div class="opt"><b>Découverte</b> <small>(primaire)</small><span>« Pourquoi les prix augmentent-ils parfois ? »</span></div>
+        <div class="opt"><b>Fondamentaux</b> <small>(collège)</small><span>Le pouvoir d'achat et les prix</span></div>
+        <div class="opt on"><b>Approfondi</b> <small>(lycée)</small><span>Indice des prix, salaires, inflation</span></div>
+        <div class="opt"><b>Universitaire</b> <small>(bac+1 à +3)</small><span>Mécanismes macroéconomiques</span></div>
+        <div class="opt"><b>Avancé</b> <small>(bac+4 à +5)</small><span>Anticipations, transmission monétaire</span></div>
+        <div class="opt"><b>Expert</b><span>Publications et modèles spécialisés</span></div>
+        <div class="btn">Continuer</div>
+        <p class="sub" style="text-align:center;margin-top:8px">Passer</p>
+      </div>
+    </div>
+  </figure>
+
+  <!-- 7. MOI -->
+  <figure>
+    <figcaption>7 · Moi<small>Fonctionne sans compte. « Votre monde ce mois-ci » montre les régions jamais ouvertes, pour inviter à la découverte sans culpabiliser.</small></figcaption>
+    <div class="phone"><span class="tag">MAQUETTE</span>
+      <div class="screen">
+        <h2 class="date">Moi</h2>
+        <p class="sub">Sans compte · données sur cet appareil</p>
+        <div class="card"><div class="meta">Jours de curiosité</div><h3>12 jours ce mois-ci</h3></div>
+        <div class="card">
+          <div class="meta">Votre monde ce mois-ci</div>
+          <p style="margin:8px 0 4px">Europe occidentale</p><div class="bar"><i style="width:80%"></i></div>
+          <p style="margin:8px 0 4px">Afrique subsaharienne</p><div class="bar"><i style="width:35%"></i></div>
+          <p style="margin:8px 0 4px">Asie centrale</p><div class="bar"><i style="width:0%"></i></div>
+          <p style="margin-top:8px;color:var(--muted)">Jamais ouvert : Asie centrale, Océanie. <u>Découvrir</u></p>
+        </div>
+        <div class="src"><span>Niveau d'explication</span><em>Approfondi ›</em></div>
+        <div class="src"><span>Langue</span><em>Français ›</em></div>
+        <div class="src"><span>Centres d'intérêt</span><em>›</em></div>
+        <div class="src"><span>Favoris · Historique</span><em>›</em></div>
+        <div class="src"><span>Mode Jeune (parent)</span><em>Désactivé ›</em></div>
+        <div class="src"><span>Confidentialité</span><em>Exporter · Supprimer ›</em></div>
+      </div>
+      <div class="tabs"><div><i>☀️</i>Aujourd'hui</div><div><i>🧭</i>Explorer</div><div><i>🎲</i>Jouer</div><div class="on"><i>👤</i>Moi</div></div>
+    </div>
+  </figure>
+
+  <!-- 8. ESPACE DE VÉRIFICATION -->
+  <figure>
+    <figcaption>8 · Espace de vérification (équipe, ordinateur) — parcours P8<small>Articles regroupés par événement, reprises d'agence détectées, origines indépendantes comptées, contradictions surlignées, statut choisi par un humain.</small></figcaption>
+    <div class="desk"><span class="tag">MAQUETTE</span>
+      <div class="side"><b>Worldly · Rédaction</b><div class="on">À vérifier (12)</div><div>Relecture 2e avis (3)</div><div>Publiés</div><div>Signalements (2)</div><div>Registre des sources</div><div>Équilibre régional</div></div>
+      <div class="queue">
+        <div class="section-t" style="margin-top:0">Sujets candidats</div>
+        <div class="q on"><b>Exemple : accord régional sur l'eau</b><small>Asie centrale · 9 articles · 4 régions · non sensible</small></div>
+        <div class="q"><b>Exemple : élection anticipée</b><small>Afrique de l'Ouest · 6 articles · <span style="color:var(--unconf);font-weight:700">sensible → 2e avis</span></small></div>
+        <div class="q"><b>Exemple : découverte scientifique</b><small>International · 3 articles · source primaire disponible</small></div>
+      </div>
+      <div class="work">
+        <h2>Exemple : accord régional sur l'eau</h2>
+        <div class="meta">9 articles → <b style="color:var(--ink)">&nbsp;4 origines indépendantes</b>&nbsp;· 1 source primaire</div>
+        <table>
+          <tr><th>Origine</th><th>Média</th><th>Région</th><th>Type</th><th>Date</th><th>Pays signataires</th></tr>
+          <tr class="grp"><td colspan="6">Dépêche d'agence X (reprise par 5 médias → compte pour 1)</td></tr>
+          <tr><td>Agence X</td><td>Média A, B, C, D, E</td><td>Europe, Moyen-Orient</td><td>agence</td><td>30/11</td><td>5</td></tr>
+          <tr><td>Indépendante</td><td>Média F</td><td>Asie centrale</td><td>privé</td><td>30/11</td><td>5</td></tr>
+          <tr><td>Indépendante</td><td>Média G</td><td>Asie du Sud</td><td>privé</td><td>30/11</td><td class="conf">4 ⚠ contradiction</td></tr>
+          <tr><td>Primaire</td><td>Communiqué officiel</td><td>International</td><td>institution</td><td>29/11</td><td>5</td></tr>
+        </table>
+        <p style="margin-top:12px"><b>Synthèse proposée</b> (modifiable) · <b>Sensibilité :</b> non sensible · <b>Statut :</b></p>
+        <div class="actions"><span class="p">✓ Vérifié</span><span>◐ Partiellement vérifié</span><span>⚠ Non confirmé</span><span>Demander un 2e avis</span></div>
+      </div>
+    </div>
+  </figure>
+
+</div>
+</body>
+</html>

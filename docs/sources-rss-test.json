@@ -1,0 +1,625 @@
+{
+ "testedAt": "2026-11-30T05:49:05.881Z",
+ "results": [
+  {
+   "region": "Europe occidentale",
+   "name": "BBC News – World",
+   "lang": "en",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 31,
+   "latest": "Mon, 30 Nov 2026 02:40:09 GMT"
+  },
+  {
+   "region": "Europe occidentale",
+   "name": "France 24",
+   "lang": "fr",
+   "url": "https://www.france24.com/fr/rss",
+   "status": 200,
+   "isFeed": true,
+   "items": 24,
+   "latest": "Mon, 30 Nov 2026 02:58:19 GMT"
+  },
+  {
+   "region": "Europe occidentale",
+   "name": "Deutsche Welle",
+   "lang": "en",
+   "url": "https://rss.dw.com/rdf/rss-en-all",
+   "status": 200,
+   "isFeed": true,
+   "items": 143,
+   "latest": "2026-11-30T05:47:54Z"
+  },
+  {
+   "region": "Europe occidentale",
+   "name": "The Guardian – World",
+   "lang": "en",
+   "url": "https://www.theguardian.com/world/rss",
+   "status": 200,
+   "isFeed": true,
+   "items": 45,
+   "latest": "Mon, 30 Nov 2026 05:38:06 GMT"
+  },
+  {
+   "region": "Europe occidentale",
+   "name": "Le Monde – International",
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/international/rss_full.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 20,
+   "latest": "Mon, 30 Nov 2026 05:45:28 +0000"
+  },
+  {
+   "region": "Europe occidentale",
+   "name": "El País",
+   "lang": "es",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+   "status": 200,
+   "isFeed": true,
+   "items": 156,
+   "latest": "Mon, 30 Nov 2026 00:53:14 GMT"
+  },
+  {
+   "region": "Europe occidentale",
+   "name": "Financial Times – World",
+   "lang": "en",
+   "url": "https://www.ft.com/world?format=rss",
+   "status": 200,
+   "isFeed": true,
+   "items": 25,
+   "latest": "Mon, 30 Nov 2026 05:36:07 GMT"
+  },
+  {
+   "region": "Europe occidentale",
+   "name": "RFI",
+   "lang": "fr",
+   "url": "https://www.rfi.fr/fr/rss",
+   "status": 200,
+   "isFeed": true,
+   "items": 23,
+   "latest": "Mon, 30 Nov 2026 05:45:01 GMT"
+  },
+  {
+   "region": "Europe occidentale",
+   "name": "Reuters (flux public)",
+   "lang": "en",
+   "url": "https://www.reutersagency.com/feed/",
+   "status": 404,
+   "isFeed": false,
+   "items": 0,
+   "latest": null
+  },
+  {
+   "region": "Europe orientale",
+   "name": "Kyiv Independent",
+   "lang": "en",
+   "url": "https://kyivindependent.com/rss/",
+   "status": 404,
+   "isFeed": false,
+   "items": 0,
+   "latest": null
+  },
+  {
+   "region": "Europe orientale",
+   "name": "Meduza (anglais)",
+   "lang": "en",
+   "url": "https://meduza.io/rss/en/all",
+   "status": 200,
+   "isFeed": true,
+   "items": 30,
+   "latest": "Mon, 30 Nov 2026 08:28:12 +0300"
+  },
+  {
+   "region": "Europe orientale",
+   "name": "Balkan Insight",
+   "lang": "en",
+   "url": "https://balkaninsight.com/feed/",
+   "status": 200,
+   "isFeed": true,
+   "items": 90,
+   "latest": "Fri, 27 Nov 2026 16:08:56 +0000"
+  },
+  {
+   "region": "Europe orientale",
+   "name": "Notes from Poland",
+   "lang": "en",
+   "url": "https://notesfrompoland.com/feed/",
+   "status": 200,
+   "isFeed": true,
+   "items": 12,
+   "latest": "Fri, 27 Nov 2026 21:02:06 +0000"
+  },
+  {
+   "region": "Amérique du Nord",
+   "name": "NPR – World",
+   "lang": "en",
+   "url": "https://feeds.npr.org/1004/rss.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 10,
+   "latest": "Sun, 29 Nov 2026 17:23:49 -0500"
+  },
+  {
+   "region": "Amérique du Nord",
+   "name": "CBC – World",
+   "lang": "en",
+   "url": "https://www.cbc.ca/webfeed/rss/rss-world",
+   "status": 200,
+   "isFeed": true,
+   "items": 20,
+   "latest": "Sun, 29 Nov 2026 11:35:25 EST"
+  },
+  {
+   "region": "Amérique du Nord",
+   "name": "New York Times – World",
+   "lang": "en",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 58,
+   "latest": "Mon, 30 Nov 2026 05:45:32 +0000"
+  },
+  {
+   "region": "Amérique du Nord",
+   "name": "Washington Post – World",
+   "lang": "en",
+   "url": "https://feeds.washingtonpost.com/rss/world",
+   "status": 200,
+   "isFeed": true,
+   "items": 12,
+   "latest": "Sun, 29 Nov 2026 22:58:09 +0000"
+  },
+  {
+   "region": "Amérique centrale",
+   "name": "El Faro",
+   "lang": "es",
+   "url": "https://elfaro.net/rss/",
+   "status": 404,
+   "isFeed": false,
+   "items": 0,
+   "latest": null
+  },
+  {
+   "region": "Amérique centrale",
+   "name": "Confidencial",
+   "lang": "es",
+   "url": "https://confidencial.digital/feed/",
+   "status": 200,
+   "isFeed": true,
+   "items": 60,
+   "latest": "Sun, 29 Nov 2026 20:06:24 +0000"
+  },
+  {
+   "region": "Amérique centrale",
+   "name": "Plaza Pública",
+   "lang": "es",
+   "url": "https://www.plazapublica.com.gt/rss.xml",
+   "status": 404,
+   "isFeed": false,
+   "items": 0,
+   "latest": null
+  },
+  {
+   "region": "Amérique du Sud",
+   "name": "Agência Brasil",
+   "lang": "pt",
+   "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 10,
+   "latest": "Sun, 29 Nov 2026 19:58:00 -0300"
+  },
+  {
+   "region": "Amérique du Sud",
+   "name": "Folha de S.Paulo – Mundo",
+   "lang": "pt",
+   "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 100,
+   "latest": "29 Nov 2026 23:00:00 -0300"
+  },
+  {
+   "region": "Amérique du Sud",
+   "name": "La Nación (Argentine)",
+   "lang": "es",
+   "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 95,
+   "latest": "Mon, 30 Nov 2026 05:41:00 +0000"
+  },
+  {
+   "region": "Amérique du Sud",
+   "name": "El Tiempo – Mundo",
+   "lang": "es",
+   "url": "https://www.eltiempo.com/rss/mundo.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 10,
+   "latest": "Mon, 30 Nov 2026 00:37:17 -0500"
+  },
+  {
+   "region": "Amérique du Sud",
+   "name": "El País América",
+   "lang": "es",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+   "status": 200,
+   "isFeed": true,
+   "items": 114,
+   "latest": "Mon, 30 Nov 2026 00:53:14 GMT"
+  },
+  {
+   "region": "Amérique du Sud",
+   "name": "MercoPress",
+   "lang": "en",
+   "url": "https://en.mercopress.com/rss",
+   "status": 200,
+   "isFeed": true,
+   "items": 10,
+   "latest": "Mon, 30 Nov 2026 04:32:00 GMT"
+  },
+  {
+   "region": "Afrique du Nord",
+   "name": "Jeune Afrique",
+   "lang": "fr",
+   "url": "https://www.jeuneafrique.com/feed/",
+   "status": 200,
+   "isFeed": true,
+   "items": 30,
+   "latest": ""
+  },
+  {
+   "region": "Afrique du Nord",
+   "name": "Le 360 (Maroc)",
+   "lang": "fr",
+   "url": "https://fr.le360.ma/rss",
+   "status": 404,
+   "isFeed": false,
+   "items": 0,
+   "latest": null
+  },
+  {
+   "region": "Afrique du Nord",
+   "name": "Ahram Online",
+   "lang": "en",
+   "url": "https://english.ahram.org.eg/rss.aspx",
+   "status": 403,
+   "isFeed": false,
+   "items": 0,
+   "latest": null
+  },
+  {
+   "region": "Afrique subsaharienne",
+   "name": "Africanews",
+   "lang": "en",
+   "url": "https://www.africanews.com/feed/rss",
+   "status": 200,
+   "isFeed": true,
+   "items": 50,
+   "latest": "Sun, 29 Nov 2026 21:25:41 +0000"
+  },
+  {
+   "region": "Afrique subsaharienne",
+   "name": "Africanews (français)",
+   "lang": "fr",
+   "url": "https://fr.africanews.com/feed/rss",
+   "status": 200,
+   "isFeed": true,
+   "items": 50,
+   "latest": "Sun, 29 Nov 2026 21:31:37 +0000"
+  },
+  {
+   "region": "Afrique subsaharienne",
+   "name": "Daily Maverick",
+   "lang": "en",
+   "url": "https://www.dailymaverick.co.za/dmrss/",
+   "status": 200,
+   "isFeed": true,
+   "items": 53,
+   "latest": "Mon, 30 Nov 2026 05:46:49 GMT"
+  },
+  {
+   "region": "Afrique subsaharienne",
+   "name": "The Africa Report",
+   "lang": "en",
+   "url": "https://www.theafricareport.com/feed/",
+   "status": 200,
+   "isFeed": true,
+   "items": 10,
+   "latest": "Sun, 29 Nov 2026 08:00:00 +0000"
+  },
+  {
+   "region": "Afrique subsaharienne",
+   "name": "Nation Africa",
+   "lang": "en",
+   "url": "https://nation.africa/kenya/rss.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 25,
+   "latest": "Sun, 29 Nov 2026 21:03:00 +0000"
+  },
+  {
+   "region": "Afrique subsaharienne",
+   "name": "Premium Times (Nigeria)",
+   "lang": "en",
+   "url": "https://www.premiumtimesng.com/feed",
+   "status": 200,
+   "isFeed": true,
+   "items": 15,
+   "latest": "Mon, 30 Nov 2026 04:00:00 +0000"
+  },
+  {
+   "region": "Afrique subsaharienne",
+   "name": "Mail & Guardian",
+   "lang": "en",
+   "url": "https://mg.co.za/feed/",
+   "status": 404,
+   "isFeed": false,
+   "items": 0,
+   "latest": null
+  },
+  {
+   "region": "Afrique subsaharienne",
+   "name": "BBC Afrique",
+   "lang": "fr",
+   "url": "https://www.bbc.com/afrique/index.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 35,
+   "latest": "Sun, 29 Nov 2026 16:09:51 GMT"
+  },
+  {
+   "region": "Moyen-Orient",
+   "name": "Al Jazeera",
+   "lang": "en",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 25,
+   "latest": "Mon, 30 Nov 2026 04:47:46 +0000"
+  },
+  {
+   "region": "Moyen-Orient",
+   "name": "Middle East Eye",
+   "lang": "en",
+   "url": "https://www.middleeasteye.net/rss",
+   "status": 200,
+   "isFeed": true,
+   "items": 20,
+   "latest": "Mon, 30 Nov 2026 05:09:21 +0000"
+  },
+  {
+   "region": "Moyen-Orient",
+   "name": "Arab News",
+   "lang": "en",
+   "url": "https://www.arabnews.com/rss.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 50,
+   "latest": "Mon, 30 Nov 2026 05:40:22 GMT"
+  },
+  {
+   "region": "Moyen-Orient",
+   "name": "The National",
+   "lang": "en",
+   "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 100,
+   "latest": "Mon, 30 Nov 2026 05:42:04 +0000"
+  },
+  {
+   "region": "Moyen-Orient",
+   "name": "Asharq Al-Awsat (anglais)",
+   "lang": "en",
+   "url": "https://english.aawsat.com/feed",
+   "status": 200,
+   "isFeed": true,
+   "items": 300,
+   "latest": "Mon, 30 Nov 2026 05:46:36 +0000"
+  },
+  {
+   "region": "Moyen-Orient",
+   "name": "L'Orient-Le Jour",
+   "lang": "fr",
+   "url": "https://www.lorientlejour.com/rss",
+   "status": 403,
+   "isFeed": false,
+   "items": 0,
+   "latest": null
+  },
+  {
+   "region": "Asie de l'Est",
+   "name": "Nikkei Asia",
+   "lang": "en",
+   "url": "https://asia.nikkei.com/rss/feed/nar",
+   "status": 200,
+   "isFeed": true,
+   "items": 50,
+   "latest": null
+  },
+  {
+   "region": "Asie de l'Est",
+   "name": "The Japan Times",
+   "lang": "en",
+   "url": "https://www.japantimes.co.jp/feed/",
+   "status": 200,
+   "isFeed": true,
+   "items": 30,
+   "latest": "Mon, 30 Nov 2026 14:46:26 +0900"
+  },
+  {
+   "region": "Asie de l'Est",
+   "name": "South China Morning Post – World",
+   "lang": "en",
+   "url": "https://www.scmp.com/rss/91/feed",
+   "status": 200,
+   "isFeed": true,
+   "items": 50,
+   "latest": "Mon, 30 Nov 2026 05:16:35 +0000"
+  },
+  {
+   "region": "Asie de l'Est",
+   "name": "Yonhap (anglais)",
+   "lang": "en",
+   "url": "https://en.yna.co.kr/RSS/news.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 106,
+   "latest": "Mon, 30 Nov 2026 14:43:52 +0900"
+  },
+  {
+   "region": "Asie du Sud",
+   "name": "The Hindu – International",
+   "lang": "en",
+   "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+   "status": 200,
+   "isFeed": true,
+   "items": 60,
+   "latest": null
+  },
+  {
+   "region": "Asie du Sud",
+   "name": "Dawn (Pakistan)",
+   "lang": "en",
+   "url": "https://www.dawn.com/feeds/home",
+   "status": 200,
+   "isFeed": true,
+   "items": 28,
+   "latest": "Mon, 30 Nov 2026 10:48:02 +0500"
+  },
+  {
+   "region": "Asie du Sud",
+   "name": "The Daily Star (Bangladesh)",
+   "lang": "en",
+   "url": "https://www.thedailystar.net/frontpage/rss.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 10,
+   "latest": "Fri, 22 Jul 22 18:00:00 +0600"
+  },
+  {
+   "region": "Asie du Sud-Est",
+   "name": "The Straits Times – World",
+   "lang": "en",
+   "url": "https://www.straitstimes.com/news/world/rss.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 50,
+   "latest": "Mon, 30 Nov 2026 13:47:55 +0800"
+  },
+  {
+   "region": "Asie du Sud-Est",
+   "name": "CNA (Channel News Asia)",
+   "lang": "en",
+   "url": "https://www.channelnewsasia.com/rssfeeds/8395884",
+   "status": 200,
+   "isFeed": true,
+   "items": 20,
+   "latest": "Mon, 30 Nov 2026 11:43:00 +0800"
+  },
+  {
+   "region": "Asie du Sud-Est",
+   "name": "Rappler",
+   "lang": "en",
+   "url": "https://www.rappler.com/feed/",
+   "status": 200,
+   "isFeed": true,
+   "items": 10,
+   "latest": "Mon, 30 Nov 2026 13:24:10 +0800"
+  },
+  {
+   "region": "Asie centrale",
+   "name": "Eurasianet",
+   "lang": "en",
+   "url": "https://eurasianet.org/feed",
+   "status": 403,
+   "isFeed": false,
+   "items": 0,
+   "latest": null
+  },
+  {
+   "region": "Asie centrale",
+   "name": "The Times of Central Asia",
+   "lang": "en",
+   "url": "https://timesca.com/feed/",
+   "status": 200,
+   "isFeed": true,
+   "items": 10,
+   "latest": "Sun, 29 Nov 2026 20:08:33 +0000"
+  },
+  {
+   "region": "Océanie",
+   "name": "ABC Australia – World",
+   "lang": "en",
+   "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 25,
+   "latest": "Mon, 30 Nov 2026 05:37:36 +0000"
+  },
+  {
+   "region": "Océanie",
+   "name": "RNZ – World",
+   "lang": "en",
+   "url": "https://www.rnz.co.nz/rss/world.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 0,
+   "latest": null
+  },
+  {
+   "region": "Océanie",
+   "name": "RNZ – Pacific",
+   "lang": "en",
+   "url": "https://www.rnz.co.nz/rss/pacific.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 17,
+   "latest": "Mon, 30 Nov 2026 15:59:06 +1300"
+  },
+  {
+   "region": "Océanie",
+   "name": "Sydney Morning Herald – World",
+   "lang": "en",
+   "url": "https://www.smh.com.au/rss/world.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 20,
+   "latest": "Mon, 30 Nov 2026 16:49:02 +1100"
+  },
+  {
+   "region": "International",
+   "name": "ONU Info (UN News)",
+   "lang": "fr",
+   "url": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 30,
+   "latest": "Sun, 29 Nov 2026 07:00:00 -0500"
+  },
+  {
+   "region": "International",
+   "name": "OMS – actualités",
+   "lang": "en",
+   "url": "https://www.who.int/rss-feeds/news-english.xml",
+   "status": 200,
+   "isFeed": true,
+   "items": 83,
+   "latest": "Sat, 10 Oct 2026 07:49:45 Z"
+  },
+  {
+   "region": "International",
+   "name": "Global Voices",
+   "lang": "en",
+   "url": "https://globalvoices.org/feed/",
+   "status": 200,
+   "isFeed": true,
+   "items": 15,
+   "latest": "Sun, 29 Nov 2026 08:44:02 +0000"
+  }
+ ]
+}

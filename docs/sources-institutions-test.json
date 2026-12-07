@@ -1,0 +1,131 @@
+{
+ "testedAt": "2026-11-30T05:50:04.974Z",
+ "results": [
+  {
+   "org": "Banque mondiale",
+   "what": "PIB de la France (indicateur NY.GDP.MKTP.CD)",
+   "url": "https://api.worldbank.org/v2/country/FR/indicator/NY.GDP.MKTP.CD?format=json&per_page=2",
+   "status": 200,
+   "ms": 190,
+   "bytes": 503,
+   "sample": "[{\"page\":1,\"pages\":33,\"per_page\":2,\"total\":66,\"sourceid\":\"2\",\"lastupdated\":\"2026-11-11\"},[{\"indicator\":{\"id\":\"NY.GDP.MKTP.CD\",\"value\":\"GDP (current US$)\"},\"coun"
+  },
+  {
+   "org": "FMI",
+   "what": "DataMapper : croissance du PIB réel",
+   "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/FRA",
+   "status": 200,
+   "ms": 624,
+   "bytes": 121784,
+   "sample": "{\"values\":{\"NGDP_RPCH\":{\"SDN\":{\"1980\":2.5,\"1981\":6.3,\"1982\":4.1,\"1983\":-1.5,\"1984\":-5.6,\"1985\":-0.6,\"1986\":9.9,\"1987\":6.5,\"1988\":4.3,\"1989\":1.4,\"1990\":0.8,\"1991"
+  },
+  {
+   "org": "OMS",
+   "what": "Global Health Observatory : espérance de vie",
+   "url": "https://ghoapi.azureedge.net/api/WHOSIS_000001?$top=2",
+   "status": 200,
+   "ms": 924,
+   "bytes": 1285,
+   "sample": "{\"@odata.context\":\"https://ghoapi.azureedge.net/api/$metadata#WHOSIS_000001\",\"value\":[{\"Id\":695,\"IndicatorCode\":\"WHOSIS_000001\",\"SpatialDimType\":\"COUNTRY\",\"Spat"
+  },
+  {
+   "org": "OCDE",
+   "what": "Explorateur SDMX (liste des jeux de données)",
+   "url": "https://sdmx.oecd.org/public/rest/dataflow/all?detail=allstubs",
+   "status": 200,
+   "ms": 751,
+   "bytes": 737971,
+   "sample": "<?xml version=\"1.0\" encoding=\"utf-8\"?> <!--NSI Web Service v10.11.8.0--> <message:Structure xmlns:message=\"http://www.sdmx.org/resources/sdmxml/schemas/v2_1/mes"
+  },
+  {
+   "org": "Eurostat",
+   "what": "Population (demo_pjan)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?geo=FR&sex=T&age=TOTAL&time=2024",
+   "status": 200,
+   "ms": 579,
+   "bytes": 2655,
+   "sample": "{\"version\":\"2.0\",\"class\":\"dataset\",\"label\":\"Population on 1 January by age and sex\",\"source\":\"ESTAT\",\"updated\":\"2026-11-26T11:00:00+0100\",\"value\":{\"0\":68669303}"
+  },
+  {
+   "org": "ONU",
+   "what": "API des Objectifs de développement durable",
+   "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Goal/List?includechildren=false",
+   "status": 200,
+   "ms": 392,
+   "bytes": 7908,
+   "sample": "[{\"code\":\"1\",\"title\":\"End poverty in all its forms everywhere\",\"description\":\"Goal 1 calls for an end to poverty in all its manifestations, including extreme po"
+  },
+  {
+   "org": "NASA",
+   "what": "Image astronomique du jour (clé de démonstration)",
+   "url": "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY",
+   "status": 500,
+   "ms": 787,
+   "bytes": 67,
+   "sample": "{\"code\":500,\"msg\":\"Internal Service Error\",\"service_version\":\"v1\"} "
+  },
+  {
+   "org": "UNESCO (UIS)",
+   "what": "API de données de l'Institut de statistique",
+   "url": "https://api.uis.unesco.org/api/public/versions",
+   "status": 200,
+   "ms": 395,
+   "bytes": 9280,
+   "sample": "[{\"version\":\"20261125-0771d5ca\",\"publicationDate\":\"2026-11-25T22:02:15.296Z\",\"description\":\"string\",\"themeDataStatus\":[{\"theme\":\"EDUCATION\",\"lastUpdate\":\"12/11/"
+  },
+  {
+   "org": "BCE",
+   "what": "Taux de change EUR/USD",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=1&format=jsondata",
+   "status": 200,
+   "ms": 4321,
+   "bytes": 3064,
+   "sample": "{\"header\":{\"id\":\"9fb8a68d-c6a5-4ebe-8be3-5943c4086341\",\"test\":false,\"prepared\":\"2026-11-28T02:07:46.278+00:00\",\"sender\":{\"id\":\"ECB\"}},\"dataSets\":[{\"action\":\"Rep"
+  },
+  {
+   "org": "Wikidata",
+   "what": "Requête SPARQL (dirigeants de la France)",
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fp%20%3FpLabel%20WHERE%20%7B%20wd%3AQ142%20wdt%3AP35%20%3Fp%20.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22fr%22.%20%7D%20%7D",
+   "status": 200,
+   "ms": 257,
+   "bytes": 292,
+   "sample": "{ \"head\" : { \"vars\" : [ \"p\", \"pLabel\" ] }, \"results\" : { \"bindings\" : [ { \"p\" : { \"type\" : \"uri\", \"value\" : \"http://www.wikidata.org/entity/Q3052772\" }, \"pLabel"
+  },
+  {
+   "org": "Wikimedia",
+   "what": "Ce jour-là (français)",
+   "url": "https://api.wikimedia.org/feed/v1/wikipedia/fr/onthisday/selected/11/30",
+   "status": 200,
+   "ms": 193,
+   "bytes": 59941,
+   "sample": "{\"selected\":[{\"text\":\"le Dahomey adopte le nom de république populaire du Bénin quinze ans après son indépendance.\",\"pages\":[{\"type\":\"standard\",\"title\":\"Républi"
+  },
+  {
+   "org": "GDELT",
+   "what": "DOC 2.0 : articles récents sur un sujet",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=climate&mode=artlist&maxrecords=5&format=json",
+   "status": 200,
+   "ms": 12660,
+   "bytes": 1604,
+   "sample": "{\"articles\": [ { \"url\": \"http://world.people.com.cn/n1/2026/1002/c1002-40808849.html\", \"url_mobile\": \"\", \"title\": \"多方共商气候适应型社会建设 -- 国际 -- 人民网\", \"seendate\": \"202"
+  },
+  {
+   "org": "REST Countries",
+   "what": "Fiche pays (langues, monnaies)",
+   "url": "https://restcountries.com/v3.1/alpha/fr?fields=name,languages,currencies",
+   "status": 200,
+   "ms": 740,
+   "bytes": 313,
+   "sample": "{ \"success\": false, \"data\": null, \"errors\": [ { \"message\": \"This API version has been deprecated. Please visit https://restcountries.com/docs/countries/legacy-a"
+  },
+  {
+   "org": "Copernicus (UE)",
+   "what": "Service climat – catalogue",
+   "url": "https://cds.climate.copernicus.eu/api/catalogue/v1/collections?limit=1",
+   "status": 200,
+   "ms": 2653,
+   "bytes": 571361,
+   "sample": "{\"collections\":[{\"type\":\"Collection\",\"id\":\"reanalysis-era5-land-timeseries\",\"stac_version\":\"1.1.0\",\"title\":\"ERA5 Land hourly time-series data from 1950 to prese"
+  }
+ ]
+}

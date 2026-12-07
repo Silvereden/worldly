@@ -1,0 +1,2725 @@
+[
+ {
+  "iso": "AF",
+  "qid": "Q889",
+  "name": "Afghanistan",
+  "capitals": [
+   "Kaboul"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "south_asia",
+  "population": 41454761,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "ZA",
+  "qid": "Q258",
+  "name": "Afrique du Sud",
+  "capitals": [
+   "Pretoria",
+   "Le Cap",
+   "Bloemfontein"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 62027503,
+  "tier": 4,
+  "note": "L'Afrique du Sud a trois capitales : Pretoria (gouvernement), Le Cap (Parlement) et Bloemfontein (justice)."
+ },
+ {
+  "iso": "AL",
+  "qid": "Q222",
+  "name": "Albanie",
+  "capitals": [
+   "Tirana"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 2811655,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "DZ",
+  "qid": "Q262",
+  "name": "Algérie",
+  "capitals": [
+   "Alger"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "north_africa",
+  "population": 46164219,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "DE",
+  "qid": "Q183",
+  "name": "Allemagne",
+  "capitals": [
+   "Berlin"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 83467117,
+  "tier": 1,
+  "note": null
+ },
+ {
+  "iso": "AD",
+  "qid": "Q228",
+  "name": "Andorre",
+  "capitals": [
+   "Andorre-la-Vieille"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 89752,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "AO",
+  "qid": "Q916",
+  "name": "Angola",
+  "capitals": [
+   "Luanda"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 36749906,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "AG",
+  "qid": "Q781",
+  "name": "Antigua-et-Barbuda",
+  "capitals": [
+   "Saint John's"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 101489,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "SA",
+  "qid": "Q851",
+  "name": "Arabie saoudite",
+  "capitals": [
+   "Riyad"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 33000000,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "AR",
+  "qid": "Q414",
+  "name": "Argentine",
+  "capitals": [
+   "Buenos Aires"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 47327407,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "AM",
+  "qid": "Q399",
+  "name": "Arménie",
+  "capitals": [
+   "Erevan"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "eastern_europe",
+  "population": 2930450,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "AU",
+  "qid": "Q408",
+  "name": "Australie",
+  "capitals": [
+   "Canberra"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 27614411,
+  "tier": 2,
+  "note": "Canberra a été choisie comme compromis entre Sydney et Melbourne."
+ },
+ {
+  "iso": "AT",
+  "qid": "Q40",
+  "name": "Autriche",
+  "capitals": [
+   "Vienne"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 8979894,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "AZ",
+  "qid": "Q227",
+  "name": "Azerbaïdjan",
+  "capitals": [
+   "Bakou"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "eastern_europe",
+  "population": 10180770,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "BS",
+  "qid": "Q778",
+  "name": "Bahamas",
+  "capitals": [
+   "Nassau"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 399440,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "BH",
+  "qid": "Q398",
+  "name": "Bahreïn",
+  "capitals": [
+   "Manama"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 1569666,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "BD",
+  "qid": "Q902",
+  "name": "Bangladesh",
+  "capitals": [
+   "Dacca"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "south_asia",
+  "population": 171466990,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "BB",
+  "qid": "Q244",
+  "name": "Barbade",
+  "capitals": [
+   "Bridgetown"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 303431,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "BE",
+  "qid": "Q31",
+  "name": "Belgique",
+  "capitals": [
+   "Bruxelles"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 11825551,
+  "tier": 1,
+  "note": null
+ },
+ {
+  "iso": "BZ",
+  "qid": "Q242",
+  "name": "Belize",
+  "capitals": [
+   "Belmopan"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 411106,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "BJ",
+  "qid": "Q962",
+  "name": "Bénin",
+  "capitals": [
+   "Porto-Novo"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 14111034,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "BT",
+  "qid": "Q917",
+  "name": "Bhoutan",
+  "capitals": [
+   "Thimphou"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "south_asia",
+  "population": 787424,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "BY",
+  "qid": "Q184",
+  "name": "Biélorussie",
+  "capitals": [
+   "Minsk"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 9056080,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "MM",
+  "qid": "Q836",
+  "name": "Birmanie",
+  "capitals": [
+   "Naypyidaw"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 53370609,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "BO",
+  "qid": "Q750",
+  "name": "Bolivie",
+  "capitals": [
+   "Sucre",
+   "La Paz"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 12244159,
+  "tier": 3,
+  "note": "La Bolivie a deux capitales : Sucre (constitutionnelle) et La Paz (siège du gouvernement)."
+ },
+ {
+  "iso": "BA",
+  "qid": "Q225",
+  "name": "Bosnie-Herzégovine",
+  "capitals": [
+   "Sarajevo"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 3816459,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "BW",
+  "qid": "Q963",
+  "name": "Botswana",
+  "capitals": [
+   "Gaborone"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 2480244,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "BR",
+  "qid": "Q155",
+  "name": "Brésil",
+  "capitals": [
+   "Brasilia"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 214211951,
+  "tier": 2,
+  "note": "Brasilia a été construite pour devenir la capitale et inaugurée en 1960."
+ },
+ {
+  "iso": "BN",
+  "qid": "Q921",
+  "name": "Brunei",
+  "capitals": [
+   "Bandar Seri Begawan"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 458949,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "BG",
+  "qid": "Q219",
+  "name": "Bulgarie",
+  "capitals": [
+   "Sofia"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 6423207,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "BF",
+  "qid": "Q965",
+  "name": "Burkina Faso",
+  "capitals": [
+   "Ouagadougou"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 23025776,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "BI",
+  "qid": "Q967",
+  "name": "Burundi",
+  "capitals": [
+   "Gitega"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 13689450,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "KH",
+  "qid": "Q424",
+  "name": "Cambodge",
+  "capitals": [
+   "Phnom Penh"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 17423880,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "CM",
+  "qid": "Q1009",
+  "name": "Cameroun",
+  "capitals": [
+   "Yaoundé"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 28372687,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "CA",
+  "qid": "Q16",
+  "name": "Canada",
+  "capitals": [
+   "Ottawa"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "north_america",
+  "population": 36991981,
+  "tier": 2,
+  "note": "Ottawa est la capitale, même si Toronto et Montréal sont plus grandes."
+ },
+ {
+  "iso": "CV",
+  "qid": "Q1011",
+  "name": "Cap-Vert",
+  "capitals": [
+   "Praia"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 555988,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "CL",
+  "qid": "Q298",
+  "name": "Chili",
+  "capitals": [
+   "Santiago"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 19458000,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "CY",
+  "qid": "Q229",
+  "name": "Chypre",
+  "capitals": [
+   "Nicosie"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 1344976,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "CO",
+  "qid": "Q739",
+  "name": "Colombie",
+  "capitals": [
+   "Bogota"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 52321152,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "KM",
+  "qid": "Q970",
+  "name": "Comores",
+  "capitals": [
+   "Moroni"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 902348,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "KP",
+  "qid": "Q423",
+  "name": "Corée du Nord",
+  "capitals": [
+   "Pyongyang"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "east_asia",
+  "population": 26418204,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "KR",
+  "qid": "Q884",
+  "name": "Corée du Sud",
+  "capitals": [
+   "Séoul"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "east_asia",
+  "population": 51466201,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "CR",
+  "qid": "Q800",
+  "name": "Costa Rica",
+  "capitals": [
+   "San José"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 5265575,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "CI",
+  "qid": "Q1008",
+  "name": "Côte d'Ivoire",
+  "capitals": [
+   "Yamoussoukro"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 31165654,
+  "tier": 4,
+  "note": "Yamoussoukro est la capitale officielle, mais Abidjan reste la plus grande ville du pays."
+ },
+ {
+  "iso": "HR",
+  "qid": "Q224",
+  "name": "Croatie",
+  "capitals": [
+   "Zagreb"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 3871833,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "CU",
+  "qid": "Q241",
+  "name": "Cuba",
+  "capitals": [
+   "La Havane"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 10985974,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "DJ",
+  "qid": "Q977",
+  "name": "Djibouti",
+  "capitals": [
+   "Djibouti"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 1152944,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "DM",
+  "qid": "Q784",
+  "name": "Dominique",
+  "capitals": [
+   "Roseau"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 74656,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "EG",
+  "qid": "Q79",
+  "name": "Égypte",
+  "capitals": [
+   "Le Caire"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "north_africa",
+  "population": 114535772,
+  "tier": 1,
+  "note": null
+ },
+ {
+  "iso": "AE",
+  "qid": "Q878",
+  "name": "Émirats arabes unis",
+  "capitals": [
+   "Abou Dabi"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 9890400,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "EC",
+  "qid": "Q736",
+  "name": "Équateur",
+  "capitals": [
+   "Quito"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 16938986,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "ER",
+  "qid": "Q986",
+  "name": "Érythrée",
+  "capitals": [
+   "Asmara"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 3497000,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "ES",
+  "qid": "Q29",
+  "name": "Espagne",
+  "capitals": [
+   "Madrid"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 48592909,
+  "tier": 1,
+  "note": null
+ },
+ {
+  "iso": "EE",
+  "qid": "Q191",
+  "name": "Estonie",
+  "capitals": [
+   "Tallinn"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 1369995,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "SZ",
+  "qid": "Q1050",
+  "name": "Eswatini",
+  "capitals": [
+   "Mbabane",
+   "Lobamba"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 1230506,
+  "tier": 5,
+  "note": "L'Eswatini a deux capitales : Mbabane (administrative) et Lobamba (royale et législative)."
+ },
+ {
+  "iso": "PS",
+  "qid": "Q219060",
+  "name": "État de Palestine",
+  "capitals": [
+   "Jérusalem-Est",
+   "Ramallah"
+  ],
+  "capitalQuestion": false,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 5227193,
+  "tier": 5,
+  "note": "L'État de Palestine revendique Jérusalem-Est comme capitale ; ses institutions siègent à Ramallah. Le statut de Jérusalem est contesté."
+ },
+ {
+  "iso": "FM",
+  "qid": "Q702",
+  "name": "États fédérés de Micronésie",
+  "capitals": [
+   "Palikir"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 75817,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "US",
+  "qid": "Q30",
+  "name": "États-Unis",
+  "capitals": [
+   "Washington"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "north_america",
+  "population": 340110988,
+  "tier": 1,
+  "note": "Washington est la capitale, même si New York est la plus grande ville."
+ },
+ {
+  "iso": "ET",
+  "qid": "Q115",
+  "name": "Éthiopie",
+  "capitals": [
+   "Addis-Abeba"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 128691692,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "FJ",
+  "qid": "Q712",
+  "name": "Fidji",
+  "capitals": [
+   "Suva"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 926276,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "FI",
+  "qid": "Q33",
+  "name": "Finlande",
+  "capitals": [
+   "Helsinki"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 5652881,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "FR",
+  "qid": "Q142",
+  "name": "France",
+  "capitals": [
+   "Paris"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 68605616,
+  "tier": 1,
+  "note": null
+ },
+ {
+  "iso": "GA",
+  "qid": "Q1000",
+  "name": "Gabon",
+  "capitals": [
+   "Libreville"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 2025137,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "GM",
+  "qid": "Q1005",
+  "name": "Gambie",
+  "capitals": [
+   "Banjul"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 2639916,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "GE",
+  "qid": "Q230",
+  "name": "Géorgie",
+  "capitals": [
+   "Tbilissi"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 3929581,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "GH",
+  "qid": "Q117",
+  "name": "Ghana",
+  "capitals": [
+   "Accra"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 32833031,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "GR",
+  "qid": "Q41",
+  "name": "Grèce",
+  "capitals": [
+   "Athènes"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 10482487,
+  "tier": 1,
+  "note": null
+ },
+ {
+  "iso": "GD",
+  "qid": "Q769",
+  "name": "Grenade",
+  "capitals": [
+   "Saint-Georges"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 114299,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "GT",
+  "qid": "Q774",
+  "name": "Guatemala",
+  "capitals": [
+   "Guatemala"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 17263239,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "GN",
+  "qid": "Q1006",
+  "name": "Guinée",
+  "capitals": [
+   "Conakry"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 17521167,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "GQ",
+  "qid": "Q983",
+  "name": "Guinée équatoriale",
+  "capitals": [
+   "Ciudad de la Paz"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 1847549,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "GW",
+  "qid": "Q1007",
+  "name": "Guinée-Bissau",
+  "capitals": [
+   "Bissau"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 1861283,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "GY",
+  "qid": "Q734",
+  "name": "Guyana",
+  "capitals": [
+   "Georgetown"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 878674,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "HT",
+  "qid": "Q790",
+  "name": "Haïti",
+  "capitals": [
+   "Port-au-Prince"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 10981229,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "HN",
+  "qid": "Q783",
+  "name": "Honduras",
+  "capitals": [
+   "Tegucigalpa"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 8303771,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "HU",
+  "qid": "Q28",
+  "name": "Hongrie",
+  "capitals": [
+   "Budapest"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 9603634,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "MH",
+  "qid": "Q709",
+  "name": "Îles Marshall",
+  "capitals": [
+   "Majuro"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 53127,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "SB",
+  "qid": "Q685",
+  "name": "Îles Salomon",
+  "capitals": [
+   "Honiara"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 611343,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "IN",
+  "qid": "Q668",
+  "name": "Inde",
+  "capitals": [
+   "New Delhi"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "south_asia",
+  "population": 1326093247,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "ID",
+  "qid": "Q252",
+  "name": "Indonésie",
+  "capitals": [
+   "Jakarta"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 275439000,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "IQ",
+  "qid": "Q796",
+  "name": "Irak",
+  "capitals": [
+   "Bagdad"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 38274618,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "IR",
+  "qid": "Q794",
+  "name": "Iran",
+  "capitals": [
+   "Téhéran"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 92417700,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "IE",
+  "qid": "Q27",
+  "name": "Irlande",
+  "capitals": [
+   "Dublin"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 5149139,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "IS",
+  "qid": "Q189",
+  "name": "Islande",
+  "capitals": [
+   "Reykjavik"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 364260,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "IL",
+  "qid": "Q801",
+  "name": "Israël",
+  "capitals": [
+   "Jérusalem"
+  ],
+  "capitalQuestion": false,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 9840000,
+  "tier": 5,
+  "note": "Israël a proclamé Jérusalem capitale. Ce statut n'est pas reconnu par la plupart des États, dont beaucoup ont leur ambassade à Tel-Aviv."
+ },
+ {
+  "iso": "IT",
+  "qid": "Q38",
+  "name": "Italie",
+  "capitals": [
+   "Rome"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 58850717,
+  "tier": 1,
+  "note": null
+ },
+ {
+  "iso": "JM",
+  "qid": "Q766",
+  "name": "Jamaïque",
+  "capitals": [
+   "Kingston"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 2697983,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "JP",
+  "qid": "Q17",
+  "name": "Japon",
+  "capitals": [
+   "Tokyo"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "east_asia",
+  "population": 123802000,
+  "tier": 1,
+  "note": null
+ },
+ {
+  "iso": "JO",
+  "qid": "Q810",
+  "name": "Jordanie",
+  "capitals": [
+   "Amman"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 10428241,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "KZ",
+  "qid": "Q232",
+  "name": "Kazakhstan",
+  "capitals": [
+   "Astana"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "central_asia",
+  "population": 20139914,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "KE",
+  "qid": "Q114",
+  "name": "Kenya",
+  "capitals": [
+   "Nairobi"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 48468138,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "KG",
+  "qid": "Q813",
+  "name": "Kirghizistan",
+  "capitals": [
+   "Bichkek"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "central_asia",
+  "population": 7281800,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "KI",
+  "qid": "Q710",
+  "name": "Kiribati",
+  "capitals": [
+   "Tarawa-Sud"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 134518,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "KW",
+  "qid": "Q817",
+  "name": "Koweït",
+  "capitals": [
+   "Koweït"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 4464000,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "LA",
+  "qid": "Q819",
+  "name": "Laos",
+  "capitals": [
+   "Vientiane"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 6858160,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "LS",
+  "qid": "Q1013",
+  "name": "Lesotho",
+  "capitals": [
+   "Maseru"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 2007201,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "LV",
+  "qid": "Q211",
+  "name": "Lettonie",
+  "capitals": [
+   "Riga"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 1845096,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "LB",
+  "qid": "Q822",
+  "name": "Liban",
+  "capitals": [
+   "Beyrouth"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 6100075,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "LR",
+  "qid": "Q1014",
+  "name": "Liberia",
+  "capitals": [
+   "Monrovia"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 5214030,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "LY",
+  "qid": "Q1016",
+  "name": "Libye",
+  "capitals": [
+   "Tripoli"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "north_africa",
+  "population": 7381023,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "LI",
+  "qid": "Q347",
+  "name": "Liechtenstein",
+  "capitals": [
+   "Vaduz"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 37922,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "LT",
+  "qid": "Q37",
+  "name": "Lituanie",
+  "capitals": [
+   "Vilnius"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 2860002,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "LU",
+  "qid": "Q32",
+  "name": "Luxembourg",
+  "capitals": [
+   "Luxembourg"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 690959,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "MK",
+  "qid": "Q221",
+  "name": "Macédoine du Nord",
+  "capitals": [
+   "Skopje"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 1836713,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "MG",
+  "qid": "Q1019",
+  "name": "Madagascar",
+  "capitals": [
+   "Antananarivo"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 31964956,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "MY",
+  "qid": "Q833",
+  "name": "Malaisie",
+  "capitals": [
+   "Kuala Lumpur"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 34231700,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "MW",
+  "qid": "Q1020",
+  "name": "Malawi",
+  "capitals": [
+   "Lilongwe"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 17563749,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "MV",
+  "qid": "Q826",
+  "name": "Maldives",
+  "capitals": [
+   "Malé"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "south_asia",
+  "population": 436330,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "ML",
+  "qid": "Q912",
+  "name": "Mali",
+  "capitals": [
+   "Bamako"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 22395489,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "MT",
+  "qid": "Q233",
+  "name": "Malte",
+  "capitals": [
+   "La Valette"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 553214,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "MA",
+  "qid": "Q1028",
+  "name": "Maroc",
+  "capitals": [
+   "Rabat"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "north_africa",
+  "population": 36828330,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "MU",
+  "qid": "Q1027",
+  "name": "Maurice",
+  "capitals": [
+   "Port-Louis"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 1264613,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "MR",
+  "qid": "Q1025",
+  "name": "Mauritanie",
+  "capitals": [
+   "Nouakchott"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 4736139,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "MX",
+  "qid": "Q96",
+  "name": "Mexique",
+  "capitals": [
+   "Mexico"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "north_america",
+  "population": 132274416,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "MD",
+  "qid": "Q217",
+  "name": "Moldavie",
+  "capitals": [
+   "Chișinău"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 2409207,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "MC",
+  "qid": "Q235",
+  "name": "Monaco",
+  "capitals": [
+   "Monaco"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 38857,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "MN",
+  "qid": "Q711",
+  "name": "Mongolie",
+  "capitals": [
+   "Oulan-Bator"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "east_asia",
+  "population": 3409939,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "ME",
+  "qid": "Q236",
+  "name": "Monténégro",
+  "capitals": [
+   "Podgorica"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 617213,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "MZ",
+  "qid": "Q1029",
+  "name": "Mozambique",
+  "capitals": [
+   "Maputo"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 29668834,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "NA",
+  "qid": "Q1030",
+  "name": "Namibie",
+  "capitals": [
+   "Windhoek"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 2533794,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "NR",
+  "qid": "Q697",
+  "name": "Nauru",
+  "capitals": [
+   "Yaren"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 13650,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "NP",
+  "qid": "Q837",
+  "name": "Népal",
+  "capitals": [
+   "Katmandou"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "south_asia",
+  "population": 29164578,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "NI",
+  "qid": "Q811",
+  "name": "Nicaragua",
+  "capitals": [
+   "Managua"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 5142098,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "NE",
+  "qid": "Q1032",
+  "name": "Niger",
+  "capitals": [
+   "Niamey"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 21477348,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "NG",
+  "qid": "Q1033",
+  "name": "Nigeria",
+  "capitals": [
+   "Abuja"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 211400708,
+  "tier": 4,
+  "note": "Abuja a remplacé Lagos comme capitale en 1991."
+ },
+ {
+  "iso": "NO",
+  "qid": "Q20",
+  "name": "Norvège",
+  "capitals": [
+   "Oslo"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 5627400,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "NZ",
+  "qid": "Q664",
+  "name": "Nouvelle-Zélande",
+  "capitals": [
+   "Wellington"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 5307800,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "OM",
+  "qid": "Q842",
+  "name": "Oman",
+  "capitals": [
+   "Mascate"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 4829480,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "UG",
+  "qid": "Q1036",
+  "name": "Ouganda",
+  "capitals": [
+   "Kampala"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 47123531,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "UZ",
+  "qid": "Q265",
+  "name": "Ouzbékistan",
+  "capitals": [
+   "Tachkent"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "central_asia",
+  "population": 34915100,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "PK",
+  "qid": "Q843",
+  "name": "Pakistan",
+  "capitals": [
+   "Islamabad"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "south_asia",
+  "population": 223773700,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "PW",
+  "qid": "Q695",
+  "name": "Palaos",
+  "capitals": [
+   "Ngerulmud"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 21729,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "PA",
+  "qid": "Q804",
+  "name": "Panama",
+  "capitals": [
+   "Panama"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 4570133,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "PG",
+  "qid": "Q691",
+  "name": "Papouasie-Nouvelle-Guinée",
+  "capitals": [
+   "Port Moresby"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 8935000,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "PY",
+  "qid": "Q733",
+  "name": "Paraguay",
+  "capitals": [
+   "Asuncion"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 6811297,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "PE",
+  "qid": "Q419",
+  "name": "Pérou",
+  "capitals": [
+   "Lima"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 34157732,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "PH",
+  "qid": "Q928",
+  "name": "Philippines",
+  "capitals": [
+   "Manille"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 112729484,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "PL",
+  "qid": "Q36",
+  "name": "Pologne",
+  "capitals": [
+   "Varsovie"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 37563071,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "PT",
+  "qid": "Q45",
+  "name": "Portugal",
+  "capitals": [
+   "Lisbonne"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 10347892,
+  "tier": 1,
+  "note": null
+ },
+ {
+  "iso": "QA",
+  "qid": "Q846",
+  "name": "Qatar",
+  "capitals": [
+   "Doha"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 2639211,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "CF",
+  "qid": "Q929",
+  "name": "République centrafricaine",
+  "capitals": [
+   "Bangui"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 5152421,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "CD",
+  "qid": "Q974",
+  "name": "République démocratique du Congo",
+  "capitals": [
+   "Kinshasa"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 105789731,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "DO",
+  "qid": "Q786",
+  "name": "République dominicaine",
+  "capitals": [
+   "Saint-Domingue"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 10760028,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "CG",
+  "qid": "Q971",
+  "name": "République du Congo",
+  "capitals": [
+   "Brazzaville"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 6142180,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "CN",
+  "qid": "Q148",
+  "name": "Chine",
+  "capitals": [
+   "Pékin"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "east_asia",
+  "population": 1404890000,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "RO",
+  "qid": "Q218",
+  "name": "Roumanie",
+  "capitals": [
+   "Bucarest"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 19053815,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "NL",
+  "qid": "Q29999",
+  "name": "Pays-Bas",
+  "capitals": [
+   "Amsterdam"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 17100715,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "GB",
+  "qid": "Q145",
+  "name": "Royaume-Uni",
+  "capitals": [
+   "Londres"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 67326569,
+  "tier": 1,
+  "note": null
+ },
+ {
+  "iso": "RU",
+  "qid": "Q159",
+  "name": "Russie",
+  "capitals": [
+   "Moscou"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 146119928,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "RW",
+  "qid": "Q1037",
+  "name": "Rwanda",
+  "capitals": [
+   "Kigali"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 14569341,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "KN",
+  "qid": "Q763",
+  "name": "Saint-Christophe-et-Niévès",
+  "capitals": [
+   "Basseterre"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 46922,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "SM",
+  "qid": "Q238",
+  "name": "Saint-Marin",
+  "capitals": [
+   "Saint-Marin"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 34167,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "VC",
+  "qid": "Q757",
+  "name": "Saint-Vincent-et-les-Grenadines",
+  "capitals": [
+   "Kingstown"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 109296,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "LC",
+  "qid": "Q760",
+  "name": "Sainte-Lucie",
+  "capitals": [
+   "Castries"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 167591,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "SV",
+  "qid": "Q792",
+  "name": "Salvador",
+  "capitals": [
+   "San Salvador"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 6029976,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "WS",
+  "qid": "Q683",
+  "name": "Samoa",
+  "capitals": [
+   "Apia"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 200010,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "ST",
+  "qid": "Q1039",
+  "name": "Sao Tomé-et-Principe",
+  "capitals": [
+   "São Tomé"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 204327,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "SN",
+  "qid": "Q1041",
+  "name": "Sénégal",
+  "capitals": [
+   "Dakar"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 16876720,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "RS",
+  "qid": "Q403",
+  "name": "Serbie",
+  "capitals": [
+   "Belgrade"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 6605168,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "SC",
+  "qid": "Q1042",
+  "name": "Seychelles",
+  "capitals": [
+   "Victoria"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 119773,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "SL",
+  "qid": "Q1044",
+  "name": "Sierra Leone",
+  "capitals": [
+   "Freetown"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 7557212,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "SG",
+  "qid": "Q334",
+  "name": "Singapour",
+  "capitals": [
+   "Singapour"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 5866139,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "SK",
+  "qid": "Q214",
+  "name": "Slovaquie",
+  "capitals": [
+   "Bratislava"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 5409407,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "SI",
+  "qid": "Q215",
+  "name": "Slovénie",
+  "capitals": [
+   "Ljubljana"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 2066880,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "SO",
+  "qid": "Q1045",
+  "name": "Somalie",
+  "capitals": [
+   "Mogadiscio"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 11031386,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "SD",
+  "qid": "Q1049",
+  "name": "Soudan",
+  "capitals": [
+   "Khartoum"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "north_africa",
+  "population": 40533330,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "SS",
+  "qid": "Q958",
+  "name": "Soudan du Sud",
+  "capitals": [
+   "Djouba"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 12575714,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "LK",
+  "qid": "Q854",
+  "name": "Sri Lanka",
+  "capitals": [
+   "Sri Jayawardenapura Kotte",
+   "Colombo"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "south_asia",
+  "population": 21444000,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "SE",
+  "qid": "Q34",
+  "name": "Suède",
+  "capitals": [
+   "Stockholm"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 10609460,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "CH",
+  "qid": "Q39",
+  "name": "Suisse",
+  "capitals": [
+   "Berne"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 9104063,
+  "tier": 1,
+  "note": "La Suisse n'a pas officiellement de capitale : Berne est la « ville fédérale »."
+ },
+ {
+  "iso": "SR",
+  "qid": "Q730",
+  "name": "Suriname",
+  "capitals": [
+   "Paramaribo"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 563402,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "SY",
+  "qid": "Q858",
+  "name": "Syrie",
+  "capitals": [
+   "Damas"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 23865423,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "TJ",
+  "qid": "Q863",
+  "name": "Tadjikistan",
+  "capitals": [
+   "Douchanbé"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "central_asia",
+  "population": 9504000,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "TZ",
+  "qid": "Q924",
+  "name": "Tanzanie",
+  "capitals": [
+   "Dodoma"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 57310019,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "TD",
+  "qid": "Q657",
+  "name": "Tchad",
+  "capitals": [
+   "N'Djaména"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 19319064,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "CZ",
+  "qid": "Q213",
+  "name": "Tchéquie",
+  "capitals": [
+   "Prague"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 10909500,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "TH",
+  "qid": "Q869",
+  "name": "Thaïlande",
+  "capitals": [
+   "Bangkok"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 66188503,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "TL",
+  "qid": "Q574",
+  "name": "Timor oriental",
+  "capitals": [
+   "Dili"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 1400638,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "TG",
+  "qid": "Q945",
+  "name": "Togo",
+  "capitals": [
+   "Lomé"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 7797694,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "TO",
+  "qid": "Q678",
+  "name": "Tonga",
+  "capitals": [
+   "Nukuʻalofa"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 108020,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "TT",
+  "qid": "Q754",
+  "name": "Trinité-et-Tobago",
+  "capitals": [
+   "Port-d'Espagne"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Nord",
+  "region": "central_america",
+  "population": 1369125,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "TN",
+  "qid": "Q948",
+  "name": "Tunisie",
+  "capitals": [
+   "Tunis"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "north_africa",
+  "population": 11565204,
+  "tier": 2,
+  "note": null
+ },
+ {
+  "iso": "TM",
+  "qid": "Q874",
+  "name": "Turkménistan",
+  "capitals": [
+   "Achgabat"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "central_asia",
+  "population": 6117933,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "TR",
+  "qid": "Q43",
+  "name": "Turquie",
+  "capitals": [
+   "Ankara"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 85372377,
+  "tier": 2,
+  "note": "Ankara est la capitale depuis 1923, même si Istanbul est la plus grande ville."
+ },
+ {
+  "iso": "TV",
+  "qid": "Q672",
+  "name": "Tuvalu",
+  "capitals": [
+   "Funafuti"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 10643,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "UA",
+  "qid": "Q212",
+  "name": "Ukraine",
+  "capitals": [
+   "Kiev"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "eastern_europe",
+  "population": 41167335,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "UY",
+  "qid": "Q77",
+  "name": "Uruguay",
+  "capitals": [
+   "Montevideo"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 3444263,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "VU",
+  "qid": "Q686",
+  "name": "Vanuatu",
+  "capitals": [
+   "Port-Vila"
+  ],
+  "capitalQuestion": true,
+  "continent": "Océanie",
+  "region": "oceania",
+  "population": 300019,
+  "tier": 5,
+  "note": null
+ },
+ {
+  "iso": "VA",
+  "qid": "Q237",
+  "name": "Vatican",
+  "capitals": [
+   "Vatican"
+  ],
+  "capitalQuestion": true,
+  "continent": "Europe",
+  "region": "western_europe",
+  "population": 949,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "VE",
+  "qid": "Q717",
+  "name": "Venezuela",
+  "capitals": [
+   "Caracas"
+  ],
+  "capitalQuestion": true,
+  "continent": "Amérique du Sud",
+  "region": "south_america",
+  "population": 31250306,
+  "tier": 3,
+  "note": null
+ },
+ {
+  "iso": "VN",
+  "qid": "Q881",
+  "name": "Vietnam",
+  "capitals": [
+   "Hanoï"
+  ],
+  "capitalQuestion": true,
+  "continent": "Asie",
+  "region": "southeast_asia",
+  "population": 96208984,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "YE",
+  "qid": "Q805",
+  "name": "Yémen",
+  "capitals": [
+   "Sanaa",
+   "Aden"
+  ],
+  "capitalQuestion": false,
+  "continent": "Asie",
+  "region": "middle_east",
+  "population": 28250420,
+  "tier": 4,
+  "note": "Sanaa est la capitale selon la Constitution, mais elle est contrôlée par les Houthis depuis 2014 ; le gouvernement reconnu internationalement siège à Aden."
+ },
+ {
+  "iso": "ZM",
+  "qid": "Q953",
+  "name": "Zambie",
+  "capitals": [
+   "Lusaka"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 19610769,
+  "tier": 4,
+  "note": null
+ },
+ {
+  "iso": "ZW",
+  "qid": "Q954",
+  "name": "Zimbabwe",
+  "capitals": [
+   "Harare"
+  ],
+  "capitalQuestion": true,
+  "continent": "Afrique",
+  "region": "sub_saharan_africa",
+  "population": 15178979,
+  "tier": 4,
+  "note": null
+ }
+]
