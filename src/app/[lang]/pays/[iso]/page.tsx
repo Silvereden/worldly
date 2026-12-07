@@ -9,6 +9,7 @@ import { LeaderCard } from "@/components/LeaderCard";
 import { Box, ExtLink, Page, Section, Skeleton, SourceNote, Unavailable } from "@/components/Page";
 import { fr } from "@/i18n/fr";
 import { countryByIso, flagUrl } from "@/lib/countries";
+import { institutionsOf } from "@/lib/institutions";
 import { formatBigFr, formatDateFr, formatNumberFr } from "@/lib/date";
 import { getCountryDetails, getLeaders } from "@/server/data/wikidata";
 import { WIKI_LICENSE, getWikiSummary } from "@/server/data/wikimedia";
@@ -128,6 +129,18 @@ async function CountryContent({ lang, iso }: { lang: string; iso: string }) {
       <Section title="Comment fonctionne le pouvoir">
         <HowPowerWorks iso={iso} />
       </Section>
+
+      {institutionsOf(iso).length > 0 && (
+        <Section title="Membre de">
+          <ul className="flex flex-wrap gap-2">
+            {institutionsOf(iso).map((i) => (
+              <li key={i.qid}>
+                <Link href={`/${lang}/institutions/${i.qid.toLowerCase()}`} className="inline-flex min-h-9 items-center rounded-full border border-line bg-surface px-3 text-sm hover:border-accent">{i.short.length < 40 ? i.short : i.name}</Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
 
       <Section title="Dirigeants successifs">
         <Suspense fallback={<Skeleton lines={1} />}>

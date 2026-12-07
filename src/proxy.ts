@@ -11,7 +11,7 @@ export function proxy(request: NextRequest) {
   const hasLocale = LOCALES.some((l) => pathname === `/${l}` || pathname.startsWith(`/${l}/`));
   if (hasLocale) {
     // Les fiches sont rendues en flux : on refuse ici les adresses impossibles pour renvoyer un vrai code 404.
-    const m = pathname.match(/^\/[a-z]{2}\/(pays|dirigeants|animaux)\/([^/]+)\/?$/);
+    const m = pathname.match(/^\/[a-z]{2}\/(pays|dirigeants|animaux|institutions)\/([^/]+)\/?$/);
     if (m && ((m[1] === "pays" && !ISO.has(m[2])) || (m[1] !== "pays" && !/^q\d+$/i.test(m[2])))) {
       request.nextUrl.pathname = `/${pathname.split("/")[1]}/introuvable`;
       return NextResponse.rewrite(request.nextUrl);
